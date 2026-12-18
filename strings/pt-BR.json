@@ -2554,7 +2554,6 @@
   "WARP_ERROR_START": "Falha ao iniciar um Warp. Tente novamente.",
   "WARP_START_NEW": "Iniciar um novo Warp",
   "WARP_STATUS_WAITING": "Aguardando alguém se conectar",
-  "WARP_STATUS_JOINED": "{name} se conectou",
   "WARP_UPSELL_HEADING": "Inicie seu próprio Warp com o Ultra",
   "WARP_UPSELL_DESCRIPTION": "Faça upgrade para o Ultra para enviar arquivos para qualquer pessoa com um código QR ou um link e receber arquivos de volta.",
   "WARP_SEND_HEADING": "Enviar arquivos",

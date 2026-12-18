@@ -2554,7 +2554,6 @@
   "WARP_ERROR_START": "Warp starten mislukt. Probeer het opnieuw.",
   "WARP_START_NEW": "Nieuwe Warp starten",
   "WARP_STATUS_WAITING": "Wachten tot iemand verbinding maakt",
-  "WARP_STATUS_JOINED": "{name} is verbonden",
   "WARP_UPSELL_HEADING": "Start je eigen Warp met Ultra",
   "WARP_UPSELL_DESCRIPTION": "Upgrade naar Ultra om bestanden naar iedereen te sturen met een QR-code of een link, en bestanden van hen terug te krijgen.",
   "WARP_SEND_HEADING": "Bestanden versturen",

@@ -2554,7 +2554,6 @@
   "WARP_ERROR_START": "启动 Warp 失败。请重试。",
   "WARP_START_NEW": "启动新的 Warp",
   "WARP_STATUS_WAITING": "正在等待对方连接",
-  "WARP_STATUS_JOINED": "{name} 已连接",
   "WARP_UPSELL_HEADING": "使用 Ultra 启动您自己的 Warp",
   "WARP_UPSELL_DESCRIPTION": "升级到 Ultra，即可通过二维码或链接向任何人发送文件，并接收对方发回的文件。",
   "WARP_SEND_HEADING": "发送文件",

@@ -2554,7 +2554,6 @@
   "WARP_ERROR_START": "Không thể bắt đầu Warp. Vui lòng thử lại.",
   "WARP_START_NEW": "Bắt đầu Warp mới",
   "WARP_STATUS_WAITING": "Đang chờ ai đó kết nối",
-  "WARP_STATUS_JOINED": "{name} đã kết nối",
   "WARP_UPSELL_HEADING": "Bắt đầu Warp của riêng bạn với Ultra",
   "WARP_UPSELL_DESCRIPTION": "Hãy nâng cấp lên Ultra để gửi tệp cho bất kỳ ai bằng mã QR hoặc liên kết, và nhận lại tệp từ họ.",
   "WARP_SEND_HEADING": "Gửi tệp",

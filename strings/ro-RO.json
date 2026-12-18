@@ -2554,7 +2554,6 @@
   "WARP_ERROR_START": "Nu s-a putut porni un Warp. Te rugăm să încerci din nou.",
   "WARP_START_NEW": "Pornește un Warp nou",
   "WARP_STATUS_WAITING": "Se așteaptă ca cineva să se conecteze",
-  "WARP_STATUS_JOINED": "{name} s-a conectat",
   "WARP_UPSELL_HEADING": "Pornește-ți propriul Warp cu Ultra",
   "WARP_UPSELL_DESCRIPTION": "Fă upgrade la Ultra ca să trimiți fișiere oricui cu un cod QR sau un link și să primești fișiere înapoi de la ei.",
   "WARP_SEND_HEADING": "Trimite fișiere",

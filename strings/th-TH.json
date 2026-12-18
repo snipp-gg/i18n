@@ -2554,7 +2554,6 @@
   "WARP_ERROR_START": "ไม่สามารถเริ่ม Warp ได้ กรุณาลองอีกครั้ง",
   "WARP_START_NEW": "เริ่ม Warp ใหม่",
   "WARP_STATUS_WAITING": "กำลังรอให้มีคนเชื่อมต่อ",
-  "WARP_STATUS_JOINED": "{name} เชื่อมต่อแล้ว",
   "WARP_UPSELL_HEADING": "เริ่ม Warp ของคุณเองด้วย Ultra",
   "WARP_UPSELL_DESCRIPTION": "อัปเกรดเป็น Ultra เพื่อส่งไฟล์ให้ใครก็ได้ด้วยคิวอาร์โค้ดหรือลิงก์ และรับไฟล์กลับจากพวกเขา",
   "WARP_SEND_HEADING": "ส่งไฟล์",

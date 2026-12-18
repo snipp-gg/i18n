@@ -2554,7 +2554,6 @@
   "WARP_ERROR_START": "Pokretanje Warpa nije uspjelo. Pokušaj ponovno.",
   "WARP_START_NEW": "Pokreni novi Warp",
   "WARP_STATUS_WAITING": "Čeka se da se netko poveže",
-  "WARP_STATUS_JOINED": "Povezano: {name}",
   "WARP_UPSELL_HEADING": "Pokreni vlastiti Warp uz Ultra",
   "WARP_UPSELL_DESCRIPTION": "Nadogradi na Ultra i šalji datoteke bilo kome putem QR koda ili poveznice te od njih primaj datoteke.",
   "WARP_SEND_HEADING": "Pošalji datoteke",

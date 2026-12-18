@@ -2554,7 +2554,6 @@
   "WARP_ERROR_START": "Не вдалося запустити Warp. Спробуйте ще раз.",
   "WARP_START_NEW": "Запустити новий Warp",
   "WARP_STATUS_WAITING": "Очікування, доки хтось підключиться",
-  "WARP_STATUS_JOINED": "Підключено: {name}",
   "WARP_UPSELL_HEADING": "Запустіть власний Warp з Ultra",
   "WARP_UPSELL_DESCRIPTION": "Перейдіть на Ultra, щоб надсилати файли будь-кому за допомогою QR-коду або посилання й отримувати файли у відповідь.",
   "WARP_SEND_HEADING": "Надсилання файлів",

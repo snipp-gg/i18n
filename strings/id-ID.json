@@ -2554,7 +2554,6 @@
   "WARP_ERROR_START": "Gagal memulai Warp. Silakan coba lagi.",
   "WARP_START_NEW": "Mulai Warp baru",
   "WARP_STATUS_WAITING": "Menunggu seseorang terhubung",
-  "WARP_STATUS_JOINED": "{name} terhubung",
   "WARP_UPSELL_HEADING": "Mulai Warp Anda sendiri dengan Ultra",
   "WARP_UPSELL_DESCRIPTION": "Tingkatkan ke Ultra untuk mengirim file ke siapa saja dengan kode QR atau tautan, dan menerima file dari mereka.",
   "WARP_SEND_HEADING": "Kirim file",

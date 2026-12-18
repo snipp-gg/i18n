@@ -2554,7 +2554,6 @@
   "WARP_ERROR_START": "Hindi nasimulan ang Warp. Subukan ulit.",
   "WARP_START_NEW": "Magsimula ng bagong Warp",
   "WARP_STATUS_WAITING": "Hinihintay na may kumonekta",
-  "WARP_STATUS_JOINED": "Nakakonekta na ang {name}",
   "WARP_UPSELL_HEADING": "Magsimula ng sarili mong Warp gamit ang Ultra",
   "WARP_UPSELL_DESCRIPTION": "Mag-upgrade sa Ultra para makapagpadala ng mga file sa kahit sino gamit ang QR code o link, at makatanggap ng mga file mula sa kanila.",
   "WARP_SEND_HEADING": "Magpadala ng mga file",

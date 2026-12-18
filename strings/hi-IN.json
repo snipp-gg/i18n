@@ -2554,7 +2554,6 @@
   "WARP_ERROR_START": "Warp शुरू करने में विफल। कृपया दोबारा कोशिश करें।",
   "WARP_START_NEW": "नया Warp शुरू करें",
   "WARP_STATUS_WAITING": "किसी के कनेक्ट होने का इंतज़ार है",
-  "WARP_STATUS_JOINED": "{name} कनेक्ट है",
   "WARP_UPSELL_HEADING": "Ultra के साथ अपना खुद का Warp शुरू करें",
   "WARP_UPSELL_DESCRIPTION": "QR कोड या लिंक से किसी को भी फ़ाइलें भेजने और उनसे फ़ाइलें वापस पाने के लिए Ultra में अपग्रेड करें।",
   "WARP_SEND_HEADING": "फ़ाइलें भेजें",

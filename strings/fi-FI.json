@@ -2554,7 +2554,6 @@
   "WARP_ERROR_START": "Warpin aloitus epäonnistui. Yritä uudelleen.",
   "WARP_START_NEW": "Aloita uusi Warp",
   "WARP_STATUS_WAITING": "Odotetaan, että joku muodostaa yhteyden",
-  "WARP_STATUS_JOINED": "{name} on yhteydessä",
   "WARP_UPSELL_HEADING": "Aloita oma Warp Ultralla",
   "WARP_UPSELL_DESCRIPTION": "Päivitä Ultraan lähettääksesi tiedostoja kenelle tahansa QR-koodilla tai linkillä ja saadaksesi tiedostoja takaisin.",
   "WARP_SEND_HEADING": "Lähetä tiedostoja",
