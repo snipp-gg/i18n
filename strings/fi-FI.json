@@ -2570,6 +2570,8 @@
   "WARP_SAVE": "Tallenna",
   "WARP_UPLOAD_ALL": "Lataa kaikki",
   "WARP_ERROR_DOWNLOAD": "Tiedoston lataus epäonnistui. Yritä uudelleen.",
+  "WARP_ERROR_TOO_LARGE": "Liian suuri lähetettäväksi",
+  "WARP_ERROR_TOO_MANY": "Tämä Warp on täynnä",
   "WARP_GUEST_HEADING": "Käyttäjän {name} Warp",
   "WARP_GUEST_BODY": "Lähetä tiedostoja käyttäjälle {name} ja tallenna kaikki, mitä hän lähettää sinulle. Mitään ei ladata Snippiin, ellet itse niin valitse.",
   "WARP_CONNECTED_AS": "Yhdistetty käyttäjänä @{username}",

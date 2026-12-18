@@ -2570,6 +2570,8 @@
   "WARP_SAVE": "I-save",
   "WARP_UPLOAD_ALL": "I-upload lahat",
   "WARP_ERROR_DOWNLOAD": "Hindi na-download ang file. Subukan ulit.",
+  "WARP_ERROR_TOO_LARGE": "Masyadong malaki para ipadala",
+  "WARP_ERROR_TOO_MANY": "Puno na ang Warp na ito",
   "WARP_GUEST_HEADING": "Warp ni {name}",
   "WARP_GUEST_BODY": "Magpadala ng mga file kay {name} at i-save ang anumang ipadala niya sa iyo. Walang ia-upload maliban kung pipiliin mo.",
   "WARP_CONNECTED_AS": "Nakakonekta bilang @{username}",

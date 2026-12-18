@@ -2570,6 +2570,8 @@
   "WARP_SAVE": "Guardar",
   "WARP_UPLOAD_ALL": "Subir todo",
   "WARP_ERROR_DOWNLOAD": "No se pudo descargar el archivo. Inténtalo de nuevo.",
+  "WARP_ERROR_TOO_LARGE": "Demasiado grande para enviar",
+  "WARP_ERROR_TOO_MANY": "Este Warp está lleno",
   "WARP_GUEST_HEADING": "Warp de {name}",
   "WARP_GUEST_BODY": "Envía archivos a {name} y guarda todo lo que te envíe. No se sube nada a menos que tú lo decidas.",
   "WARP_CONNECTED_AS": "Conectado como @{username}",

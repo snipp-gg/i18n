@@ -2570,6 +2570,8 @@
   "WARP_SAVE": "Save",
   "WARP_UPLOAD_ALL": "Upload all",
   "WARP_ERROR_DOWNLOAD": "Failed to download the file. Please try again.",
+  "WARP_ERROR_TOO_LARGE": "Too large to send",
+  "WARP_ERROR_TOO_MANY": "This Warp is full",
   "WARP_GUEST_HEADING": "{name}'s Warp",
   "WARP_GUEST_BODY": "Send files to {name} and save anything they send you. Nothing is uploaded unless you choose to.",
   "WARP_CONNECTED_AS": "Connected as @{username}",

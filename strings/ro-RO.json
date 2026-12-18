@@ -2570,6 +2570,8 @@
   "WARP_SAVE": "Salvează",
   "WARP_UPLOAD_ALL": "Încarcă tot",
   "WARP_ERROR_DOWNLOAD": "Nu s-a putut descărca fișierul. Te rugăm să încerci din nou.",
+  "WARP_ERROR_TOO_LARGE": "Prea mare pentru a fi trimis",
+  "WARP_ERROR_TOO_MANY": "Acest Warp este plin",
   "WARP_GUEST_HEADING": "Warp-ul lui {name}",
   "WARP_GUEST_BODY": "Trimite fișiere către {name} și salvează tot ce îți trimite. Nimic nu se încarcă decât dacă alegi tu asta.",
   "WARP_CONNECTED_AS": "Conectat ca @{username}",

@@ -2570,6 +2570,8 @@
   "WARP_SAVE": "Opslaan",
   "WARP_UPLOAD_ALL": "Alles uploaden",
   "WARP_ERROR_DOWNLOAD": "Bestand downloaden mislukt. Probeer het opnieuw.",
+  "WARP_ERROR_TOO_LARGE": "Te groot om te versturen",
+  "WARP_ERROR_TOO_MANY": "Deze Warp zit vol",
   "WARP_GUEST_HEADING": "Warp van {name}",
   "WARP_GUEST_BODY": "Verstuur bestanden naar {name} en sla op wat je terugkrijgt. Er wordt niets geüpload tenzij je daarvoor kiest.",
   "WARP_CONNECTED_AS": "Verbonden als @{username}",

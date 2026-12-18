@@ -2570,6 +2570,8 @@
   "WARP_SAVE": "Sačuvaj",
   "WARP_UPLOAD_ALL": "Otpremi sve",
   "WARP_ERROR_DOWNLOAD": "Neuspešno preuzimanje fajla. Pokušajte ponovo.",
+  "WARP_ERROR_TOO_LARGE": "Prevelik za slanje",
+  "WARP_ERROR_TOO_MANY": "Ovaj Warp je pun",
   "WARP_GUEST_HEADING": "Warp korisnika {name}",
   "WARP_GUEST_BODY": "Šaljite fajlove korisniku {name} i sačuvajte sve što vam pošalje. Ništa se ne otprema osim ako vi to ne odlučite.",
   "WARP_CONNECTED_AS": "Povezani ste kao @{username}",

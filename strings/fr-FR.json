@@ -2570,6 +2570,8 @@
   "WARP_SAVE": "Enregistrer",
   "WARP_UPLOAD_ALL": "Tout téléverser",
   "WARP_ERROR_DOWNLOAD": "Échec du téléchargement du fichier. Veuillez réessayer.",
+  "WARP_ERROR_TOO_LARGE": "Trop volumineux pour être envoyé",
+  "WARP_ERROR_TOO_MANY": "Ce Warp est plein",
   "WARP_GUEST_HEADING": "Warp de {name}",
   "WARP_GUEST_BODY": "Envoyez des fichiers à {name} et enregistrez tout ce qu'on vous envoie. Rien n'est téléversé sur Snipp sauf si vous le décidez.",
   "WARP_CONNECTED_AS": "Connecté en tant que @{username}",

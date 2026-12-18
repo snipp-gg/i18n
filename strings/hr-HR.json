@@ -2570,6 +2570,8 @@
   "WARP_SAVE": "Spremi",
   "WARP_UPLOAD_ALL": "Prenesi sve",
   "WARP_ERROR_DOWNLOAD": "Preuzimanje datoteke nije uspjelo. Pokušaj ponovno.",
+  "WARP_ERROR_TOO_LARGE": "Prevelika za slanje",
+  "WARP_ERROR_TOO_MANY": "Ovaj Warp je pun",
   "WARP_GUEST_HEADING": "Warp korisnika {name}",
   "WARP_GUEST_BODY": "Šalji datoteke korisniku {name} i spremi sve što ti pošalje. Ništa se ne prenosi osim ako to ne odabereš.",
   "WARP_CONNECTED_AS": "Povezano kao @{username}",

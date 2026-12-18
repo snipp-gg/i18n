@@ -2570,6 +2570,8 @@
   "WARP_SAVE": "Speichern",
   "WARP_UPLOAD_ALL": "Alle hochladen",
   "WARP_ERROR_DOWNLOAD": "Datei konnte nicht heruntergeladen werden. Bitte versuche es erneut.",
+  "WARP_ERROR_TOO_LARGE": "Zu groß zum Senden",
+  "WARP_ERROR_TOO_MANY": "Dieser Warp ist voll",
   "WARP_GUEST_HEADING": "Warp von {name}",
   "WARP_GUEST_BODY": "Sende Dateien an {name} und speichere alles, was dir geschickt wird. Nichts wird hochgeladen, außer du entscheidest dich dafür.",
   "WARP_CONNECTED_AS": "Verbunden als @{username}",

@@ -2570,6 +2570,8 @@
   "WARP_SAVE": "保存",
   "WARP_UPLOAD_ALL": "すべてアップロード",
   "WARP_ERROR_DOWNLOAD": "ファイルをダウンロードできませんでした。もう一度お試しください。",
+  "WARP_ERROR_TOO_LARGE": "送信するにはサイズが大きすぎます",
+  "WARP_ERROR_TOO_MANY": "このWarpはいっぱいです",
   "WARP_GUEST_HEADING": "{name} さんのWarp",
   "WARP_GUEST_BODY": "{name} さんにファイルを送り、相手から届いたファイルを保存できます。自分で選ばない限り、何もアップロードされません。",
   "WARP_CONNECTED_AS": "@{username} として接続中",

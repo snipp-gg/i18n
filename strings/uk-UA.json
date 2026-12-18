@@ -2570,6 +2570,8 @@
   "WARP_SAVE": "Зберегти",
   "WARP_UPLOAD_ALL": "Завантажити всі",
   "WARP_ERROR_DOWNLOAD": "Не вдалося отримати файл. Спробуйте ще раз.",
+  "WARP_ERROR_TOO_LARGE": "Завеликий для надсилання",
+  "WARP_ERROR_TOO_MANY": "Цей Warp заповнений",
   "WARP_GUEST_HEADING": "Warp користувача {name}",
   "WARP_GUEST_BODY": "Надсилайте файли користувачу {name} і зберігайте все, що вам надішлють. Нічого не завантажується, якщо ви самі цього не захочете.",
   "WARP_CONNECTED_AS": "Ви підключені як @{username}",

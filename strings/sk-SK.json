@@ -2570,6 +2570,8 @@
   "WARP_SAVE": "Uložiť",
   "WARP_UPLOAD_ALL": "Nahrať všetky",
   "WARP_ERROR_DOWNLOAD": "Súbor sa nepodarilo stiahnuť. Skús to znova.",
+  "WARP_ERROR_TOO_LARGE": "Príliš veľký na odoslanie",
+  "WARP_ERROR_TOO_MANY": "Tento Warp je plný",
   "WARP_GUEST_HEADING": "Warp používateľa {name}",
   "WARP_GUEST_BODY": "Posielaj súbory používateľovi {name} a ukladaj si všetko, čo ti pošle. Nič sa nenahrá, pokiaľ sa tak nerozhodneš.",
   "WARP_CONNECTED_AS": "Pripojené ako @{username}",

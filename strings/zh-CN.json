@@ -2570,6 +2570,8 @@
   "WARP_SAVE": "保存",
   "WARP_UPLOAD_ALL": "全部上传",
   "WARP_ERROR_DOWNLOAD": "下载文件失败。请重试。",
+  "WARP_ERROR_TOO_LARGE": "文件过大，无法发送",
+  "WARP_ERROR_TOO_MANY": "此 Warp 已满",
   "WARP_GUEST_HEADING": "{name} 的 Warp",
   "WARP_GUEST_BODY": "向 {name} 发送文件，并保存对方发给您的任何文件。除非您选择上传，否则不会上传任何内容。",
   "WARP_CONNECTED_AS": "已以 @{username} 身份连接",

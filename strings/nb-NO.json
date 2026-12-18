@@ -2570,6 +2570,8 @@
   "WARP_SAVE": "Lagre",
   "WARP_UPLOAD_ALL": "Last opp alle",
   "WARP_ERROR_DOWNLOAD": "Kunne ikke laste ned filen. Prøv igjen.",
+  "WARP_ERROR_TOO_LARGE": "For stor til å sendes",
+  "WARP_ERROR_TOO_MANY": "Denne Warpen er full",
   "WARP_GUEST_HEADING": "Warp fra {name}",
   "WARP_GUEST_BODY": "Send filer til {name}, og lagre det du får tilsendt. Ingenting lastes opp med mindre du velger det.",
   "WARP_CONNECTED_AS": "Tilkoblet som @{username}",

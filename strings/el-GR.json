@@ -2570,6 +2570,8 @@
   "WARP_SAVE": "Αποθήκευση",
   "WARP_UPLOAD_ALL": "Ανέβασμα όλων",
   "WARP_ERROR_DOWNLOAD": "Αποτυχία λήψης αρχείου. Παρακαλούμε δοκιμάστε ξανά.",
+  "WARP_ERROR_TOO_LARGE": "Πολύ μεγάλο για αποστολή",
+  "WARP_ERROR_TOO_MANY": "Αυτό το Warp είναι γεμάτο",
   "WARP_GUEST_HEADING": "Warp του {name}",
   "WARP_GUEST_BODY": "Στείλτε αρχεία προς {name} και αποθηκεύστε ό,τι σας στέλνει. Τίποτα δεν ανεβαίνει, εκτός αν το επιλέξετε.",
   "WARP_CONNECTED_AS": "Σύνδεση ως @{username}",

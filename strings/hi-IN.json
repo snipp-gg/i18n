@@ -2570,6 +2570,8 @@
   "WARP_SAVE": "सेव करें",
   "WARP_UPLOAD_ALL": "सभी अपलोड करें",
   "WARP_ERROR_DOWNLOAD": "फ़ाइल डाउनलोड करने में विफल। कृपया दोबारा कोशिश करें।",
+  "WARP_ERROR_TOO_LARGE": "फ़ाइल भेजने के लिए बहुत बड़ी है",
+  "WARP_ERROR_TOO_MANY": "यह Warp भर गया है",
   "WARP_GUEST_HEADING": "{name} का Warp",
   "WARP_GUEST_BODY": "{name} को फ़ाइलें भेजें और वे जो भी भेजें उसे सेव करें। जब तक आप न चाहें, कुछ भी अपलोड नहीं होता।",
   "WARP_CONNECTED_AS": "@{username} के रूप में कनेक्टेड",

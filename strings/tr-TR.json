@@ -2570,6 +2570,8 @@
   "WARP_SAVE": "Kaydet",
   "WARP_UPLOAD_ALL": "Tümünü yükle",
   "WARP_ERROR_DOWNLOAD": "Dosya indirilemedi. Lütfen tekrar deneyin.",
+  "WARP_ERROR_TOO_LARGE": "Göndermek için çok büyük",
+  "WARP_ERROR_TOO_MANY": "Bu Warp dolu",
   "WARP_GUEST_HEADING": "{name} kullanıcısının Warp'ı",
   "WARP_GUEST_BODY": "{name} kullanıcısına dosya gönderin ve size gönderdiği her şeyi kaydedin. Siz seçmedikçe hiçbir şey yüklenmez.",
   "WARP_CONNECTED_AS": "@{username} olarak bağlısınız",

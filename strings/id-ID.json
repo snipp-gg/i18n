@@ -2570,6 +2570,8 @@
   "WARP_SAVE": "Simpan",
   "WARP_UPLOAD_ALL": "Unggah semua",
   "WARP_ERROR_DOWNLOAD": "Gagal mengunduh file. Silakan coba lagi.",
+  "WARP_ERROR_TOO_LARGE": "Terlalu besar untuk dikirim",
+  "WARP_ERROR_TOO_MANY": "Warp ini sudah penuh",
   "WARP_GUEST_HEADING": "Warp {name}",
   "WARP_GUEST_BODY": "Kirim file ke {name} dan simpan apa pun yang mereka kirim kepada Anda. Tidak ada yang diunggah kecuali Anda memilihnya.",
   "WARP_CONNECTED_AS": "Terhubung sebagai @{username}",

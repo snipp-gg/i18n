@@ -2570,6 +2570,8 @@
   "WARP_SAVE": "Lưu",
   "WARP_UPLOAD_ALL": "Tải lên tất cả",
   "WARP_ERROR_DOWNLOAD": "Không thể tải xuống tệp. Vui lòng thử lại.",
+  "WARP_ERROR_TOO_LARGE": "Quá lớn để gửi",
+  "WARP_ERROR_TOO_MANY": "Warp này đã đầy",
   "WARP_GUEST_HEADING": "Warp của {name}",
   "WARP_GUEST_BODY": "Gửi tệp cho {name} và lưu mọi thứ họ gửi cho bạn. Không có gì được tải lên trừ khi bạn chọn làm vậy.",
   "WARP_CONNECTED_AS": "Đã kết nối dưới tên @{username}",

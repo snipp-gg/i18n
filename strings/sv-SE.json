@@ -2570,6 +2570,8 @@
   "WARP_SAVE": "Spara",
   "WARP_UPLOAD_ALL": "Ladda upp alla",
   "WARP_ERROR_DOWNLOAD": "Kunde inte ladda ner filen. Försök igen.",
+  "WARP_ERROR_TOO_LARGE": "För stor för att skickas",
+  "WARP_ERROR_TOO_MANY": "Den här Warpen är full",
   "WARP_GUEST_HEADING": "{name}s Warp",
   "WARP_GUEST_BODY": "Skicka filer till {name} och spara det du får tillbaka. Inget laddas upp om du inte väljer det.",
   "WARP_CONNECTED_AS": "Ansluten som @{username}",

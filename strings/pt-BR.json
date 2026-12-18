@@ -2570,6 +2570,8 @@
   "WARP_SAVE": "Salvar",
   "WARP_UPLOAD_ALL": "Enviar tudo para o Snipp",
   "WARP_ERROR_DOWNLOAD": "Falha ao baixar o arquivo. Tente novamente.",
+  "WARP_ERROR_TOO_LARGE": "Grande demais para enviar",
+  "WARP_ERROR_TOO_MANY": "Este Warp está cheio",
   "WARP_GUEST_HEADING": "Warp de {name}",
   "WARP_GUEST_BODY": "Envie arquivos para {name} e salve o que essa pessoa enviar para você. Nada é enviado ao Snipp a menos que você queira.",
   "WARP_CONNECTED_AS": "Conectado como @{username}",
