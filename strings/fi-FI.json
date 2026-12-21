@@ -407,7 +407,7 @@
   "EDITOR_DROP_HINT": "Kuvat ja videot, muokattuna laitteellasi",
   "EDITOR_CHOOSE_FROM_GALLERY": "Valitse galleriastasi",
   "EDITOR_GALLERY_PICKER_HEADING": "Galleriasi",
-  "EDITOR_GALLERY_PICKER_BODY": "Valitse muokattava kuva tai klippi. Alkuperäinen pysyy ennallaan.",
+  "EDITOR_GALLERY_PICKER_BODY": "Valitse yksi ja muokkaa kopiota.",
   "EDITOR_GALLERY_PICKER_EMPTY": "Muokattavaa ei ole vielä. Lataamasi kuvat ja klipit näkyvät täällä.",
   "EDITOR_GALLERY_PICKER_LAYER_BODY": "Valitse tasoksi lisättävä kuva.",
   "EDITOR_GALLERY_PICKER_LAYER_EMPTY": "Ei vielä kuvia. Lataamasi kuvat näkyvät täällä.",

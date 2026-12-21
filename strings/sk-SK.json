@@ -407,7 +407,7 @@
   "EDITOR_DROP_HINT": "Obrázky a videá, upravované vo vašom zariadení",
   "EDITOR_CHOOSE_FROM_GALLERY": "Vybrať zo svojej galérie",
   "EDITOR_GALLERY_PICKER_HEADING": "Tvoja galéria",
-  "EDITOR_GALLERY_PICKER_BODY": "Vyber obrázok alebo klip na úpravu. Tvoj originál zostane bez zmeny.",
+  "EDITOR_GALLERY_PICKER_BODY": "Vyber jeden a uprav jeho kópiu.",
   "EDITOR_GALLERY_PICKER_EMPTY": "Zatiaľ tu nie je nič na úpravu. Zobrazia sa tu obrázky a klipy, ktoré nahráš.",
   "EDITOR_GALLERY_PICKER_LAYER_BODY": "Vyber obrázok, ktorý chceš pridať ako vrstvu.",
   "EDITOR_GALLERY_PICKER_LAYER_EMPTY": "Zatiaľ tu nie sú žiadne obrázky. Zobrazia sa tu obrázky, ktoré nahráš.",

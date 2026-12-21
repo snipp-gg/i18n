@@ -407,7 +407,7 @@
   "EDITOR_DROP_HINT": "इमेज और वीडियो, आपके डिवाइस पर ही एडिट होते हैं",
   "EDITOR_CHOOSE_FROM_GALLERY": "अपनी गैलरी से चुनें",
   "EDITOR_GALLERY_PICKER_HEADING": "आपकी गैलरी",
-  "EDITOR_GALLERY_PICKER_BODY": "एडिट करने के लिए कोई इमेज या क्लिप चुनें। आपकी ओरिजिनल फ़ाइल जैसी है, वैसी ही रहेगी।",
+  "EDITOR_GALLERY_PICKER_BODY": "कोई एक चुनें और उसकी कॉपी एडिट करें।",
   "EDITOR_GALLERY_PICKER_EMPTY": "अभी एडिट करने के लिए कुछ नहीं है। आप जो इमेज और क्लिप अपलोड करते हैं, वे यहाँ दिखाई देती हैं।",
   "EDITOR_GALLERY_PICKER_LAYER_BODY": "लेयर के रूप में जोड़ने के लिए कोई इमेज चुनें।",
   "EDITOR_GALLERY_PICKER_LAYER_EMPTY": "अभी कोई इमेज नहीं है। आप जो इमेज अपलोड करते हैं, वे यहाँ दिखाई देती हैं।",

@@ -407,7 +407,7 @@
   "EDITOR_DROP_HINT": "Images et vidéos, modifiées sur votre appareil",
   "EDITOR_CHOOSE_FROM_GALLERY": "Choisir dans votre galerie",
   "EDITOR_GALLERY_PICKER_HEADING": "Votre galerie",
-  "EDITOR_GALLERY_PICKER_BODY": "Choisissez une image ou un clip à modifier. Votre original reste tel quel.",
+  "EDITOR_GALLERY_PICKER_BODY": "Votre choix s'ouvre en copie.",
   "EDITOR_GALLERY_PICKER_EMPTY": "Rien à modifier pour le moment. Les images et clips que vous envoyez s'affichent ici.",
   "EDITOR_GALLERY_PICKER_LAYER_BODY": "Choisissez une image à ajouter comme calque.",
   "EDITOR_GALLERY_PICKER_LAYER_EMPTY": "Aucune image pour le moment. Les images que vous envoyez s'affichent ici.",

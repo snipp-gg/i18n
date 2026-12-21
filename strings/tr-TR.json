@@ -407,7 +407,7 @@
   "EDITOR_DROP_HINT": "Görseller ve videolar, cihazınızda düzenlenir",
   "EDITOR_CHOOSE_FROM_GALLERY": "Galerinizden seç",
   "EDITOR_GALLERY_PICKER_HEADING": "Galeriniz",
-  "EDITOR_GALLERY_PICKER_BODY": "Düzenlemek için bir görsel veya klip seçin. Orijinaliniz olduğu gibi kalır.",
+  "EDITOR_GALLERY_PICKER_BODY": "Birini seçip kopyasını düzenleyin.",
   "EDITOR_GALLERY_PICKER_EMPTY": "Henüz düzenlenecek bir şey yok. Yüklediğiniz görseller ve klipler burada görünür.",
   "EDITOR_GALLERY_PICKER_LAYER_BODY": "Katman olarak eklemek için bir görsel seçin.",
   "EDITOR_GALLERY_PICKER_LAYER_EMPTY": "Henüz görsel yok. Yüklediğiniz görseller burada görünür.",

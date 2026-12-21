@@ -407,7 +407,7 @@
   "EDITOR_DROP_HINT": "รูปภาพและวิดีโอ แก้ไขบนอุปกรณ์ของคุณ",
   "EDITOR_CHOOSE_FROM_GALLERY": "เลือกจากแกลเลอรีของคุณ",
   "EDITOR_GALLERY_PICKER_HEADING": "แกลเลอรีของคุณ",
-  "EDITOR_GALLERY_PICKER_BODY": "เลือกรูปภาพหรือคลิปที่จะแก้ไข ต้นฉบับของคุณจะยังคงเหมือนเดิม",
+  "EDITOR_GALLERY_PICKER_BODY": "เลือกหนึ่งรายการเพื่อแก้ไขสำเนา",
   "EDITOR_GALLERY_PICKER_EMPTY": "ยังไม่มีอะไรให้แก้ไข รูปภาพและคลิปที่คุณอัปโหลดจะแสดงที่นี่",
   "EDITOR_GALLERY_PICKER_LAYER_BODY": "เลือกรูปภาพที่จะเพิ่มเป็นเลเยอร์",
   "EDITOR_GALLERY_PICKER_LAYER_EMPTY": "ยังไม่มีรูปภาพ รูปภาพที่คุณอัปโหลดจะแสดงที่นี่",

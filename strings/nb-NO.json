@@ -407,7 +407,7 @@
   "EDITOR_DROP_HINT": "Bilder og videoer, redigert på enheten din",
   "EDITOR_CHOOSE_FROM_GALLERY": "Velg fra galleriet ditt",
   "EDITOR_GALLERY_PICKER_HEADING": "Galleriet ditt",
-  "EDITOR_GALLERY_PICKER_BODY": "Velg et bilde eller klipp du vil redigere. Originalen forblir som den er.",
+  "EDITOR_GALLERY_PICKER_BODY": "Velg ett for å redigere en kopi.",
   "EDITOR_GALLERY_PICKER_EMPTY": "Ingenting å redigere ennå. Bilder og klipp du laster opp, vises her.",
   "EDITOR_GALLERY_PICKER_LAYER_BODY": "Velg et bilde du vil legge til som et lag.",
   "EDITOR_GALLERY_PICKER_LAYER_EMPTY": "Ingen bilder ennå. Bilder du laster opp, vises her.",

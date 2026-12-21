@@ -407,7 +407,7 @@
   "EDITOR_DROP_HINT": "Hình ảnh và video, được chỉnh sửa trên thiết bị của bạn",
   "EDITOR_CHOOSE_FROM_GALLERY": "Chọn từ thư viện của bạn",
   "EDITOR_GALLERY_PICKER_HEADING": "Thư viện của bạn",
-  "EDITOR_GALLERY_PICKER_BODY": "Chọn một hình ảnh hoặc clip để chỉnh sửa. Bản gốc của bạn vẫn được giữ nguyên.",
+  "EDITOR_GALLERY_PICKER_BODY": "Chọn mục để chỉnh sửa bản sao.",
   "EDITOR_GALLERY_PICKER_EMPTY": "Chưa có gì để chỉnh sửa. Hình ảnh và clip bạn tải lên sẽ hiển thị ở đây.",
   "EDITOR_GALLERY_PICKER_LAYER_BODY": "Chọn một hình ảnh để thêm làm lớp.",
   "EDITOR_GALLERY_PICKER_LAYER_EMPTY": "Chưa có hình ảnh nào. Hình ảnh bạn tải lên sẽ hiển thị ở đây.",

@@ -407,7 +407,7 @@
   "EDITOR_DROP_HINT": "Imagens e vídeos, editados no seu dispositivo",
   "EDITOR_CHOOSE_FROM_GALLERY": "Escolher da sua galeria",
   "EDITOR_GALLERY_PICKER_HEADING": "A sua galeria",
-  "EDITOR_GALLERY_PICKER_BODY": "Escolha uma imagem ou um clip para editar. O seu original fica como está.",
+  "EDITOR_GALLERY_PICKER_BODY": "Escolha um para editar uma cópia.",
   "EDITOR_GALLERY_PICKER_EMPTY": "Ainda não há nada para editar. As imagens e os clips que carregar aparecem aqui.",
   "EDITOR_GALLERY_PICKER_LAYER_BODY": "Escolha uma imagem para adicionar como camada.",
   "EDITOR_GALLERY_PICKER_LAYER_EMPTY": "Ainda não há imagens. As imagens que carregar aparecem aqui.",

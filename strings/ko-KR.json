@@ -407,7 +407,7 @@
   "EDITOR_DROP_HINT": "이미지와 동영상을 기기에서 편집",
   "EDITOR_CHOOSE_FROM_GALLERY": "갤러리에서 선택",
   "EDITOR_GALLERY_PICKER_HEADING": "내 갤러리",
-  "EDITOR_GALLERY_PICKER_BODY": "편집할 이미지나 클립을 선택하세요. 원본은 그대로 유지됩니다.",
+  "EDITOR_GALLERY_PICKER_BODY": "하나를 선택해 사본을 편집하세요.",
   "EDITOR_GALLERY_PICKER_EMPTY": "아직 편집할 항목이 없습니다. 업로드한 이미지와 클립이 여기에 표시됩니다.",
   "EDITOR_GALLERY_PICKER_LAYER_BODY": "레이어로 추가할 이미지를 선택하세요.",
   "EDITOR_GALLERY_PICKER_LAYER_EMPTY": "아직 이미지가 없습니다. 업로드한 이미지가 여기에 표시됩니다.",

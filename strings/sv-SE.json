@@ -407,7 +407,7 @@
   "EDITOR_DROP_HINT": "Bilder och videor, redigerade på din enhet",
   "EDITOR_CHOOSE_FROM_GALLERY": "Välj från ditt galleri",
   "EDITOR_GALLERY_PICKER_HEADING": "Ditt galleri",
-  "EDITOR_GALLERY_PICKER_BODY": "Välj en bild eller ett klipp att redigera. Ditt original förblir som det är.",
+  "EDITOR_GALLERY_PICKER_BODY": "Välj en för att redigera en kopia.",
   "EDITOR_GALLERY_PICKER_EMPTY": "Inget att redigera än. Bilder och klipp du laddar upp visas här.",
   "EDITOR_GALLERY_PICKER_LAYER_BODY": "Välj en bild att lägga till som ett lager.",
   "EDITOR_GALLERY_PICKER_LAYER_EMPTY": "Inga bilder än. Bilder du laddar upp visas här.",

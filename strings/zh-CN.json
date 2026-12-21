@@ -407,7 +407,7 @@
   "EDITOR_DROP_HINT": "图片和视频，在你的设备上编辑",
   "EDITOR_CHOOSE_FROM_GALLERY": "从画廊中选择",
   "EDITOR_GALLERY_PICKER_HEADING": "你的画廊",
-  "EDITOR_GALLERY_PICKER_BODY": "选择要编辑的图片或片段。你的原文件会保持不变。",
+  "EDITOR_GALLERY_PICKER_BODY": "选择一个，编辑它的副本。",
   "EDITOR_GALLERY_PICKER_EMPTY": "还没有可编辑的内容。你上传的图片和片段会显示在这里。",
   "EDITOR_GALLERY_PICKER_LAYER_BODY": "选择要添加为图层的图片。",
   "EDITOR_GALLERY_PICKER_LAYER_EMPTY": "还没有图片。你上传的图片会显示在这里。",

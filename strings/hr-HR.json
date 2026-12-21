@@ -407,7 +407,7 @@
   "EDITOR_DROP_HINT": "Slike i videozapisi, uređeni na vašem uređaju",
   "EDITOR_CHOOSE_FROM_GALLERY": "Odaberi iz svoje galerije",
   "EDITOR_GALLERY_PICKER_HEADING": "Tvoja galerija",
-  "EDITOR_GALLERY_PICKER_BODY": "Odaberi sliku ili klip za uređivanje. Tvoj izvornik ostaje netaknut.",
+  "EDITOR_GALLERY_PICKER_BODY": "Odaberi jedno i uredi kopiju.",
   "EDITOR_GALLERY_PICKER_EMPTY": "Još nema ničega za uređivanje. Slike i klipovi koje preneseš prikazuju se ovdje.",
   "EDITOR_GALLERY_PICKER_LAYER_BODY": "Odaberi sliku koju želiš dodati kao sloj.",
   "EDITOR_GALLERY_PICKER_LAYER_EMPTY": "Još nema slika. Slike koje preneseš prikazuju se ovdje.",

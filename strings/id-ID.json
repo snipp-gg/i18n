@@ -407,7 +407,7 @@
   "EDITOR_DROP_HINT": "Gambar dan video, diedit di perangkat Anda",
   "EDITOR_CHOOSE_FROM_GALLERY": "Pilih dari galeri Anda",
   "EDITOR_GALLERY_PICKER_HEADING": "Galeri Anda",
-  "EDITOR_GALLERY_PICKER_BODY": "Pilih gambar atau klip untuk diedit. File asli Anda tetap seperti semula.",
+  "EDITOR_GALLERY_PICKER_BODY": "Pilih satu lalu edit salinannya.",
   "EDITOR_GALLERY_PICKER_EMPTY": "Belum ada yang bisa diedit. Gambar dan klip yang Anda unggah akan muncul di sini.",
   "EDITOR_GALLERY_PICKER_LAYER_BODY": "Pilih gambar untuk ditambahkan sebagai lapisan.",
   "EDITOR_GALLERY_PICKER_LAYER_EMPTY": "Belum ada gambar. Gambar yang Anda unggah akan muncul di sini.",

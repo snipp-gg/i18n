@@ -407,7 +407,7 @@
   "EDITOR_DROP_HINT": "Immagini e video, modificati sul tuo dispositivo",
   "EDITOR_CHOOSE_FROM_GALLERY": "Scegli dalla tua galleria",
   "EDITOR_GALLERY_PICKER_HEADING": "La tua galleria",
-  "EDITOR_GALLERY_PICKER_BODY": "Scegli un'immagine o una clip da modificare. L'originale resta com'è.",
+  "EDITOR_GALLERY_PICKER_BODY": "Scegline uno e modifica una copia.",
   "EDITOR_GALLERY_PICKER_EMPTY": "Ancora niente da modificare. Le immagini e le clip che carichi compaiono qui.",
   "EDITOR_GALLERY_PICKER_LAYER_BODY": "Scegli un'immagine da aggiungere come livello.",
   "EDITOR_GALLERY_PICKER_LAYER_EMPTY": "Ancora nessuna immagine. Le immagini che carichi compaiono qui.",

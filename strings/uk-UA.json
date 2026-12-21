@@ -407,7 +407,7 @@
   "EDITOR_DROP_HINT": "Зображення та відео, що редагуються на вашому пристрої",
   "EDITOR_CHOOSE_FROM_GALLERY": "Вибрати з галереї",
   "EDITOR_GALLERY_PICKER_HEADING": "Ваша галерея",
-  "EDITOR_GALLERY_PICKER_BODY": "Виберіть зображення або кліп для редагування. Оригінал залишиться без змін.",
+  "EDITOR_GALLERY_PICKER_BODY": "Виберіть файл і редагуйте копію.",
   "EDITOR_GALLERY_PICKER_EMPTY": "Поки що нема чого редагувати. Тут з'являтимуться зображення та кліпи, які ви завантажите.",
   "EDITOR_GALLERY_PICKER_LAYER_BODY": "Виберіть зображення, щоб додати його як шар.",
   "EDITOR_GALLERY_PICKER_LAYER_EMPTY": "Зображень поки немає. Тут з'являтимуться зображення, які ви завантажите.",

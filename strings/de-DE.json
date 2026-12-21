@@ -407,7 +407,7 @@
   "EDITOR_DROP_HINT": "Bilder und Videos, bearbeitet auf deinem Gerät",
   "EDITOR_CHOOSE_FROM_GALLERY": "Aus deiner Galerie auswählen",
   "EDITOR_GALLERY_PICKER_HEADING": "Deine Galerie",
-  "EDITOR_GALLERY_PICKER_BODY": "Wähle ein Bild oder einen Clip zum Bearbeiten aus. Dein Original bleibt, wie es ist.",
+  "EDITOR_GALLERY_PICKER_BODY": "Wähle eins und bearbeite die Kopie.",
   "EDITOR_GALLERY_PICKER_EMPTY": "Noch nichts zum Bearbeiten. Bilder und Clips, die du hochlädst, erscheinen hier.",
   "EDITOR_GALLERY_PICKER_LAYER_BODY": "Wähle ein Bild aus, das du als Ebene hinzufügen möchtest.",
   "EDITOR_GALLERY_PICKER_LAYER_EMPTY": "Noch keine Bilder. Bilder, die du hochlädst, erscheinen hier.",

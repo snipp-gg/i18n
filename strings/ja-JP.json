@@ -407,7 +407,7 @@
   "EDITOR_DROP_HINT": "画像と動画を、デバイス上で編集",
   "EDITOR_CHOOSE_FROM_GALLERY": "ギャラリーから選択",
   "EDITOR_GALLERY_PICKER_HEADING": "あなたのギャラリー",
-  "EDITOR_GALLERY_PICKER_BODY": "編集する画像またはクリップを選択してください。元のファイルはそのまま残ります。",
+  "EDITOR_GALLERY_PICKER_BODY": "選択するとコピーを編集できます。",
   "EDITOR_GALLERY_PICKER_EMPTY": "まだ編集できるものはありません。アップロードした画像やクリップがここに表示されます。",
   "EDITOR_GALLERY_PICKER_LAYER_BODY": "レイヤーとして追加する画像を選択してください。",
   "EDITOR_GALLERY_PICKER_LAYER_EMPTY": "まだ画像はありません。アップロードした画像がここに表示されます。",
