@@ -360,6 +360,8 @@
   "MODAL_EMBED_BUILDER_TITLE_LABEL": "Tiêu đề",
   "MODAL_EMBED_BUILDER_DESCRIPTION_LABEL": "Mô tả",
   "MODAL_EMBED_BUILDER_THEME_COLOR_LABEL": "Màu chủ đề",
+  "MODAL_EMBED_BUILDER_AVATAR_LABEL": "Hiện ảnh đại diện",
+  "MODAL_EMBED_BUILDER_AVATAR_HINT": "Hiện ảnh đại diện của bạn bên cạnh phần văn bản trong bản xem trước trên Discord.",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "Nút",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Các nút liên kết bên dưới bản xem trước bài đăng của bạn trên Discord. Liên kết có thể dẫn đến các trang web như YouTube, X, Twitch hoặc GitHub.",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "Mỗi nút cần có nhãn và liên kết đến một trang web được hỗ trợ, như YouTube hoặc X.",

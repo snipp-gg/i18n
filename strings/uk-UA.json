@@ -360,6 +360,8 @@
   "MODAL_EMBED_BUILDER_TITLE_LABEL": "Заголовок",
   "MODAL_EMBED_BUILDER_DESCRIPTION_LABEL": "Опис",
   "MODAL_EMBED_BUILDER_THEME_COLOR_LABEL": "Колір теми",
+  "MODAL_EMBED_BUILDER_AVATAR_LABEL": "Показувати аватар",
+  "MODAL_EMBED_BUILDER_AVATAR_HINT": "Показує ваше зображення профілю поруч із текстом у попередньому перегляді в Discord.",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "Кнопки",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Кнопки-посилання під попереднім переглядом ваших дописів у Discord. Посилання можуть вести на такі сайти, як YouTube, X, Twitch або GitHub.",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "Кожна кнопка повинна мати напис і посилання на підтримуваний сайт, наприклад YouTube або X.",

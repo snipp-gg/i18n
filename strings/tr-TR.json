@@ -360,6 +360,8 @@
   "MODAL_EMBED_BUILDER_TITLE_LABEL": "Başlık",
   "MODAL_EMBED_BUILDER_DESCRIPTION_LABEL": "Açıklama",
   "MODAL_EMBED_BUILDER_THEME_COLOR_LABEL": "Tema Rengi",
+  "MODAL_EMBED_BUILDER_AVATAR_LABEL": "Avatarı Göster",
+  "MODAL_EMBED_BUILDER_AVATAR_HINT": "Discord önizlemelerinde profil resminizi metnin yanında gösterir.",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "Düğmeler",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Discord'daki gönderi önizlemelerinizin altında görünen bağlantı düğmeleri. Bağlantılar YouTube, X, Twitch veya GitHub gibi sitelere gidebilir.",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "Her düğmenin bir etiketi ve YouTube veya X gibi desteklenen bir siteye bağlantısı olmalıdır.",

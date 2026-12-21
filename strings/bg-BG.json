@@ -360,6 +360,8 @@
   "MODAL_EMBED_BUILDER_TITLE_LABEL": "Заглавие",
   "MODAL_EMBED_BUILDER_DESCRIPTION_LABEL": "Описание",
   "MODAL_EMBED_BUILDER_THEME_COLOR_LABEL": "Цвят на темата",
+  "MODAL_EMBED_BUILDER_AVATAR_LABEL": "Показване на аватара",
+  "MODAL_EMBED_BUILDER_AVATAR_HINT": "Показва профилната ви снимка до текста във визуализациите в Discord.",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "Бутони",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Бутони с връзки под визуализациите на публикациите ви в Discord. Връзките могат да водят към сайтове като YouTube, X, Twitch или GitHub.",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "Всеки бутон трябва да има надпис и връзка към поддържан сайт, като YouTube или X.",

@@ -360,6 +360,8 @@
   "MODAL_EMBED_BUILDER_TITLE_LABEL": "Otsikko",
   "MODAL_EMBED_BUILDER_DESCRIPTION_LABEL": "Kuvaus",
   "MODAL_EMBED_BUILDER_THEME_COLOR_LABEL": "Teemaväri",
+  "MODAL_EMBED_BUILDER_AVATAR_LABEL": "Näytä avatar",
+  "MODAL_EMBED_BUILDER_AVATAR_HINT": "Näyttää profiilikuvasi tekstin vieressä Discordin esikatseluissa.",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "Painikkeet",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Linkkipainikkeet julkaisujesi esikatselujen alla Discordissa. Linkit voivat johtaa esimerkiksi YouTubeen, X:ään, Twitchiin tai GitHubiin.",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "Jokaisella painikkeella on oltava teksti ja linkki tuetulle sivustolle, kuten YouTubeen tai X:ään.",

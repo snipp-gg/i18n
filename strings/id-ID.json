@@ -360,6 +360,8 @@
   "MODAL_EMBED_BUILDER_TITLE_LABEL": "Judul",
   "MODAL_EMBED_BUILDER_DESCRIPTION_LABEL": "Deskripsi",
   "MODAL_EMBED_BUILDER_THEME_COLOR_LABEL": "Warna Tema",
+  "MODAL_EMBED_BUILDER_AVATAR_LABEL": "Tampilkan Avatar",
+  "MODAL_EMBED_BUILDER_AVATAR_HINT": "Menampilkan foto profil Anda di samping teks dalam pratinjau Discord.",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "Tombol",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Tombol tautan di bawah pratinjau postingan Anda di Discord. Tautan dapat mengarah ke situs seperti YouTube, X, Twitch, atau GitHub.",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "Setiap tombol memerlukan label dan tautan ke situs yang didukung, seperti YouTube atau X.",

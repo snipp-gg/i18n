@@ -360,6 +360,8 @@
   "MODAL_EMBED_BUILDER_TITLE_LABEL": "Заголовок",
   "MODAL_EMBED_BUILDER_DESCRIPTION_LABEL": "Описание",
   "MODAL_EMBED_BUILDER_THEME_COLOR_LABEL": "Цвет темы",
+  "MODAL_EMBED_BUILDER_AVATAR_LABEL": "Показывать аватар",
+  "MODAL_EMBED_BUILDER_AVATAR_HINT": "Показывает ваше изображение профиля рядом с текстом в предпросмотрах Discord.",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "Кнопки",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Кнопки-ссылки под предпросмотром ваших постов в Discord. Ссылки могут вести на такие сайты, как YouTube, X, Twitch или GitHub.",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "У каждой кнопки должны быть надпись и ссылка на поддерживаемый сайт, например YouTube или X.",

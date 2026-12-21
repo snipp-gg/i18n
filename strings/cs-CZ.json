@@ -360,6 +360,8 @@
   "MODAL_EMBED_BUILDER_TITLE_LABEL": "Název",
   "MODAL_EMBED_BUILDER_DESCRIPTION_LABEL": "Popis",
   "MODAL_EMBED_BUILDER_THEME_COLOR_LABEL": "Barva motivu",
+  "MODAL_EMBED_BUILDER_AVATAR_LABEL": "Zobrazit avatar",
+  "MODAL_EMBED_BUILDER_AVATAR_HINT": "Zobrazí váš profilový obrázek vedle textu v náhledech na Discordu.",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "Tlačítka",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Tlačítka s odkazy pod náhledy vašich příspěvků na Discordu. Odkazy mohou vést na weby jako YouTube, X, Twitch nebo GitHub.",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "Každé tlačítko musí mít popisek a odkaz na podporovaný web, například YouTube nebo X.",

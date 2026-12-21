@@ -360,6 +360,8 @@
   "MODAL_EMBED_BUILDER_TITLE_LABEL": "Τίτλος",
   "MODAL_EMBED_BUILDER_DESCRIPTION_LABEL": "Περιγραφή",
   "MODAL_EMBED_BUILDER_THEME_COLOR_LABEL": "Χρώμα Θέματος",
+  "MODAL_EMBED_BUILDER_AVATAR_LABEL": "Εμφάνιση Avatar",
+  "MODAL_EMBED_BUILDER_AVATAR_HINT": "Εμφανίζει την εικόνα προφίλ σας δίπλα στο κείμενο στις προεπισκοπήσεις του Discord.",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "Κουμπιά",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Κουμπιά συνδέσμων κάτω από τις προεπισκοπήσεις των αναρτήσεών σας στο Discord. Οι σύνδεσμοι μπορούν να οδηγούν σε ιστότοπους όπως YouTube, X, Twitch ή GitHub.",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "Κάθε κουμπί χρειάζεται ετικέτα και σύνδεσμο προς υποστηριζόμενο ιστότοπο, όπως YouTube ή X.",

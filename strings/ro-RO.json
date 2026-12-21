@@ -360,6 +360,8 @@
   "MODAL_EMBED_BUILDER_TITLE_LABEL": "Titlu",
   "MODAL_EMBED_BUILDER_DESCRIPTION_LABEL": "Descriere",
   "MODAL_EMBED_BUILDER_THEME_COLOR_LABEL": "Culoarea temei",
+  "MODAL_EMBED_BUILDER_AVATAR_LABEL": "Afișează avatarul",
+  "MODAL_EMBED_BUILDER_AVATAR_HINT": "Afișează poza ta de profil lângă text în previzualizările de pe Discord.",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "Butoane",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Butoane cu linkuri sub previzualizările postărilor tale pe Discord. Linkurile pot duce către site-uri precum YouTube, X, Twitch sau GitHub.",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "Fiecare buton are nevoie de o etichetă și de un link către un site acceptat, precum YouTube sau X.",

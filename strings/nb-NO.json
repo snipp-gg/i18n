@@ -360,6 +360,8 @@
   "MODAL_EMBED_BUILDER_TITLE_LABEL": "Tittel",
   "MODAL_EMBED_BUILDER_DESCRIPTION_LABEL": "Beskrivelse",
   "MODAL_EMBED_BUILDER_THEME_COLOR_LABEL": "Temafarge",
+  "MODAL_EMBED_BUILDER_AVATAR_LABEL": "Vis avatar",
+  "MODAL_EMBED_BUILDER_AVATAR_HINT": "Viser profilbildet ditt ved siden av teksten i forhåndsvisninger i Discord.",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "Knapper",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Lenkeknapper under forhåndsvisningene av innleggene dine i Discord. Lenkene kan gå til nettsteder som YouTube, X, Twitch eller GitHub.",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "Hver knapp trenger en etikett og en lenke til et støttet nettsted, som YouTube eller X.",

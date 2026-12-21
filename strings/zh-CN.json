@@ -360,6 +360,8 @@
   "MODAL_EMBED_BUILDER_TITLE_LABEL": "标题",
   "MODAL_EMBED_BUILDER_DESCRIPTION_LABEL": "描述",
   "MODAL_EMBED_BUILDER_THEME_COLOR_LABEL": "主题颜色",
+  "MODAL_EMBED_BUILDER_AVATAR_LABEL": "显示头像",
+  "MODAL_EMBED_BUILDER_AVATAR_HINT": "在 Discord 预览中，将您的头像显示在文字旁边。",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "按钮",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "显示在 Discord 帖子预览下方的链接按钮。链接可以指向 YouTube、X、Twitch 或 GitHub 等网站。",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "每个按钮都需要填写按钮文字，并链接到受支持的网站，例如 YouTube 或 X。",

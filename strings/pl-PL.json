@@ -360,6 +360,8 @@
   "MODAL_EMBED_BUILDER_TITLE_LABEL": "Tytuł",
   "MODAL_EMBED_BUILDER_DESCRIPTION_LABEL": "Opis",
   "MODAL_EMBED_BUILDER_THEME_COLOR_LABEL": "Kolor Motywu",
+  "MODAL_EMBED_BUILDER_AVATAR_LABEL": "Pokaż Awatar",
+  "MODAL_EMBED_BUILDER_AVATAR_HINT": "Wyświetla Twoje zdjęcie profilowe obok tekstu w podglądach na Discordzie.",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "Przyciski",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Przyciski z linkami pod podglądami Twoich postów na Discordzie. Linki mogą prowadzić do stron takich jak YouTube, X, Twitch czy GitHub.",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "Każdy przycisk musi mieć etykietę i link do obsługiwanej strony, takiej jak YouTube czy X.",

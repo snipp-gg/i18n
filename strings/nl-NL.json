@@ -360,6 +360,8 @@
   "MODAL_EMBED_BUILDER_TITLE_LABEL": "Titel",
   "MODAL_EMBED_BUILDER_DESCRIPTION_LABEL": "Beschrijving",
   "MODAL_EMBED_BUILDER_THEME_COLOR_LABEL": "Themakleur",
+  "MODAL_EMBED_BUILDER_AVATAR_LABEL": "Avatar tonen",
+  "MODAL_EMBED_BUILDER_AVATAR_HINT": "Toont je profielfoto naast de tekst in Discord-voorbeelden.",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "Knoppen",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Linkknoppen onder je postvoorbeelden in Discord. Links kunnen naar sites als YouTube, X, Twitch of GitHub gaan.",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "Elke knop heeft een label en een link naar een ondersteunde site nodig, zoals YouTube of X.",

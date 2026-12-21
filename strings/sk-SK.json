@@ -360,6 +360,8 @@
   "MODAL_EMBED_BUILDER_TITLE_LABEL": "Názov",
   "MODAL_EMBED_BUILDER_DESCRIPTION_LABEL": "Popis",
   "MODAL_EMBED_BUILDER_THEME_COLOR_LABEL": "Farba témy",
+  "MODAL_EMBED_BUILDER_AVATAR_LABEL": "Zobraziť avatar",
+  "MODAL_EMBED_BUILDER_AVATAR_HINT": "Zobrazí tvoj profilový obrázok vedľa textu v náhľadoch v Discorde.",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "Tlačidlá",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Tlačidlá s odkazmi pod náhľadmi tvojich príspevkov v Discorde. Odkazy môžu viesť na weby ako YouTube, X, Twitch alebo GitHub.",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "Každé tlačidlo potrebuje popisok a odkaz na podporovaný web, napríklad YouTube alebo X.",

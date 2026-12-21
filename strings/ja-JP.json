@@ -360,6 +360,8 @@
   "MODAL_EMBED_BUILDER_TITLE_LABEL": "タイトル",
   "MODAL_EMBED_BUILDER_DESCRIPTION_LABEL": "説明",
   "MODAL_EMBED_BUILDER_THEME_COLOR_LABEL": "テーマカラー",
+  "MODAL_EMBED_BUILDER_AVATAR_LABEL": "アバターを表示",
+  "MODAL_EMBED_BUILDER_AVATAR_HINT": "Discordのプレビューで、テキストの横にプロフィール画像を表示します。",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "ボタン",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Discordの投稿プレビューの下に表示されるリンクボタンです。リンク先にはYouTube、X、Twitch、GitHubなどのサイトを指定できます。",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "各ボタンにはラベルと、YouTubeやXなど対応サイトへのリンクが必要です。",

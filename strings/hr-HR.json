@@ -360,6 +360,8 @@
   "MODAL_EMBED_BUILDER_TITLE_LABEL": "Naslov",
   "MODAL_EMBED_BUILDER_DESCRIPTION_LABEL": "Opis",
   "MODAL_EMBED_BUILDER_THEME_COLOR_LABEL": "Boja teme",
+  "MODAL_EMBED_BUILDER_AVATAR_LABEL": "Prikaži avatar",
+  "MODAL_EMBED_BUILDER_AVATAR_HINT": "Prikazuje tvoju profilnu sliku uz tekst u pretpregledima na Discordu.",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "Gumbi",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Gumbi s poveznicama ispod pretpregleda tvojih objava na Discordu. Poveznice mogu voditi na stranice kao što su YouTube, X, Twitch ili GitHub.",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "Svaki gumb mora imati oznaku i poveznicu na podržanu stranicu, kao što su YouTube ili X.",

@@ -360,6 +360,8 @@
   "MODAL_EMBED_BUILDER_TITLE_LABEL": "Titel",
   "MODAL_EMBED_BUILDER_DESCRIPTION_LABEL": "Beschreibung",
   "MODAL_EMBED_BUILDER_THEME_COLOR_LABEL": "Designfarbe",
+  "MODAL_EMBED_BUILDER_AVATAR_LABEL": "Avatar Anzeigen",
+  "MODAL_EMBED_BUILDER_AVATAR_HINT": "Zeigt dein Profilbild neben dem Text in Discord-Vorschauen an.",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "Buttons",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Link-Buttons unter deinen Beitragsvorschauen auf Discord. Links können zu Seiten wie YouTube, X, Twitch oder GitHub führen.",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "Jeder Button braucht eine Beschriftung und einen Link zu einer unterstützten Seite wie YouTube oder X.",
