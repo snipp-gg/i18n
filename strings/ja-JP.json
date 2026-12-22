@@ -2852,7 +2852,7 @@
   "USER_ACTIONS_MENU_HIDE_FROM_DISCOVER": "Hide from Discover",
   "USER_ACTIONS_MENU_SHOW_IN_DISCOVER": "Show in Discover",
   "NOTIFICATIONS_META_DESC": "Your follows, likes, comments, and account updates on Snipp.",
-  "NOTIFICATIONS_DESCRIPTION": "Everything that happened on your account.",
+  "NOTIFICATIONS_DESCRIPTION": "Activity on your account.",
   "NOTIFICATIONS_EMPTY": "Nothing here yet.",
   "NOTIFICATIONS_ERROR_LOAD": "Failed to load notifications. Please try again.",
   "NOTIFICATIONS_FOLLOW": "followed you",
