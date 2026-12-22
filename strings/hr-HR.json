@@ -2869,7 +2869,7 @@
   "NOTIFICATIONS_MENTION": "te je spomenuo",
   "NOTIFICATIONS_REPLYING_TO_POST": "Odgovor na tvoju objavu",
   "NOTIFICATIONS_POST_SHARED": "je podijelio objavu s tobom",
-  "NOTIFICATIONS_LIVE": "je uživo",
+  "NOTIFICATIONS_LIVE": "je krenuo uživo",
   "NOTIFICATIONS_POST_MODERATED": "Tvoja je objava uklonjena zbog kršenja pravila.",
   "NOTIFICATIONS_POST_AUTO_MODERATED": "Naši zaštitni mehanizmi uklonili su tvoju objavu. To se ponekad dogodi i sa sigurnim objavama. Kontaktiraj podršku kako bi je pregledali.",
   "NOTIFICATIONS_POST_RESTRICTED": "Tvoja je objava ograničena i više se ne prikazuje na stranici Otkrij.",

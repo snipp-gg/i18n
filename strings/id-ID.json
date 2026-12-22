@@ -2869,7 +2869,7 @@
   "NOTIFICATIONS_MENTION": "menyebut Anda",
   "NOTIFICATIONS_REPLYING_TO_POST": "Membalas postingan Anda",
   "NOTIFICATIONS_POST_SHARED": "membagikan postingan kepada Anda",
-  "NOTIFICATIONS_LIVE": "sedang live",
+  "NOTIFICATIONS_LIVE": "memulai live",
   "NOTIFICATIONS_POST_MODERATED": "Postingan Anda dihapus karena melanggar aturan.",
   "NOTIFICATIONS_POST_AUTO_MODERATED": "Sistem pengaman kami menghapus postingan Anda. Hal ini terkadang terjadi pada postingan yang aman. Hubungi bantuan agar ditinjau.",
   "NOTIFICATIONS_POST_RESTRICTED": "Postingan Anda dibatasi dan tidak lagi muncul di Jelajahi.",

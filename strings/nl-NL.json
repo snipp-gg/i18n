@@ -2869,7 +2869,7 @@
   "NOTIFICATIONS_MENTION": "heeft je vermeld",
   "NOTIFICATIONS_REPLYING_TO_POST": "Reactie op je post",
   "NOTIFICATIONS_POST_SHARED": "heeft een post met je gedeeld",
-  "NOTIFICATIONS_LIVE": "is nu live",
+  "NOTIFICATIONS_LIVE": "is live gegaan",
   "NOTIFICATIONS_POST_MODERATED": "Je post is verwijderd wegens overtreding van de regels.",
   "NOTIFICATIONS_POST_AUTO_MODERATED": "Onze beveiligingsmaatregelen hebben je post verwijderd. Dat gebeurt soms ook bij veilige posts. Neem contact op met support om deze te laten beoordelen.",
   "NOTIFICATIONS_POST_RESTRICTED": "Je post is beperkt en verschijnt niet meer in Ontdekken.",

@@ -2869,7 +2869,7 @@
   "NOTIFICATIONS_MENTION": "提到了您",
   "NOTIFICATIONS_REPLYING_TO_POST": "回复您的帖子",
   "NOTIFICATIONS_POST_SHARED": "与您分享了一条帖子",
-  "NOTIFICATIONS_LIVE": "正在直播",
+  "NOTIFICATIONS_LIVE": "开始了直播",
   "NOTIFICATIONS_POST_MODERATED": "您的帖子因违反规则已被移除。",
   "NOTIFICATIONS_POST_AUTO_MODERATED": "我们的安全防护机制移除了您的帖子。这种情况有时也会发生在安全的帖子上。请联系客服进行审核。",
   "NOTIFICATIONS_POST_RESTRICTED": "您的帖子已被限制，不再显示在“发现”页面中。",

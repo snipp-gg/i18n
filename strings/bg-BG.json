@@ -2869,7 +2869,7 @@
   "NOTIFICATIONS_MENTION": "ви спомена",
   "NOTIFICATIONS_REPLYING_TO_POST": "В отговор на публикацията ви",
   "NOTIFICATIONS_POST_SHARED": "сподели публикация с вас",
-  "NOTIFICATIONS_LIVE": "е на живо",
+  "NOTIFICATIONS_LIVE": "излезе на живо",
   "NOTIFICATIONS_POST_MODERATED": "Публикацията ви беше премахната заради нарушение на правилата.",
   "NOTIFICATIONS_POST_AUTO_MODERATED": "Нашите защитни механизми премахнаха публикацията ви. Понякога това се случва и с безопасни публикации. Свържете се с поддръжката, за да бъде прегледана.",
   "NOTIFICATIONS_POST_RESTRICTED": "Публикацията ви беше ограничена и вече не се показва в страницата Откриване.",

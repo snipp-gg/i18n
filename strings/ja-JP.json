@@ -2869,7 +2869,7 @@
   "NOTIFICATIONS_MENTION": "さんがあなたをメンションしました",
   "NOTIFICATIONS_REPLYING_TO_POST": "あなたの投稿への返信",
   "NOTIFICATIONS_POST_SHARED": "さんがあなたに投稿を共有しました",
-  "NOTIFICATIONS_LIVE": "さんがライブ配信中です",
+  "NOTIFICATIONS_LIVE": "さんがライブ配信を開始しました",
   "NOTIFICATIONS_POST_MODERATED": "あなたの投稿はルール違反のため削除されました。",
   "NOTIFICATIONS_POST_AUTO_MODERATED": "あなたの投稿は当社の保護機能により削除されました。安全な投稿でもこのようなことが起こる場合があります。再審査をご希望の場合は、サポートにお問い合わせください。",
   "NOTIFICATIONS_POST_RESTRICTED": "あなたの投稿は制限され、「見つける」ページに表示されなくなりました。",

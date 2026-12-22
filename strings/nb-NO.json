@@ -2869,7 +2869,7 @@
   "NOTIFICATIONS_MENTION": "nevnte deg",
   "NOTIFICATIONS_REPLYING_TO_POST": "Svar på innlegget ditt",
   "NOTIFICATIONS_POST_SHARED": "delte et innlegg med deg",
-  "NOTIFICATIONS_LIVE": "sender direkte",
+  "NOTIFICATIONS_LIVE": "begynte å sende direkte",
   "NOTIFICATIONS_POST_MODERATED": "Innlegget ditt ble fjernet for regelbrudd.",
   "NOTIFICATIONS_POST_AUTO_MODERATED": "Sikkerhetsmekanismene våre fjernet innlegget ditt. Dette skjer noen ganger med trygge innlegg også. Kontakt brukerstøtte for å få det vurdert.",
   "NOTIFICATIONS_POST_RESTRICTED": "Innlegget ditt ble begrenset og vises ikke lenger i Utforsk.",

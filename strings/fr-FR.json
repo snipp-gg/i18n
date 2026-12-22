@@ -2869,7 +2869,7 @@
   "NOTIFICATIONS_MENTION": "vous a mentionné",
   "NOTIFICATIONS_REPLYING_TO_POST": "En réponse à votre post",
   "NOTIFICATIONS_POST_SHARED": "a partagé un post avec vous",
-  "NOTIFICATIONS_LIVE": "est en direct",
+  "NOTIFICATIONS_LIVE": "est passé en direct",
   "NOTIFICATIONS_POST_MODERATED": "Votre post a été supprimé pour non-respect des règles.",
   "NOTIFICATIONS_POST_AUTO_MODERATED": "Nos dispositifs de protection ont supprimé votre post. Cela arrive parfois avec des posts sans danger. Contactez l'assistance pour le faire examiner.",
   "NOTIFICATIONS_POST_RESTRICTED": "Votre post a été restreint et n'apparaît plus dans Découvrir.",

@@ -2869,7 +2869,7 @@
   "NOTIFICATIONS_MENTION": "te-a menționat",
   "NOTIFICATIONS_REPLYING_TO_POST": "Răspuns la postarea ta",
   "NOTIFICATIONS_POST_SHARED": "a distribuit o postare cu tine",
-  "NOTIFICATIONS_LIVE": "este live",
+  "NOTIFICATIONS_LIVE": "a intrat live",
   "NOTIFICATIONS_POST_MODERATED": "Postarea ta a fost eliminată pentru încălcarea regulilor.",
   "NOTIFICATIONS_POST_AUTO_MODERATED": "Sistemele noastre de protecție ți-au eliminat postarea. Uneori se întâmplă și cu postări sigure. Contactează asistența pentru a fi verificată.",
   "NOTIFICATIONS_POST_RESTRICTED": "Postarea ta a fost restricționată și nu mai apare în Descoperă.",

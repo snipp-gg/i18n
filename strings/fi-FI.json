@@ -2869,7 +2869,7 @@
   "NOTIFICATIONS_MENTION": "mainitsi sinut",
   "NOTIFICATIONS_REPLYING_TO_POST": "Vastaus julkaisuusi",
   "NOTIFICATIONS_POST_SHARED": "jakoi julkaisun kanssasi",
-  "NOTIFICATIONS_LIVE": "striimaa nyt",
+  "NOTIFICATIONS_LIVE": "aloitti striimin",
   "NOTIFICATIONS_POST_MODERATED": "Julkaisusi poistettiin sääntöjen rikkomisen vuoksi.",
   "NOTIFICATIONS_POST_AUTO_MODERATED": "Suojausmekanismimme poistivat julkaisusi. Näin käy joskus myös turvallisille julkaisuille. Ota yhteyttä tukeen, jotta se tarkistetaan.",
   "NOTIFICATIONS_POST_RESTRICTED": "Julkaisuasi rajoitettiin, eikä se enää näy Tutustu-sivulla.",
