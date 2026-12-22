@@ -2852,7 +2852,7 @@
   "USER_ACTIONS_MENU_HIDE_FROM_DISCOVER": "Ocultar de Descubrir",
   "USER_ACTIONS_MENU_SHOW_IN_DISCOVER": "Mostrar en Descubrir",
   "NOTIFICATIONS_META_DESC": "Tus seguidores, me gusta, comentarios y novedades de tu cuenta en Snipp.",
-  "NOTIFICATIONS_DESCRIPTION": "Todo lo que ha pasado en tu cuenta.",
+  "NOTIFICATIONS_DESCRIPTION": "Actividad en tu cuenta.",
   "NOTIFICATIONS_EMPTY": "Aquí no hay nada todavía.",
   "NOTIFICATIONS_ERROR_LOAD": "No se pudieron cargar las notificaciones. Inténtalo de nuevo.",
   "NOTIFICATIONS_FOLLOW": "te ha seguido",

@@ -2852,7 +2852,7 @@
   "USER_ACTIONS_MENU_HIDE_FROM_DISCOVER": "Skryť zo stránky Objavuj",
   "USER_ACTIONS_MENU_SHOW_IN_DISCOVER": "Zobraziť na stránke Objavuj",
   "NOTIFICATIONS_META_DESC": "Tvoji noví sledovatelia, označenia páči sa mi, komentáre a zmeny účtu na Snipp.",
-  "NOTIFICATIONS_DESCRIPTION": "Všetko, čo sa udialo na tvojom účte.",
+  "NOTIFICATIONS_DESCRIPTION": "Aktivita na tvojom účte.",
   "NOTIFICATIONS_EMPTY": "Zatiaľ tu nič nie je.",
   "NOTIFICATIONS_ERROR_LOAD": "Nepodarilo sa načítať upozornenia. Skús to znova.",
   "NOTIFICATIONS_FOLLOW": "ťa začal sledovať",

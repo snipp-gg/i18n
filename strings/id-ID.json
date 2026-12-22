@@ -2852,7 +2852,7 @@
   "USER_ACTIONS_MENU_HIDE_FROM_DISCOVER": "Sembunyikan dari Jelajahi",
   "USER_ACTIONS_MENU_SHOW_IN_DISCOVER": "Tampilkan di Jelajahi",
   "NOTIFICATIONS_META_DESC": "Pengikut, suka, komentar, dan pembaruan akun Anda di Snipp.",
-  "NOTIFICATIONS_DESCRIPTION": "Semua yang terjadi di akun Anda.",
+  "NOTIFICATIONS_DESCRIPTION": "Aktivitas di akun Anda.",
   "NOTIFICATIONS_EMPTY": "Belum ada apa pun di sini.",
   "NOTIFICATIONS_ERROR_LOAD": "Gagal memuat notifikasi. Silakan coba lagi.",
   "NOTIFICATIONS_FOLLOW": "mengikuti Anda",

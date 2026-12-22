@@ -2852,7 +2852,7 @@
   "USER_ACTIONS_MENU_HIDE_FROM_DISCOVER": "Verbergen in Ontdekken",
   "USER_ACTIONS_MENU_SHOW_IN_DISCOVER": "Tonen in Ontdekken",
   "NOTIFICATIONS_META_DESC": "Je volgers, likes, reacties en accountupdates op Snipp.",
-  "NOTIFICATIONS_DESCRIPTION": "Alles wat er op je account is gebeurd.",
+  "NOTIFICATIONS_DESCRIPTION": "Activiteit op je account.",
   "NOTIFICATIONS_EMPTY": "Nog niets hier.",
   "NOTIFICATIONS_ERROR_LOAD": "Meldingen laden mislukt. Probeer het opnieuw.",
   "NOTIFICATIONS_FOLLOW": "is je gaan volgen",

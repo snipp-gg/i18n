@@ -2852,7 +2852,7 @@
   "USER_ACTIONS_MENU_HIDE_FROM_DISCOVER": "Itago mula sa Tuklasin",
   "USER_ACTIONS_MENU_SHOW_IN_DISCOVER": "Ipakita sa Tuklasin",
   "NOTIFICATIONS_META_DESC": "Ang iyong mga follow, like, komento, at update sa account sa Snipp.",
-  "NOTIFICATIONS_DESCRIPTION": "Lahat ng nangyari sa iyong account.",
+  "NOTIFICATIONS_DESCRIPTION": "Aktibidad sa iyong account.",
   "NOTIFICATIONS_EMPTY": "Wala pa dito.",
   "NOTIFICATIONS_ERROR_LOAD": "Hindi na-load ang mga notification. Subukan ulit.",
   "NOTIFICATIONS_FOLLOW": "ay nag-follow sa iyo",

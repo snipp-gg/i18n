@@ -2852,7 +2852,7 @@
   "USER_ACTIONS_MENU_HIDE_FROM_DISCOVER": "「見つける」ページから非表示",
   "USER_ACTIONS_MENU_SHOW_IN_DISCOVER": "「見つける」ページに表示",
   "NOTIFICATIONS_META_DESC": "Snipp でのフォロー、いいね、コメント、アカウントの更新情報。",
-  "NOTIFICATIONS_DESCRIPTION": "アカウントで起きたことをすべて確認できます。",
+  "NOTIFICATIONS_DESCRIPTION": "アカウントのアクティビティ。",
   "NOTIFICATIONS_EMPTY": "まだ何もありません。",
   "NOTIFICATIONS_ERROR_LOAD": "通知の読み込みに失敗しました。もう一度お試しください。",
   "NOTIFICATIONS_FOLLOW": "さんがあなたをフォローしました",

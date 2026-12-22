@@ -2852,7 +2852,7 @@
   "USER_ACTIONS_MENU_HIDE_FROM_DISCOVER": "Sakrij sa stranice Otkrij",
   "USER_ACTIONS_MENU_SHOW_IN_DISCOVER": "Prikaži na stranici Otkrij",
   "NOTIFICATIONS_META_DESC": "Tvoji pratitelji, sviđanja, komentari i promjene računa na Snippu.",
-  "NOTIFICATIONS_DESCRIPTION": "Sve što se dogodilo na tvom računu.",
+  "NOTIFICATIONS_DESCRIPTION": "Aktivnost na tvom računu.",
   "NOTIFICATIONS_EMPTY": "Ovdje još nema ničega.",
   "NOTIFICATIONS_ERROR_LOAD": "Učitavanje obavijesti nije uspjelo. Pokušaj ponovno.",
   "NOTIFICATIONS_FOLLOW": "te je zapratio",

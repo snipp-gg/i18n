@@ -2852,7 +2852,7 @@
   "USER_ACTIONS_MENU_HIDE_FROM_DISCOVER": "Aus Entdecken Ausblenden",
   "USER_ACTIONS_MENU_SHOW_IN_DISCOVER": "In Entdecken Anzeigen",
   "NOTIFICATIONS_META_DESC": "Deine neuen Follower, Likes, Kommentare und Konto-Updates auf Snipp.",
-  "NOTIFICATIONS_DESCRIPTION": "Alles, was auf deinem Konto passiert ist.",
+  "NOTIFICATIONS_DESCRIPTION": "Aktivität auf deinem Konto.",
   "NOTIFICATIONS_EMPTY": "Hier ist noch nichts.",
   "NOTIFICATIONS_ERROR_LOAD": "Benachrichtigungen konnten nicht geladen werden. Bitte versuche es erneut.",
   "NOTIFICATIONS_FOLLOW": "folgt dir jetzt",

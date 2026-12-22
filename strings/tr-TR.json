@@ -2852,7 +2852,7 @@
   "USER_ACTIONS_MENU_HIDE_FROM_DISCOVER": "Keşfet'ten Gizle",
   "USER_ACTIONS_MENU_SHOW_IN_DISCOVER": "Keşfet'te Göster",
   "NOTIFICATIONS_META_DESC": "Snipp'teki takipleriniz, beğenileriniz, yorumlarınız ve hesap güncellemeleriniz.",
-  "NOTIFICATIONS_DESCRIPTION": "Hesabınızda olan biten her şey.",
+  "NOTIFICATIONS_DESCRIPTION": "Hesabınızdaki etkinlik.",
   "NOTIFICATIONS_EMPTY": "Burada henüz bir şey yok.",
   "NOTIFICATIONS_ERROR_LOAD": "Bildirimler yüklenemedi. Lütfen tekrar deneyin.",
   "NOTIFICATIONS_FOLLOW": "sizi takip etti",

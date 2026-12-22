@@ -2852,7 +2852,7 @@
   "USER_ACTIONS_MENU_HIDE_FROM_DISCOVER": "Masquer de Découvrir",
   "USER_ACTIONS_MENU_SHOW_IN_DISCOVER": "Afficher dans Découvrir",
   "NOTIFICATIONS_META_DESC": "Vos abonnés, j'aime, commentaires et mises à jour de compte sur Snipp.",
-  "NOTIFICATIONS_DESCRIPTION": "Tout ce qui s'est passé sur votre compte.",
+  "NOTIFICATIONS_DESCRIPTION": "Activité sur votre compte.",
   "NOTIFICATIONS_EMPTY": "Rien pour le moment.",
   "NOTIFICATIONS_ERROR_LOAD": "Échec du chargement des notifications. Veuillez réessayer.",
   "NOTIFICATIONS_FOLLOW": "s'est abonné à vous",

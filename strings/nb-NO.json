@@ -2852,7 +2852,7 @@
   "USER_ACTIONS_MENU_HIDE_FROM_DISCOVER": "Skjul fra Utforsk",
   "USER_ACTIONS_MENU_SHOW_IN_DISCOVER": "Vis i Utforsk",
   "NOTIFICATIONS_META_DESC": "Følgerne, likene, kommentarene og kontooppdateringene dine på Snipp.",
-  "NOTIFICATIONS_DESCRIPTION": "Alt som har skjedd på kontoen din.",
+  "NOTIFICATIONS_DESCRIPTION": "Aktivitet på kontoen din.",
   "NOTIFICATIONS_EMPTY": "Ingenting her ennå.",
   "NOTIFICATIONS_ERROR_LOAD": "Kunne ikke laste inn varslene. Prøv igjen.",
   "NOTIFICATIONS_FOLLOW": "begynte å følge deg",

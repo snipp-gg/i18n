@@ -2852,7 +2852,7 @@
   "USER_ACTIONS_MENU_HIDE_FROM_DISCOVER": "ซ่อนจากหน้าสำรวจ",
   "USER_ACTIONS_MENU_SHOW_IN_DISCOVER": "แสดงในหน้าสำรวจ",
   "NOTIFICATIONS_META_DESC": "การติดตาม ไลก์ ความคิดเห็น และการอัปเดตบัญชีของคุณบน Snipp",
-  "NOTIFICATIONS_DESCRIPTION": "ทุกอย่างที่เกิดขึ้นกับบัญชีของคุณ",
+  "NOTIFICATIONS_DESCRIPTION": "กิจกรรมในบัญชีของคุณ",
   "NOTIFICATIONS_EMPTY": "ยังไม่มีอะไรที่นี่",
   "NOTIFICATIONS_ERROR_LOAD": "ไม่สามารถโหลดการแจ้งเตือนได้ กรุณาลองอีกครั้ง",
   "NOTIFICATIONS_FOLLOW": "ติดตามคุณแล้ว",

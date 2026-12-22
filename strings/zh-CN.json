@@ -2852,7 +2852,7 @@
   "USER_ACTIONS_MENU_HIDE_FROM_DISCOVER": "从“发现”中隐藏",
   "USER_ACTIONS_MENU_SHOW_IN_DISCOVER": "在“发现”中显示",
   "NOTIFICATIONS_META_DESC": "您在 Snipp 上的关注、点赞、评论和账户更新。",
-  "NOTIFICATIONS_DESCRIPTION": "您账户上发生的一切。",
+  "NOTIFICATIONS_DESCRIPTION": "您账户上的活动。",
   "NOTIFICATIONS_EMPTY": "这里还没有内容。",
   "NOTIFICATIONS_ERROR_LOAD": "无法加载通知。请重试。",
   "NOTIFICATIONS_FOLLOW": "关注了您",

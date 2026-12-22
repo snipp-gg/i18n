@@ -2852,7 +2852,7 @@
   "USER_ACTIONS_MENU_HIDE_FROM_DISCOVER": "Skrýt ze stránky Objevit",
   "USER_ACTIONS_MENU_SHOW_IN_DISCOVER": "Zobrazit na stránce Objevit",
   "NOTIFICATIONS_META_DESC": "Vaši noví sledující, lajky, komentáře a novinky o účtu na Snippu.",
-  "NOTIFICATIONS_DESCRIPTION": "Vše, co se stalo na vašem účtu.",
+  "NOTIFICATIONS_DESCRIPTION": "Aktivita na vašem účtu.",
   "NOTIFICATIONS_EMPTY": "Zatím tu nic není.",
   "NOTIFICATIONS_ERROR_LOAD": "Nepodařilo se načíst oznámení. Zkuste to prosím znovu.",
   "NOTIFICATIONS_FOLLOW": "vás sleduje",
