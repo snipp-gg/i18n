@@ -3079,7 +3079,7 @@
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ADD": "Masukkan subdomain milik Anda, seperti i.domainanda.com, lalu pilih Tambah Domain.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CNAME": "Di mana pun DNS domain Anda dikelola, tambahkan catatan CNAME untuk subdomain tersebut yang mengarah ke x.snipp.gg.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ACTIVE": "Snipp memeriksa catatan tersebut dan menyiapkan HTTPS untuk Anda, biasanya dalam beberapa menit. Setelah status menunjukkan Aktif, pilih domain tersebut sebagai domain tautan Anda.",
-  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Gunakan subdomain jika bisa. Domain utama seperti domainanda.com hanya berfungsi jika penyedia DNS Anda mengizinkan catatan CNAME atau ALIAS pada domain itu. Jika pengaturan Domain juga menampilkan catatan TXT, tambahkan juga catatan itu dan biarkan kedua catatan tetap ada.",
+  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Gunakan subdomain. Domain utama seperti domainanda.com hanya berfungsi jika DNS-nya ada di Cloudflare.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_PLANS": "Menghubungkan domain Anda sendiri adalah bagian dari Plus dan Ultra, dan setiap akun dapat menghubungkan satu domain.",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_HEADING": "Beri postingan tautannya sendiri",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_ITEM_EDIT": "Selama domain Anda sendiri menjadi domain tautan Anda, isi Tautan Kustom di Edit Postingan untuk memberi postingan tautan yang mudah dibaca, seperti i.domainanda.com/postingan-saya.",
@@ -3102,10 +3102,7 @@
   "SETTINGS_DOMAINS_TOAST_NAME_COPIED": "Nama catatan disalin ke clipboard!",
   "SETTINGS_DOMAINS_ERROR_NAME_COPY": "Gagal menyalin nama catatan ke clipboard.",
   "SETTINGS_DOMAINS_CLOUDFLARE_HINT": "Menggunakan Cloudflare? Atur catatan ini ke Hanya DNS (awan abu-abu) agar Snipp dapat memverifikasinya.",
-  "SETTINGS_DOMAINS_PENDING_BARE_HINT": "Tambahkan kedua catatan di bawah di mana pun DNS domain Anda dikelola. Domain utama seperti ini juga memerlukan catatan TXT agar Snipp dapat memverifikasinya. Kami memeriksanya secara otomatis, biasanya dalam beberapa menit, meski beberapa penyedia DNS membutuhkan waktu lebih lama.",
-  "SETTINGS_DOMAINS_RECORD_VALUE": "Nilai",
-  "SETTINGS_DOMAINS_COPY_VALUE": "Salin nilai TXT",
-  "SETTINGS_DOMAINS_TOAST_VALUE_COPIED": "Nilai TXT disalin ke clipboard!",
-  "SETTINGS_DOMAINS_ERROR_VALUE_COPY": "Gagal menyalin nilai TXT ke clipboard.",
+  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "Domain utama seperti ini hanya berfungsi jika DNS-nya ada di Cloudflare. Hapus domain ini dan sebagai gantinya tambahkan subdomain, seperti i.domainanda.com.",
+  "SETTINGS_DOMAINS_ERROR_BARE": "Domain utama hanya berfungsi jika DNS-nya ada di Cloudflare. Gunakan subdomain, seperti i.domainanda.com.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CLOUDFLARE": "Jika DNS Anda ada di Cloudflare, atur catatan tersebut ke Hanya DNS (awan abu-abu) agar Snipp dapat memverifikasinya."
 }

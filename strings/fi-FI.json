@@ -3079,7 +3079,7 @@
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ADD": "Syötä omistamasi aliverkkotunnus, kuten i.verkkotunnuksesi.com, ja valitse Lisää verkkotunnus.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CNAME": "Lisää tälle aliverkkotunnukselle CNAME-tietue, joka osoittaa kohteeseen x.snipp.gg, siellä missä verkkotunnuksesi DNS:ää hallitaan.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ACTIVE": "Snipp tarkistaa tietueen ja määrittää HTTPS:n puolestasi, yleensä muutamassa minuutissa. Kun tilana näkyy Aktiivinen, valitse verkkotunnus linkkiesi verkkotunnukseksi.",
-  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Käytä aliverkkotunnusta, jos voit. Juuriverkkotunnus, kuten verkkotunnuksesi.com, toimii vain, jos DNS-palveluntarjoajasi sallii sille CNAME- tai ALIAS-tietueen. Jos Verkkotunnusasetuksissa näkyy myös TXT-tietue, lisää sekin ja pidä molemmat tietueet paikallaan.",
+  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Käytä aliverkkotunnusta. Juuriverkkotunnus, kuten verkkotunnuksesi.com, toimii vain, jos sen DNS on Cloudflaressa.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_PLANS": "Oman verkkotunnuksen yhdistäminen sisältyy Plus- ja Ultra-tilauksiin, ja jokainen tili voi yhdistää yhden verkkotunnuksen.",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_HEADING": "Anna julkaisulle oma linkki",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_ITEM_EDIT": "Kun oma verkkotunnuksesi on linkkiesi verkkotunnus, täytä Mukautettu linkki kohdassa Muokkaa julkaisua, niin julkaisu saa helppolukuisen linkin, kuten i.verkkotunnuksesi.com/oma-julkaisu.",
@@ -3102,10 +3102,7 @@
   "SETTINGS_DOMAINS_TOAST_NAME_COPIED": "Tietueen nimi kopioitu leikepöydälle!",
   "SETTINGS_DOMAINS_ERROR_NAME_COPY": "Tietueen nimen kopiointi leikepöydälle epäonnistui.",
   "SETTINGS_DOMAINS_CLOUDFLARE_HINT": "Käytätkö Cloudflarea? Aseta tämä tietue tilaan Vain DNS (harmaa pilvi), jotta Snipp voi vahvistaa sen.",
-  "SETTINGS_DOMAINS_PENDING_BARE_HINT": "Lisää molemmat alla olevat tietueet siellä, missä verkkotunnuksesi DNS:ää hallitaan. Tällainen juuriverkkotunnus tarvitsee myös TXT-tietueen, jotta Snipp voi vahvistaa sen. Tarkistamme tietueet automaattisesti, yleensä muutamassa minuutissa, mutta joillakin DNS-palveluntarjoajilla se kestää kauemmin.",
-  "SETTINGS_DOMAINS_RECORD_VALUE": "Arvo",
-  "SETTINGS_DOMAINS_COPY_VALUE": "Kopioi TXT-arvo",
-  "SETTINGS_DOMAINS_TOAST_VALUE_COPIED": "TXT-arvo kopioitu leikepöydälle!",
-  "SETTINGS_DOMAINS_ERROR_VALUE_COPY": "TXT-arvon kopiointi leikepöydälle epäonnistui.",
+  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "Tällainen juuriverkkotunnus toimii vain, jos sen DNS on Cloudflaressa. Poista se ja lisää sen sijaan aliverkkotunnus, kuten i.verkkotunnuksesi.com.",
+  "SETTINGS_DOMAINS_ERROR_BARE": "Juuriverkkotunnus toimii vain, jos sen DNS on Cloudflaressa. Käytä aliverkkotunnusta, kuten i.verkkotunnuksesi.com.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CLOUDFLARE": "Jos DNS:si on Cloudflaressa, aseta tämä tietue tilaan Vain DNS (harmaa pilvi), jotta Snipp voi vahvistaa sen."
 }

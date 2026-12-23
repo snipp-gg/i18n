@@ -3079,7 +3079,7 @@
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ADD": "Introdu un subdomeniu pe care îl deții, cum ar fi i.domeniultau.com, și selectează Adaugă domeniu.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CNAME": "Acolo unde este gestionat DNS-ul domeniului tău, adaugă o înregistrare CNAME pentru acel subdomeniu care să indice către x.snipp.gg.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ACTIVE": "Snipp verifică înregistrarea și configurează HTTPS pentru tine, de obicei în câteva minute. Odată ce starea arată Activ, alege domeniul ca domeniu al linkurilor tale.",
-  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Folosește un subdomeniu dacă poți. Un domeniu rădăcină precum domeniultau.com funcționează doar dacă furnizorul tău DNS permite o înregistrare CNAME sau ALIAS pe el. Dacă în setările Domenii apare și o înregistrare TXT, adaug-o și pe aceasta și păstrează ambele înregistrări.",
+  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Folosește un subdomeniu. Un domeniu rădăcină precum domeniultau.com funcționează doar dacă DNS-ul lui este pe Cloudflare.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_PLANS": "Conectarea propriului domeniu face parte din Plus și Ultra, iar fiecare cont poate conecta un domeniu.",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_HEADING": "Dă-i unei postări propriul link",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_ITEM_EDIT": "Cât timp propriul tău domeniu este domeniul linkurilor tale, completează Link personalizat din Editează postarea pentru a-i da unei postări un link ușor de citit, cum ar fi i.domeniultau.com/postarea-mea.",
@@ -3102,10 +3102,7 @@
   "SETTINGS_DOMAINS_TOAST_NAME_COPIED": "Numele înregistrării copiat în clipboard!",
   "SETTINGS_DOMAINS_ERROR_NAME_COPY": "Nu s-a putut copia numele înregistrării în clipboard.",
   "SETTINGS_DOMAINS_CLOUDFLARE_HINT": "Folosești Cloudflare? Setează această înregistrare pe Doar DNS (nor gri) ca Snipp să o poată verifica.",
-  "SETTINGS_DOMAINS_PENDING_BARE_HINT": "Adaugă ambele înregistrări de mai jos acolo unde este gestionat DNS-ul domeniului tău. Un domeniu rădăcină ca acesta are nevoie și de înregistrarea TXT ca Snipp să îl poată verifica. Le verificăm automat, de obicei în câteva minute, deși la unii furnizori DNS durează mai mult.",
-  "SETTINGS_DOMAINS_RECORD_VALUE": "Valoare",
-  "SETTINGS_DOMAINS_COPY_VALUE": "Copiază valoarea TXT",
-  "SETTINGS_DOMAINS_TOAST_VALUE_COPIED": "Valoare TXT copiată în clipboard!",
-  "SETTINGS_DOMAINS_ERROR_VALUE_COPY": "Nu s-a putut copia valoarea TXT în clipboard.",
+  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "Un domeniu rădăcină ca acesta funcționează doar dacă DNS-ul lui este pe Cloudflare. Elimină-l și adaugă în locul lui un subdomeniu, cum ar fi i.domeniultau.com.",
+  "SETTINGS_DOMAINS_ERROR_BARE": "Un domeniu rădăcină funcționează doar dacă DNS-ul lui este pe Cloudflare. Folosește un subdomeniu, cum ar fi i.domeniultau.com.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CLOUDFLARE": "Dacă DNS-ul tău este pe Cloudflare, setează acea înregistrare pe Doar DNS (nor gri) ca Snipp să o poată verifica."
 }

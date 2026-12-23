@@ -3079,7 +3079,7 @@
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ADD": "Въведете субдомейн, който притежавате, например i.yourdomain.com, и изберете Добавяне на домейн.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CNAME": "Там, където се управлява DNS на домейна ви, добавете CNAME запис за този субдомейн, сочещ към x.snipp.gg.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ACTIVE": "Snipp проверява записа и настройва HTTPS вместо вас, обикновено в рамките на няколко минути. Щом статусът покаже Активен, изберете домейна като свой домейн за връзки.",
-  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Използвайте субдомейн, ако можете. Основен домейн като yourdomain.com работи само ако DNS доставчикът ви позволява CNAME или ALIAS запис на него. Ако в настройките за Домейни е показан и TXT запис, добавете и него и оставете и двата записа на място.",
+  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Използвайте субдомейн. Основен домейн като yourdomain.com работи само ако DNS му е в Cloudflare.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_PLANS": "Свързването на собствен домейн е част от Plus и Ultra, като всеки акаунт може да свърже един домейн.",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_HEADING": "Дайте на публикацията собствена връзка",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_ITEM_EDIT": "Докато собственият ви домейн е вашият домейн за връзки, попълнете „Персонализирана връзка“ в „Редактиране на публикацията“, за да дадете на публикацията четлива връзка, например i.yourdomain.com/my-post.",
@@ -3102,10 +3102,7 @@
   "SETTINGS_DOMAINS_TOAST_NAME_COPIED": "Името на записа е копирано в клипборда!",
   "SETTINGS_DOMAINS_ERROR_NAME_COPY": "Неуспешно копиране на името на записа в клипборда.",
   "SETTINGS_DOMAINS_CLOUDFLARE_HINT": "Използвате Cloudflare? Задайте за този запис режим Само DNS (сив облак), за да може Snipp да го потвърди.",
-  "SETTINGS_DOMAINS_PENDING_BARE_HINT": "Добавете и двата записа по-долу там, където се управлява DNS на домейна ви. Основен домейн като този се нуждае и от TXT записа, за да може Snipp да го потвърди. Проверяваме ги автоматично, обикновено в рамките на няколко минути, но при някои DNS доставчици отнема повече време.",
-  "SETTINGS_DOMAINS_RECORD_VALUE": "Стойност",
-  "SETTINGS_DOMAINS_COPY_VALUE": "Копиране на TXT стойността",
-  "SETTINGS_DOMAINS_TOAST_VALUE_COPIED": "TXT стойността е копирана в клипборда!",
-  "SETTINGS_DOMAINS_ERROR_VALUE_COPY": "Неуспешно копиране на TXT стойността в клипборда.",
+  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "Основен домейн като този работи само ако DNS му е в Cloudflare. Премахнете го и вместо него добавете субдомейн, например i.yourdomain.com.",
+  "SETTINGS_DOMAINS_ERROR_BARE": "Основен домейн работи само ако DNS му е в Cloudflare. Използвайте субдомейн, например i.yourdomain.com.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CLOUDFLARE": "Ако DNS ви е в Cloudflare, задайте за този запис режим Само DNS (сив облак), за да може Snipp да го потвърди."
 }

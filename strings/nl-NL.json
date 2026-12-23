@@ -3079,7 +3079,7 @@
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ADD": "Voer een subdomein in dat je bezit, zoals i.jouwdomein.com, en selecteer Domein toevoegen.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CNAME": "Voeg, waar de DNS van je domein ook wordt beheerd, een CNAME-record voor dat subdomein toe dat naar x.snipp.gg verwijst.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ACTIVE": "Snipp controleert het record en stelt HTTPS voor je in, meestal binnen een paar minuten. Zodra de status Actief toont, kies je het domein als je linkdomein.",
-  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Gebruik een subdomein als dat kan. Een kaal domein zoals jouwdomein.com werkt alleen als je DNS-provider er een CNAME- of ALIAS-record op toestaat. Staat er in de domeininstellingen ook een TXT-record, voeg dat dan ook toe en laat beide records staan.",
+  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Gebruik een subdomein. Een kaal domein zoals jouwdomein.com werkt alleen als de DNS ervan bij Cloudflare staat.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_PLANS": "Je eigen domein koppelen is onderdeel van Plus en Ultra, en elk account kan één domein koppelen.",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_HEADING": "Geef een post een eigen link",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_ITEM_EDIT": "Zolang je eigen domein je linkdomein is, vul je Aangepaste link in bij Post bewerken om een post een leesbare link te geven, zoals i.jouwdomein.com/mijn-post.",
@@ -3102,10 +3102,7 @@
   "SETTINGS_DOMAINS_TOAST_NAME_COPIED": "Recordnaam gekopieerd naar klembord!",
   "SETTINGS_DOMAINS_ERROR_NAME_COPY": "Recordnaam naar klembord kopiëren mislukt.",
   "SETTINGS_DOMAINS_CLOUDFLARE_HINT": "Gebruik je Cloudflare? Zet dit record op Alleen DNS (grijze wolk) zodat Snipp het kan verifiëren.",
-  "SETTINGS_DOMAINS_PENDING_BARE_HINT": "Voeg de twee onderstaande records toe waar de DNS van je domein wordt beheerd. Een kaal domein zoals dit heeft ook het TXT-record nodig zodat Snipp het kan verifiëren. We controleren ze automatisch, meestal binnen een paar minuten, al duurt het bij sommige DNS-providers langer.",
-  "SETTINGS_DOMAINS_RECORD_VALUE": "Waarde",
-  "SETTINGS_DOMAINS_COPY_VALUE": "TXT-waarde kopiëren",
-  "SETTINGS_DOMAINS_TOAST_VALUE_COPIED": "TXT-waarde gekopieerd naar klembord!",
-  "SETTINGS_DOMAINS_ERROR_VALUE_COPY": "TXT-waarde naar klembord kopiëren mislukt.",
+  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "Een kaal domein zoals dit werkt alleen als de DNS ervan bij Cloudflare staat. Verwijder het en voeg in plaats daarvan een subdomein toe, zoals i.jouwdomein.com.",
+  "SETTINGS_DOMAINS_ERROR_BARE": "Een kaal domein werkt alleen als de DNS ervan bij Cloudflare staat. Gebruik een subdomein, zoals i.jouwdomein.com.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CLOUDFLARE": "Als je DNS bij Cloudflare staat, zet dat record dan op Alleen DNS (grijze wolk) zodat Snipp het kan verifiëren."
 }

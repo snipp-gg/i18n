@@ -3079,7 +3079,7 @@
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ADD": "Введіть свій піддомен, наприклад i.yourdomain.com, і натисніть «Додати домен».",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CNAME": "Там, де керується DNS вашого домену, додайте для цього піддомену CNAME-запис, що вказує на x.snipp.gg.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ACTIVE": "Snipp перевірить запис і налаштує HTTPS за вас, зазвичай за кілька хвилин. Коли статус зміниться на «Активний», виберіть цей домен як домен посилань.",
-  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "За можливості використовуйте піддомен. Кореневий домен на кшталт yourdomain.com працює, лише якщо ваш DNS-провайдер дозволяє на ньому CNAME- або ALIAS-запис. Якщо в налаштуваннях доменів показано ще й TXT-запис, додайте і його та збережіть обидва записи.",
+  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Використовуйте піддомен. Кореневий домен на кшталт yourdomain.com працює, лише якщо його DNS у Cloudflare.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_PLANS": "Підключення власного домену входить до Plus і Ultra, і кожен акаунт може підключити один домен.",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_HEADING": "Дайте допису власне посилання",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_ITEM_EDIT": "Поки ваш власний домен вибрано як домен посилань, заповніть поле «Власне посилання» в розділі «Редагувати допис», щоб дати допису зрозуміле посилання, наприклад i.yourdomain.com/my-post.",
@@ -3102,10 +3102,7 @@
   "SETTINGS_DOMAINS_TOAST_NAME_COPIED": "Ім'я запису скопійовано в буфер обміну!",
   "SETTINGS_DOMAINS_ERROR_NAME_COPY": "Не вдалося скопіювати ім'я запису в буфер обміну.",
   "SETTINGS_DOMAINS_CLOUDFLARE_HINT": "Використовуєте Cloudflare? Перемкніть цей запис у режим «Лише DNS» (сіра хмара), щоб Snipp міг його перевірити.",
-  "SETTINGS_DOMAINS_PENDING_BARE_HINT": "Додайте обидва записи нижче там, де керується DNS вашого домену. Кореневому домену на кшталт цього потрібен ще й TXT-запис, щоб Snipp міг його перевірити. Ми перевіряємо записи автоматично, зазвичай за кілька хвилин, але в деяких DNS-провайдерів це триває довше.",
-  "SETTINGS_DOMAINS_RECORD_VALUE": "Значення",
-  "SETTINGS_DOMAINS_COPY_VALUE": "Копіювати значення TXT",
-  "SETTINGS_DOMAINS_TOAST_VALUE_COPIED": "Значення TXT скопійовано в буфер обміну!",
-  "SETTINGS_DOMAINS_ERROR_VALUE_COPY": "Не вдалося скопіювати значення TXT у буфер обміну.",
+  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "Кореневий домен на кшталт цього працює, лише якщо його DNS у Cloudflare. Приберіть його та додайте замість нього піддомен, наприклад i.yourdomain.com.",
+  "SETTINGS_DOMAINS_ERROR_BARE": "Кореневий домен працює, лише якщо його DNS у Cloudflare. Використовуйте піддомен, наприклад i.yourdomain.com.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CLOUDFLARE": "Якщо ваш DNS у Cloudflare, перемкніть цей запис у режим «Лише DNS» (сіра хмара), щоб Snipp міг його перевірити."
 }

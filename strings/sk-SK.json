@@ -3079,7 +3079,7 @@
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ADD": "Zadaj subdoménu, ktorú vlastníš, napríklad i.tvojadomena.com, a klikni na Pridať doménu.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CNAME": "Tam, kde spravuješ DNS svojej domény, pridaj pre túto subdoménu CNAME záznam smerujúci na x.snipp.gg.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ACTIVE": "Snipp záznam skontroluje a nastaví HTTPS za teba, zvyčajne do niekoľkých minút. Keď sa stav zmení na Aktívna, vyber doménu ako doménu svojich odkazov.",
-  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Ak môžeš, použi subdoménu. Holá doména ako tvojadomena.com funguje iba vtedy, ak na nej tvoj DNS poskytovateľ povoľuje CNAME alebo ALIAS záznam. Ak sa v nastaveniach domén zobrazuje aj TXT záznam, pridaj aj ten a oba záznamy nechaj na mieste.",
+  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Použi subdoménu. Holá doména ako tvojadomena.com funguje iba vtedy, ak má DNS na Cloudflare.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_PLANS": "Pripojenie vlastnej domény je súčasťou Plus a Ultra a každý účet môže pripojiť jednu doménu.",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_HEADING": "Daj príspevku vlastný odkaz",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_ITEM_EDIT": "Keď je tvojou doménou odkazov tvoja vlastná doména, vyplň pole Vlastný odkaz cez Upraviť príspevok a daj príspevku čitateľný odkaz, napríklad i.tvojadomena.com/moj-prispevok.",
@@ -3102,10 +3102,7 @@
   "SETTINGS_DOMAINS_TOAST_NAME_COPIED": "Názov záznamu skopírovaný do schránky!",
   "SETTINGS_DOMAINS_ERROR_NAME_COPY": "Názov záznamu sa nepodarilo skopírovať do schránky.",
   "SETTINGS_DOMAINS_CLOUDFLARE_HINT": "Používaš Cloudflare? Nastav tento záznam na Iba DNS (sivý obláčik), aby ho Snipp mohol overiť.",
-  "SETTINGS_DOMAINS_PENDING_BARE_HINT": "Pridaj oba záznamy nižšie tam, kde spravuješ DNS svojej domény. Holá doména ako táto potrebuje aj TXT záznam, aby ju Snipp mohol overiť. Kontrolujeme ich automaticky, zvyčajne do niekoľkých minút, pri niektorých poskytovateľoch DNS to však trvá dlhšie.",
-  "SETTINGS_DOMAINS_RECORD_VALUE": "Hodnota",
-  "SETTINGS_DOMAINS_COPY_VALUE": "Kopírovať hodnotu TXT",
-  "SETTINGS_DOMAINS_TOAST_VALUE_COPIED": "Hodnota TXT skopírovaná do schránky!",
-  "SETTINGS_DOMAINS_ERROR_VALUE_COPY": "Hodnotu TXT sa nepodarilo skopírovať do schránky.",
+  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "Holá doména ako táto funguje iba vtedy, ak má DNS na Cloudflare. Odstráň ju a namiesto nej pridaj subdoménu, napríklad i.tvojadomena.com.",
+  "SETTINGS_DOMAINS_ERROR_BARE": "Holá doména funguje iba vtedy, ak má DNS na Cloudflare. Použi subdoménu, napríklad i.tvojadomena.com.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CLOUDFLARE": "Ak máš DNS na Cloudflare, nastav tento záznam na Iba DNS (sivý obláčik), aby ho Snipp mohol overiť."
 }

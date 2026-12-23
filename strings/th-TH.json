@@ -3079,7 +3079,7 @@
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ADD": "กรอกซับโดเมนที่คุณเป็นเจ้าของ เช่น i.yourdomain.com แล้วเลือก เพิ่มโดเมน",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CNAME": "ในที่ที่คุณจัดการ DNS ของโดเมน ให้เพิ่มระเบียน CNAME สำหรับซับโดเมนนั้นให้ชี้ไปยัง x.snipp.gg",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ACTIVE": "Snipp จะตรวจสอบระเบียนและตั้งค่า HTTPS ให้คุณ โดยปกติภายในไม่กี่นาที เมื่อสถานะแสดงว่า ใช้งานอยู่ ให้เลือกโดเมนนั้นเป็นโดเมนลิงก์ของคุณ",
-  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "ใช้ซับโดเมนหากทำได้ โดเมนหลักอย่าง yourdomain.com จะใช้งานได้ก็ต่อเมื่อผู้ให้บริการ DNS ของคุณอนุญาตให้ใช้ระเบียน CNAME หรือ ALIAS บนโดเมนนั้น หากการตั้งค่าโดเมนแสดงระเบียน TXT ด้วย ให้เพิ่มระเบียนนั้นด้วย และเก็บระเบียนทั้งสองรายการไว้",
+  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "ใช้ซับโดเมน โดเมนหลักอย่าง yourdomain.com จะใช้งานได้ก็ต่อเมื่อ DNS ของโดเมนอยู่บน Cloudflare",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_PLANS": "การเชื่อมต่อโดเมนของคุณเองเป็นส่วนหนึ่งของ Plus และ Ultra และแต่ละบัญชีเชื่อมต่อได้หนึ่งโดเมน",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_HEADING": "ตั้งลิงก์เฉพาะให้โพสต์",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_ITEM_EDIT": "เมื่อโดเมนของคุณเองเป็นโดเมนลิงก์ของคุณ ให้กรอก “ลิงก์ที่กำหนดเอง” ใน “แก้ไขโพสต์” เพื่อให้โพสต์มีลิงก์ที่อ่านง่าย เช่น i.yourdomain.com/my-post",
@@ -3102,10 +3102,7 @@
   "SETTINGS_DOMAINS_TOAST_NAME_COPIED": "คัดลอกชื่อระเบียนไปยังคลิปบอร์ดแล้ว!",
   "SETTINGS_DOMAINS_ERROR_NAME_COPY": "ไม่สามารถคัดลอกชื่อระเบียนไปยังคลิปบอร์ดได้",
   "SETTINGS_DOMAINS_CLOUDFLARE_HINT": "ใช้ Cloudflare อยู่ใช่ไหม? ตั้งค่าระเบียนนี้เป็น DNS เท่านั้น (เมฆสีเทา) เพื่อให้ Snipp ยืนยันได้",
-  "SETTINGS_DOMAINS_PENDING_BARE_HINT": "เพิ่มระเบียนทั้งสองรายการด้านล่างในที่ที่คุณจัดการ DNS ของโดเมน โดเมนหลักแบบนี้ต้องมีระเบียน TXT ด้วยเพื่อให้ Snipp ยืนยันได้ เราจะตรวจสอบให้โดยอัตโนมัติ โดยปกติภายในไม่กี่นาที แต่ผู้ให้บริการ DNS บางรายอาจใช้เวลานานกว่านั้น",
-  "SETTINGS_DOMAINS_RECORD_VALUE": "ค่า",
-  "SETTINGS_DOMAINS_COPY_VALUE": "คัดลอกค่า TXT",
-  "SETTINGS_DOMAINS_TOAST_VALUE_COPIED": "คัดลอกค่า TXT ไปยังคลิปบอร์ดแล้ว!",
-  "SETTINGS_DOMAINS_ERROR_VALUE_COPY": "ไม่สามารถคัดลอกค่า TXT ไปยังคลิปบอร์ดได้",
+  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "โดเมนหลักแบบนี้จะใช้งานได้ก็ต่อเมื่อ DNS ของโดเมนอยู่บน Cloudflare ลบออกแล้วเพิ่มซับโดเมนแทน เช่น i.yourdomain.com",
+  "SETTINGS_DOMAINS_ERROR_BARE": "โดเมนหลักจะใช้งานได้ก็ต่อเมื่อ DNS ของโดเมนอยู่บน Cloudflare ใช้ซับโดเมนแทน เช่น i.yourdomain.com",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CLOUDFLARE": "หาก DNS ของคุณอยู่บน Cloudflare ให้ตั้งค่าระเบียนนั้นเป็น DNS เท่านั้น (เมฆสีเทา) เพื่อให้ Snipp ยืนยันได้"
 }
