@@ -187,7 +187,7 @@ Source of truth is `Website/utils/i18n/strings/<locale>.json`; `i18n/strings/` m
 | tr-TR | Takip et |
 | uk-UA | Стежити |
 | vi-VN | Theo dõi |
-| zh-CN | 跟随 |
+| zh-CN | 关注 |
 
 ## Views
 
