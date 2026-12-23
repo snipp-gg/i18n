@@ -3079,7 +3079,7 @@
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ADD": "Wpisz subdomenę, którą posiadasz, np. i.twojadomena.com, i wybierz Dodaj domenę.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CNAME": "Tam, gdzie zarządzasz DNS swojej domeny, dodaj rekord CNAME dla tej subdomeny wskazujący na x.snipp.gg.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ACTIVE": "Snipp sprawdza rekord i konfiguruje HTTPS za Ciebie, zwykle w ciągu kilku minut. Gdy status pokaże Aktywna, wybierz domenę jako domenę swoich linków.",
-  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Użyj subdomeny. Większość dostawców DNS nie pozwala na rekord CNAME na domenie głównej, takiej jak twojadomena.com. Jeśli Twój DNS jest w Cloudflare, domena główna też może działać.",
+  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Jeśli możesz, użyj subdomeny. Domena główna, taka jak twojadomena.com, działa tylko wtedy, gdy Twój dostawca DNS pozwala na niej na rekord CNAME lub ALIAS. Jeśli w ustawieniach Domen widać też rekord TXT, dodaj również ten rekord i zachowaj oba.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_PLANS": "Podłączenie własnej domeny jest częścią Plus i Ultra, a każde konto może podłączyć jedną domenę.",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_HEADING": "Nadaj postowi własny link",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_ITEM_EDIT": "Gdy domeną Twoich linków jest Twoja własna domena, wypełnij pole Własny Link w opcji Edytuj Post, aby nadać postowi czytelny link, np. i.twojadomena.com/moj-post.",
@@ -3102,5 +3102,10 @@
   "SETTINGS_DOMAINS_TOAST_NAME_COPIED": "Skopiowano nazwę rekordu do schowka!",
   "SETTINGS_DOMAINS_ERROR_NAME_COPY": "Nie udało się skopiować nazwy rekordu do schowka.",
   "SETTINGS_DOMAINS_CLOUDFLARE_HINT": "Używasz Cloudflare? Ustaw ten rekord na Tylko DNS (szara chmurka), aby Snipp mógł go zweryfikować.",
+  "SETTINGS_DOMAINS_PENDING_BARE_HINT": "Dodaj oba poniższe rekordy tam, gdzie zarządzasz DNS swojej domeny. Domena główna, taka jak ta, wymaga też rekordu TXT, aby Snipp mógł ją zweryfikować. Sprawdzamy je automatycznie, zwykle w ciągu kilku minut, choć u niektórych dostawców DNS trwa to dłużej.",
+  "SETTINGS_DOMAINS_RECORD_VALUE": "Wartość",
+  "SETTINGS_DOMAINS_COPY_VALUE": "Kopiuj wartość TXT",
+  "SETTINGS_DOMAINS_TOAST_VALUE_COPIED": "Skopiowano wartość TXT do schowka!",
+  "SETTINGS_DOMAINS_ERROR_VALUE_COPY": "Nie udało się skopiować wartości TXT do schowka.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CLOUDFLARE": "Jeśli Twój DNS jest w Cloudflare, ustaw ten rekord na Tylko DNS (szara chmurka), aby Snipp mógł go zweryfikować."
 }

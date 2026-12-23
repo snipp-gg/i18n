@@ -3079,7 +3079,7 @@
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ADD": "i.yourdomain.com のような、所有しているサブドメインを入力し、「ドメインを追加」を選択します。",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CNAME": "ドメインの DNS を管理している場所で、そのサブドメインの CNAME レコードを追加し、x.snipp.gg に向けます。",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ACTIVE": "Snipp がレコードを確認し、HTTPS を設定します。通常は数分以内に完了します。ステータスが「有効」になったら、そのドメインをリンクドメインとして選びます。",
-  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "サブドメインを使ってください。ほとんどの DNS プロバイダーでは、yourdomain.com のようなルートドメインに CNAME レコードを設定できません。DNS が Cloudflare にある場合は、ルートドメインでも動作することがあります。",
+  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "できるだけサブドメインを使ってください。yourdomain.com のようなルートドメインは、DNS プロバイダーがそのドメインへの CNAME または ALIAS レコードの設定を許可している場合にのみ動作します。ドメイン設定に TXT レコードも表示されている場合は、それも追加し、両方のレコードをそのままにしておいてください。",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_PLANS": "独自ドメインの接続は Plus と Ultra に含まれており、各アカウントで 1 つのドメインを接続できます。",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_HEADING": "投稿に専用のリンクを付ける",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_ITEM_EDIT": "独自ドメインをリンクドメインにしている間は、「投稿を編集」の「カスタムリンク」に入力すると、i.yourdomain.com/my-post のような読みやすいリンクを投稿に付けられます。",
@@ -3102,5 +3102,10 @@
   "SETTINGS_DOMAINS_TOAST_NAME_COPIED": "レコード名をクリップボードにコピーしました！",
   "SETTINGS_DOMAINS_ERROR_NAME_COPY": "レコード名をクリップボードにコピーできませんでした。",
   "SETTINGS_DOMAINS_CLOUDFLARE_HINT": "Cloudflare をお使いですか？Snipp が確認できるよう、このレコードを「DNS のみ」（グレーの雲）に設定してください。",
+  "SETTINGS_DOMAINS_PENDING_BARE_HINT": "ドメインの DNS を管理している場所で、下記の 2 つのレコードを両方追加してください。このようなルートドメインでは、Snipp が確認できるよう TXT レコードも必要です。自動で確認します。通常は数分以内ですが、DNS プロバイダーによってはさらに時間がかかります。",
+  "SETTINGS_DOMAINS_RECORD_VALUE": "値",
+  "SETTINGS_DOMAINS_COPY_VALUE": "TXT の値をコピー",
+  "SETTINGS_DOMAINS_TOAST_VALUE_COPIED": "TXT の値をクリップボードにコピーしました！",
+  "SETTINGS_DOMAINS_ERROR_VALUE_COPY": "TXT の値をクリップボードにコピーできませんでした。",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CLOUDFLARE": "DNS が Cloudflare にある場合は、Snipp が確認できるよう、そのレコードを「DNS のみ」（グレーの雲）に設定してください。"
 }

@@ -3079,7 +3079,7 @@
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ADD": "Insira um subdomínio que você possui, como i.seudominio.com, e selecione Adicionar domínio.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CNAME": "Onde quer que o DNS do seu domínio seja gerenciado, adicione um registro CNAME para esse subdomínio apontando para x.snipp.gg.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ACTIVE": "O Snipp verifica o registro e configura o HTTPS para você, normalmente em poucos minutos. Quando o status mostrar Ativo, escolha o domínio como o domínio dos seus links.",
-  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Use um subdomínio. A maioria dos provedores de DNS não permite um registro CNAME em um domínio raiz como seudominio.com. Se o seu DNS está na Cloudflare, um domínio raiz também pode funcionar.",
+  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Use um subdomínio, se puder. Um domínio raiz como seudominio.com só funciona se o seu provedor de DNS permitir um registro CNAME ou ALIAS nele. Se as configurações de Domínios também mostrarem um registro TXT, adicione-o também e mantenha os dois registros no lugar.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_PLANS": "Conectar seu próprio domínio faz parte do Plus e do Ultra, e cada conta pode conectar um domínio.",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_HEADING": "Dê a uma publicação um link próprio",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_ITEM_EDIT": "Enquanto o seu próprio domínio for o domínio dos seus links, preencha Link Personalizado em Editar Publicação para dar a uma publicação um link legível, como i.seudominio.com/minha-publicacao.",
@@ -3102,5 +3102,10 @@
   "SETTINGS_DOMAINS_TOAST_NAME_COPIED": "Nome do registro copiado para a área de transferência!",
   "SETTINGS_DOMAINS_ERROR_NAME_COPY": "Falha ao copiar o nome do registro para a área de transferência.",
   "SETTINGS_DOMAINS_CLOUDFLARE_HINT": "Usa a Cloudflare? Defina este registro como Somente DNS (nuvem cinza) para que o Snipp possa verificá-lo.",
+  "SETTINGS_DOMAINS_PENDING_BARE_HINT": "Adicione os dois registros abaixo onde quer que o DNS do seu domínio seja gerenciado. Um domínio raiz como este também precisa do registro TXT para que o Snipp possa verificá-lo. Verificamos os registros automaticamente, normalmente em poucos minutos, mas alguns provedores de DNS demoram mais.",
+  "SETTINGS_DOMAINS_RECORD_VALUE": "Valor",
+  "SETTINGS_DOMAINS_COPY_VALUE": "Copiar valor TXT",
+  "SETTINGS_DOMAINS_TOAST_VALUE_COPIED": "Valor TXT copiado para a área de transferência!",
+  "SETTINGS_DOMAINS_ERROR_VALUE_COPY": "Falha ao copiar o valor TXT para a área de transferência.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CLOUDFLARE": "Se o seu DNS está na Cloudflare, defina esse registro como Somente DNS (nuvem cinza) para que o Snipp possa verificá-lo."
 }

@@ -3079,7 +3079,7 @@
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ADD": "i.alanadiniz.com gibi size ait bir alt alan adı girin ve Alan adı ekle seçeneğine basın.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CNAME": "Alan adınızın DNS'inin yönetildiği yerde, o alt alan adı için x.snipp.gg adresine işaret eden bir CNAME kaydı ekleyin.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ACTIVE": "Snipp kaydı kontrol eder ve sizin için HTTPS'i kurar, genellikle birkaç dakika içinde. Durum Etkin olarak göründüğünde alan adını bağlantı alan adınız olarak seçin.",
-  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Bir alt alan adı kullanın. Çoğu DNS sağlayıcısı alanadiniz.com gibi çıplak bir alan adında CNAME kaydına izin vermez. DNS'iniz Cloudflare'deyse çıplak bir alan adı da çalışabilir.",
+  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Mümkünse bir alt alan adı kullanın. alanadiniz.com gibi çıplak bir alan adı yalnızca DNS sağlayıcınız üzerinde CNAME veya ALIAS kaydına izin veriyorsa çalışır. Alan Adları ayarlarında bir TXT kaydı da gösteriliyorsa onu da ekleyin ve her iki kaydı da yerinde tutun.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_PLANS": "Kendi alan adınızı bağlamak Plus ve Ultra'ya dahildir ve her hesap bir alan adı bağlayabilir.",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_HEADING": "Bir Gönderiye Kendi Bağlantısını Verin",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_ITEM_EDIT": "Kendi alan adınız bağlantı alan adınız olduğu sürece, bir gönderiye i.alanadiniz.com/gonderim gibi okunaklı bir bağlantı vermek için Gönderiyi Düzenle bölümünde Özelleştirilmiş Bağlantı alanını doldurun.",
@@ -3102,5 +3102,10 @@
   "SETTINGS_DOMAINS_TOAST_NAME_COPIED": "Kayıt adı panoya kopyalandı!",
   "SETTINGS_DOMAINS_ERROR_NAME_COPY": "Kayıt adı panoya kopyalanamadı.",
   "SETTINGS_DOMAINS_CLOUDFLARE_HINT": "Cloudflare mı kullanıyorsunuz? Snipp'in doğrulayabilmesi için bu kaydı Yalnızca DNS (gri bulut) olarak ayarlayın.",
+  "SETTINGS_DOMAINS_PENDING_BARE_HINT": "Aşağıdaki iki kaydı da alan adınızın DNS'inin yönetildiği yere ekleyin. Bunun gibi çıplak bir alan adında, Snipp'in doğrulayabilmesi için TXT kaydı da gerekir. Kayıtları otomatik olarak kontrol ediyoruz; bu genellikle birkaç dakika sürer, ancak bazı DNS sağlayıcılarında daha uzun sürebilir.",
+  "SETTINGS_DOMAINS_RECORD_VALUE": "Değer",
+  "SETTINGS_DOMAINS_COPY_VALUE": "TXT değerini kopyala",
+  "SETTINGS_DOMAINS_TOAST_VALUE_COPIED": "TXT değeri panoya kopyalandı!",
+  "SETTINGS_DOMAINS_ERROR_VALUE_COPY": "TXT değeri panoya kopyalanamadı.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CLOUDFLARE": "DNS'iniz Cloudflare'deyse, Snipp'in doğrulayabilmesi için o kaydı Yalnızca DNS (gri bulut) olarak ayarlayın."
 }

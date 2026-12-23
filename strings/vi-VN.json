@@ -3079,7 +3079,7 @@
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ADD": "Nhập một tên miền phụ bạn sở hữu, như i.tenmiencuaban.com, rồi chọn Thêm tên miền.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CNAME": "Tại nơi bạn quản lý DNS của tên miền, thêm một bản ghi CNAME cho tên miền phụ đó trỏ đến x.snipp.gg.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ACTIVE": "Snipp sẽ kiểm tra bản ghi và thiết lập HTTPS cho bạn, thường trong vài phút. Khi trạng thái hiển thị Đang hoạt động, hãy chọn tên miền đó làm tên miền liên kết của bạn.",
-  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Hãy dùng tên miền phụ. Hầu hết nhà cung cấp DNS không cho phép bản ghi CNAME trên tên miền gốc như tenmiencuaban.com. Nếu DNS của bạn ở Cloudflare, tên miền gốc cũng có thể hoạt động.",
+  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Hãy dùng tên miền phụ nếu có thể. Tên miền gốc như tenmiencuaban.com chỉ hoạt động nếu nhà cung cấp DNS của bạn cho phép bản ghi CNAME hoặc ALIAS trên đó. Nếu cài đặt Tên miền cũng hiển thị bản ghi TXT, hãy thêm cả bản ghi đó và giữ nguyên cả hai bản ghi.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_PLANS": "Kết nối tên miền của riêng bạn là một phần của Plus và Ultra, và mỗi tài khoản có thể kết nối một tên miền.",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_HEADING": "Đặt liên kết riêng cho bài đăng",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_ITEM_EDIT": "Khi tên miền của riêng bạn là tên miền liên kết, hãy điền Liên kết tùy chỉnh trong Chỉnh sửa bài đăng để bài đăng có liên kết dễ đọc, như i.tenmiencuaban.com/bai-dang-cua-toi.",
@@ -3102,5 +3102,10 @@
   "SETTINGS_DOMAINS_TOAST_NAME_COPIED": "Đã sao chép tên bản ghi vào bộ nhớ tạm!",
   "SETTINGS_DOMAINS_ERROR_NAME_COPY": "Không thể sao chép tên bản ghi vào bộ nhớ tạm.",
   "SETTINGS_DOMAINS_CLOUDFLARE_HINT": "Bạn dùng Cloudflare? Hãy đặt bản ghi này thành Chỉ DNS (đám mây xám) để Snipp có thể xác minh.",
+  "SETTINGS_DOMAINS_PENDING_BARE_HINT": "Thêm cả hai bản ghi bên dưới tại nơi bạn quản lý DNS của tên miền. Tên miền gốc như thế này cũng cần bản ghi TXT để Snipp có thể xác minh. Chúng tôi tự động kiểm tra, thường trong vài phút, dù một số nhà cung cấp DNS mất nhiều thời gian hơn.",
+  "SETTINGS_DOMAINS_RECORD_VALUE": "Giá trị",
+  "SETTINGS_DOMAINS_COPY_VALUE": "Sao chép giá trị TXT",
+  "SETTINGS_DOMAINS_TOAST_VALUE_COPIED": "Đã sao chép giá trị TXT vào bộ nhớ tạm!",
+  "SETTINGS_DOMAINS_ERROR_VALUE_COPY": "Không thể sao chép giá trị TXT vào bộ nhớ tạm.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CLOUDFLARE": "Nếu DNS của bạn ở Cloudflare, hãy đặt bản ghi đó thành Chỉ DNS (đám mây xám) để Snipp có thể xác minh."
 }

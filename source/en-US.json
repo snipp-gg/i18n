@@ -3079,7 +3079,7 @@
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ADD": "Enter a subdomain you own, like i.yourdomain.com, and select Add Domain.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CNAME": "Wherever your domain's DNS is managed, add a CNAME record for that subdomain pointing to x.snipp.gg.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ACTIVE": "Snipp checks the record and sets up HTTPS for you, usually within a few minutes. Once the status shows Active, pick the domain as your link domain.",
-  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Use a subdomain. Most DNS providers don't allow a CNAME record on a bare domain like yourdomain.com. If your DNS is on Cloudflare, a bare domain can work too.",
+  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Use a subdomain if you can. A bare domain like yourdomain.com only works if your DNS provider allows a CNAME or ALIAS record on it. If Domains settings also shows a TXT record, add that one too, and keep both in place.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_PLANS": "Connecting your own domain is part of Plus and Ultra, and each account can connect one domain.",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_HEADING": "Give a post its own link",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_ITEM_EDIT": "While your own domain is your link domain, fill in Custom Link in Edit Post to give a post a readable link, like i.yourdomain.com/my-post.",
@@ -3102,5 +3102,10 @@
   "SETTINGS_DOMAINS_TOAST_NAME_COPIED": "Copied record name to clipboard!",
   "SETTINGS_DOMAINS_ERROR_NAME_COPY": "Failed to copy record name to clipboard.",
   "SETTINGS_DOMAINS_CLOUDFLARE_HINT": "Using Cloudflare? Set this record to DNS only (gray cloud) so Snipp can verify it.",
+  "SETTINGS_DOMAINS_PENDING_BARE_HINT": "Add both records below wherever your domain's DNS is managed. A bare domain like this one also needs the TXT record so Snipp can verify it. We check them automatically, usually within a few minutes, though some DNS providers take longer.",
+  "SETTINGS_DOMAINS_RECORD_VALUE": "Value",
+  "SETTINGS_DOMAINS_COPY_VALUE": "Copy TXT value",
+  "SETTINGS_DOMAINS_TOAST_VALUE_COPIED": "Copied TXT value to clipboard!",
+  "SETTINGS_DOMAINS_ERROR_VALUE_COPY": "Failed to copy TXT value to clipboard.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CLOUDFLARE": "If your DNS is on Cloudflare, set that record to DNS only (gray cloud) so Snipp can verify it."
 }

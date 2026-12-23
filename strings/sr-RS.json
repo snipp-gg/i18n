@@ -3079,7 +3079,7 @@
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ADD": "Unesite poddomen koji posedujete, na primer i.vasdomen.com, i izaberite Dodaj domen.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CNAME": "Tamo gde upravljate DNS-om svog domena, dodajte CNAME zapis za taj poddomen koji pokazuje na x.snipp.gg.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ACTIVE": "Snipp proverava zapis i podešava HTTPS umesto vas, obično u roku od nekoliko minuta. Kada status pokaže Aktivan, izaberite domen kao domen svojih linkova.",
-  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Koristite poddomen. Većina DNS provajdera ne dozvoljava CNAME zapis na golom domenu kao što je vasdomen.com. Ako vam je DNS na Cloudflare-u, goli domen takođe može da radi.",
+  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Koristite poddomen ako možete. Goli domen kao što je vasdomen.com radi samo ako vaš DNS provajder na njemu dozvoljava CNAME ili ALIAS zapis. Ako je u podešavanjima domena prikazan i TXT zapis, dodajte i njega i zadržite oba zapisa.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_PLANS": "Povezivanje sopstvenog domena deo je planova Plus i Ultra, a svaki nalog može da poveže jedan domen.",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_HEADING": "Dajte objavi sopstveni link",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_ITEM_EDIT": "Dok sopstveni domen koristite kao domen linkova, popunite polje Prilagođeni link u opciji Izmeni objavu da biste objavi dali čitljiv link, na primer i.vasdomen.com/moja-objava.",
@@ -3102,5 +3102,10 @@
   "SETTINGS_DOMAINS_TOAST_NAME_COPIED": "Naziv zapisa kopiran u klipbord!",
   "SETTINGS_DOMAINS_ERROR_NAME_COPY": "Neuspešno kopiranje naziva zapisa u klipbord.",
   "SETTINGS_DOMAINS_CLOUDFLARE_HINT": "Koristite Cloudflare? Podesite ovaj zapis na Samo DNS (sivi oblak) kako bi Snipp mogao da ga verifikuje.",
+  "SETTINGS_DOMAINS_PENDING_BARE_HINT": "Dodajte oba zapisa ispod tamo gde upravljate DNS-om svog domena. Golom domenu kao što je ovaj potreban je i TXT zapis kako bi Snipp mogao da ga verifikuje. Proveravamo ih automatski, obično u roku od nekoliko minuta, mada kod nekih DNS provajdera traje duže.",
+  "SETTINGS_DOMAINS_RECORD_VALUE": "Vrednost",
+  "SETTINGS_DOMAINS_COPY_VALUE": "Kopiraj TXT vrednost",
+  "SETTINGS_DOMAINS_TOAST_VALUE_COPIED": "TXT vrednost kopirana u klipbord!",
+  "SETTINGS_DOMAINS_ERROR_VALUE_COPY": "Neuspešno kopiranje TXT vrednosti u klipbord.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CLOUDFLARE": "Ako vam je DNS na Cloudflare-u, podesite taj zapis na Samo DNS (sivi oblak) kako bi Snipp mogao da ga verifikuje."
 }

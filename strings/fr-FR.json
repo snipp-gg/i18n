@@ -3079,7 +3079,7 @@
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ADD": "Saisissez un sous-domaine qui vous appartient, comme i.votredomaine.com, puis sélectionnez Ajouter un domaine.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CNAME": "Là où le DNS de votre domaine est géré, ajoutez un enregistrement CNAME pour ce sous-domaine pointant vers x.snipp.gg.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ACTIVE": "Snipp vérifie l'enregistrement et configure HTTPS pour vous, généralement en quelques minutes. Une fois que le statut indique Actif, choisissez le domaine comme domaine des liens.",
-  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Utilisez un sous-domaine. La plupart des fournisseurs DNS n'autorisent pas d'enregistrement CNAME sur un domaine racine comme votredomaine.com. Si votre DNS est chez Cloudflare, un domaine racine peut aussi fonctionner.",
+  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Utilisez un sous-domaine si possible. Un domaine racine comme votredomaine.com ne fonctionne que si votre fournisseur DNS y autorise un enregistrement CNAME ou ALIAS. Si les paramètres des Domaines affichent aussi un enregistrement TXT, ajoutez-le également et conservez les deux enregistrements.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_PLANS": "Connecter votre propre domaine fait partie de Plus et Ultra, et chaque compte peut connecter un domaine.",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_HEADING": "Donnez à un post son propre lien",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_ITEM_EDIT": "Tant que votre propre domaine est votre domaine des liens, remplissez Lien personnalisé dans Modifier le post pour donner à un post un lien lisible, comme i.votredomaine.com/mon-post.",
@@ -3102,5 +3102,10 @@
   "SETTINGS_DOMAINS_TOAST_NAME_COPIED": "Nom de l'enregistrement copié dans le presse-papiers !",
   "SETTINGS_DOMAINS_ERROR_NAME_COPY": "Échec de la copie du nom de l'enregistrement dans le presse-papiers.",
   "SETTINGS_DOMAINS_CLOUDFLARE_HINT": "Vous utilisez Cloudflare ? Passez cet enregistrement en DNS uniquement (nuage gris) pour que Snipp puisse le vérifier.",
+  "SETTINGS_DOMAINS_PENDING_BARE_HINT": "Ajoutez les deux enregistrements ci-dessous là où le DNS de votre domaine est géré. Un domaine racine comme celui-ci a aussi besoin de l'enregistrement TXT pour que Snipp puisse le vérifier. Nous les vérifions automatiquement, généralement en quelques minutes, mais certains fournisseurs DNS prennent plus de temps.",
+  "SETTINGS_DOMAINS_RECORD_VALUE": "Valeur",
+  "SETTINGS_DOMAINS_COPY_VALUE": "Copier la valeur TXT",
+  "SETTINGS_DOMAINS_TOAST_VALUE_COPIED": "Valeur TXT copiée dans le presse-papiers !",
+  "SETTINGS_DOMAINS_ERROR_VALUE_COPY": "Échec de la copie de la valeur TXT dans le presse-papiers.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CLOUDFLARE": "Si votre DNS est chez Cloudflare, passez cet enregistrement en DNS uniquement (nuage gris) pour que Snipp puisse le vérifier."
 }
