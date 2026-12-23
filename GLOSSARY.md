@@ -306,7 +306,7 @@ Source of truth is `Website/utils/i18n/strings/<locale>.json`; `i18n/strings/` m
 | bg-BG | Скрита |
 | cs-CZ | Neuvedené |
 | de-DE | Nicht gelistet |
-| el-GR | Μη καταχωρημένο |
+| el-GR | Εκτός λίστας |
 | es-ES | Sin listar |
 | fi-FI | Listaamaton |
 | fil-PH | Unlisted |
@@ -328,7 +328,7 @@ Source of truth is `Website/utils/i18n/strings/<locale>.json`; `i18n/strings/` m
 | sr-RS | Nelistirano |
 | sv-SE | Olistad |
 | th-TH | ไม่อยู่ในรายการ |
-| tr-TR | Listelenmemiş |
+| tr-TR | Liste Dışı |
 | uk-UA | Прихований |
 | vi-VN | Không công khai |
 | zh-CN | 未列出 |
