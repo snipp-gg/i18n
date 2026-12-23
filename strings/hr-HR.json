@@ -3079,7 +3079,7 @@
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ADD": "Unesi poddomenu koju posjeduješ, poput i.tvojadomena.com, i odaberi Dodaj domenu.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CNAME": "Ondje gdje se upravlja DNS-om tvoje domene dodaj CNAME zapis za tu poddomenu koji upućuje na x.snipp.gg.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ACTIVE": "Snipp provjerava zapis i postavlja HTTPS umjesto tebe, obično u roku od nekoliko minuta. Kada status pokaže Aktivno, odaberi domenu kao svoju domenu poveznica.",
-  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Koristi poddomenu. Korijenska domena poput tvojadomena.com radi samo ako joj je DNS na Cloudflareu.",
+  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Koristi poddomenu jer ona radi kod svakog DNS pružatelja. Korijenska domena poput tvojadomena.com radi samo ako joj je DNS na Cloudflareu jer drugi pružatelji vraćaju IP adrese umjesto CNAME-a, pa je ne možemo potvrditi.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_PLANS": "Povezivanje vlastite domene dio je planova Plus i Ultra, a svaki račun može povezati jednu domenu.",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_HEADING": "Daj objavi vlastitu poveznicu",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_ITEM_EDIT": "Dok vlastitu domenu koristiš kao domenu poveznica, ispuni polje Prilagođena poveznica u opciji Uredi objavu da objavi daš čitljivu poveznicu, poput i.tvojadomena.com/moja-objava.",
@@ -3102,7 +3102,7 @@
   "SETTINGS_DOMAINS_TOAST_NAME_COPIED": "Naziv zapisa kopiran u međuspremnik!",
   "SETTINGS_DOMAINS_ERROR_NAME_COPY": "Kopiranje naziva zapisa u međuspremnik nije uspjelo.",
   "SETTINGS_DOMAINS_CLOUDFLARE_HINT": "Koristiš Cloudflare? Postavi ovaj zapis na Samo DNS (sivi oblak) kako bi ga Snipp mogao potvrditi.",
-  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "Korijenska domena poput ove radi samo ako joj je DNS na Cloudflareu. Ukloni je i umjesto nje dodaj poddomenu, poput i.tvojadomena.com.",
-  "SETTINGS_DOMAINS_ERROR_BARE": "Korijenska domena radi samo ako joj je DNS na Cloudflareu. Koristi poddomenu, poput i.tvojadomena.com.",
+  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "Kod korijenske domene poput ove tvoj DNS pružatelj vraća IP adrese umjesto CNAME-a, pa je ne možemo potvrditi. Ukloni je i dodaj poddomenu, poput i.tvojadomena.com, koja radi kod svakog pružatelja. Ako želiš zadržati korijensku domenu, premjesti njezin DNS na Cloudflare, a zatim ponovno učitaj ovu stranicu.",
+  "SETTINGS_DOMAINS_ERROR_BARE": "Koristi poddomenu, poput i.tvojadomena.com. Korijenska domena radi samo ako joj je DNS na Cloudflareu jer drugi pružatelji vraćaju IP adrese umjesto CNAME-a, pa je ne možemo potvrditi.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CLOUDFLARE": "Ako ti je DNS na Cloudflareu, postavi taj zapis na Samo DNS (sivi oblak) kako bi ga Snipp mogao potvrditi."
 }

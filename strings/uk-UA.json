@@ -3079,7 +3079,7 @@
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ADD": "Введіть свій піддомен, наприклад i.yourdomain.com, і натисніть «Додати домен».",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CNAME": "Там, де керується DNS вашого домену, додайте для цього піддомену CNAME-запис, що вказує на x.snipp.gg.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ACTIVE": "Snipp перевірить запис і налаштує HTTPS за вас, зазвичай за кілька хвилин. Коли статус зміниться на «Активний», виберіть цей домен як домен посилань.",
-  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Використовуйте піддомен. Кореневий домен на кшталт yourdomain.com працює, лише якщо його DNS у Cloudflare.",
+  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Використовуйте піддомен: він працює з будь-яким DNS-провайдером. Кореневий домен на кшталт yourdomain.com працює, лише якщо його DNS у Cloudflare, бо інші провайдери повертають IP-адреси замість CNAME і ми не можемо перевірити домен.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_PLANS": "Підключення власного домену входить до Plus і Ultra, і кожен акаунт може підключити один домен.",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_HEADING": "Дайте допису власне посилання",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_ITEM_EDIT": "Поки ваш власний домен вибрано як домен посилань, заповніть поле «Власне посилання» в розділі «Редагувати допис», щоб дати допису зрозуміле посилання, наприклад i.yourdomain.com/my-post.",
@@ -3102,7 +3102,7 @@
   "SETTINGS_DOMAINS_TOAST_NAME_COPIED": "Ім'я запису скопійовано в буфер обміну!",
   "SETTINGS_DOMAINS_ERROR_NAME_COPY": "Не вдалося скопіювати ім'я запису в буфер обміну.",
   "SETTINGS_DOMAINS_CLOUDFLARE_HINT": "Використовуєте Cloudflare? Перемкніть цей запис у режим «Лише DNS» (сіра хмара), щоб Snipp міг його перевірити.",
-  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "Кореневий домен на кшталт цього працює, лише якщо його DNS у Cloudflare. Приберіть його та додайте замість нього піддомен, наприклад i.yourdomain.com.",
-  "SETTINGS_DOMAINS_ERROR_BARE": "Кореневий домен працює, лише якщо його DNS у Cloudflare. Використовуйте піддомен, наприклад i.yourdomain.com.",
+  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "Для кореневого домену на кшталт цього ваш DNS-провайдер повертає IP-адреси замість CNAME, тому ми не можемо перевірити домен. Приберіть його та додайте піддомен, наприклад i.yourdomain.com: він працює з будь-яким провайдером. Щоб залишити кореневий домен, перенесіть його DNS до Cloudflare, а потім оновіть цю сторінку.",
+  "SETTINGS_DOMAINS_ERROR_BARE": "Використовуйте піддомен, наприклад i.yourdomain.com. Кореневий домен працює, лише якщо його DNS у Cloudflare, бо інші провайдери повертають IP-адреси замість CNAME і ми не можемо перевірити домен.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CLOUDFLARE": "Якщо ваш DNS у Cloudflare, перемкніть цей запис у режим «Лише DNS» (сіра хмара), щоб Snipp міг його перевірити."
 }

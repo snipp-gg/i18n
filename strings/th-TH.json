@@ -3079,7 +3079,7 @@
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ADD": "กรอกซับโดเมนที่คุณเป็นเจ้าของ เช่น i.yourdomain.com แล้วเลือก เพิ่มโดเมน",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CNAME": "ในที่ที่คุณจัดการ DNS ของโดเมน ให้เพิ่มระเบียน CNAME สำหรับซับโดเมนนั้นให้ชี้ไปยัง x.snipp.gg",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ACTIVE": "Snipp จะตรวจสอบระเบียนและตั้งค่า HTTPS ให้คุณ โดยปกติภายในไม่กี่นาที เมื่อสถานะแสดงว่า ใช้งานอยู่ ให้เลือกโดเมนนั้นเป็นโดเมนลิงก์ของคุณ",
-  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "ใช้ซับโดเมน โดเมนหลักอย่าง yourdomain.com จะใช้งานได้ก็ต่อเมื่อ DNS ของโดเมนอยู่บน Cloudflare",
+  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "ใช้ซับโดเมน ซึ่งใช้งานได้กับผู้ให้บริการ DNS ทุกราย ส่วนโดเมนหลักอย่าง yourdomain.com จะใช้งานได้ก็ต่อเมื่อ DNS ของโดเมนอยู่บน Cloudflare เพราะผู้ให้บริการรายอื่นจะตอบกลับด้วยที่อยู่ IP แทน CNAME เราจึงไม่สามารถยืนยันโดเมนได้",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_PLANS": "การเชื่อมต่อโดเมนของคุณเองเป็นส่วนหนึ่งของ Plus และ Ultra และแต่ละบัญชีเชื่อมต่อได้หนึ่งโดเมน",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_HEADING": "ตั้งลิงก์เฉพาะให้โพสต์",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_ITEM_EDIT": "เมื่อโดเมนของคุณเองเป็นโดเมนลิงก์ของคุณ ให้กรอก “ลิงก์ที่กำหนดเอง” ใน “แก้ไขโพสต์” เพื่อให้โพสต์มีลิงก์ที่อ่านง่าย เช่น i.yourdomain.com/my-post",
@@ -3102,7 +3102,7 @@
   "SETTINGS_DOMAINS_TOAST_NAME_COPIED": "คัดลอกชื่อระเบียนไปยังคลิปบอร์ดแล้ว!",
   "SETTINGS_DOMAINS_ERROR_NAME_COPY": "ไม่สามารถคัดลอกชื่อระเบียนไปยังคลิปบอร์ดได้",
   "SETTINGS_DOMAINS_CLOUDFLARE_HINT": "ใช้ Cloudflare อยู่ใช่ไหม? ตั้งค่าระเบียนนี้เป็น DNS เท่านั้น (เมฆสีเทา) เพื่อให้ Snipp ยืนยันได้",
-  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "โดเมนหลักแบบนี้จะใช้งานได้ก็ต่อเมื่อ DNS ของโดเมนอยู่บน Cloudflare ลบออกแล้วเพิ่มซับโดเมนแทน เช่น i.yourdomain.com",
-  "SETTINGS_DOMAINS_ERROR_BARE": "โดเมนหลักจะใช้งานได้ก็ต่อเมื่อ DNS ของโดเมนอยู่บน Cloudflare ใช้ซับโดเมนแทน เช่น i.yourdomain.com",
+  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "สำหรับโดเมนหลักแบบนี้ ผู้ให้บริการ DNS ของคุณจะตอบกลับด้วยที่อยู่ IP แทน CNAME เราจึงไม่สามารถยืนยันโดเมนได้ ลบออกแล้วเพิ่มซับโดเมน เช่น i.yourdomain.com ซึ่งใช้งานได้กับผู้ให้บริการทุกราย หากต้องการใช้โดเมนหลักต่อ ให้ย้าย DNS ของโดเมนไปที่ Cloudflare แล้วรีเฟรชหน้านี้",
+  "SETTINGS_DOMAINS_ERROR_BARE": "ใช้ซับโดเมน เช่น i.yourdomain.com ส่วนโดเมนหลักจะใช้งานได้ก็ต่อเมื่อ DNS ของโดเมนอยู่บน Cloudflare เพราะผู้ให้บริการรายอื่นจะตอบกลับด้วยที่อยู่ IP แทน CNAME เราจึงไม่สามารถยืนยันโดเมนได้",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CLOUDFLARE": "หาก DNS ของคุณอยู่บน Cloudflare ให้ตั้งค่าระเบียนนั้นเป็น DNS เท่านั้น (เมฆสีเทา) เพื่อให้ Snipp ยืนยันได้"
 }

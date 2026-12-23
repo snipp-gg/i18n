@@ -3079,7 +3079,7 @@
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ADD": "Ange en underdomän du äger, som i.dindomän.com, och välj Lägg till domän.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CNAME": "Där din domäns DNS hanteras, lägg till en CNAME-post för den underdomänen som pekar på x.snipp.gg.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ACTIVE": "Snipp kontrollerar posten och sätter upp HTTPS åt dig, vanligtvis inom några minuter. När statusen visar Aktiv väljer du domänen som din länkdomän.",
-  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Använd en underdomän. En rotdomän som dindomän.com fungerar bara om dess DNS ligger hos Cloudflare.",
+  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Använd en underdomän, som fungerar med alla DNS-leverantörer. En rotdomän som dindomän.com fungerar bara om dess DNS ligger hos Cloudflare, eftersom andra leverantörer svarar med IP-adresser i stället för CNAME-posten, och då kan vi inte verifiera domänen.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_PLANS": "Att ansluta din egen domän ingår i Plus och Ultra, och varje konto kan ansluta en domän.",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_HEADING": "Ge ett inlägg en egen länk",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_ITEM_EDIT": "När din egen domän är din länkdomän kan du fylla i Anpassad länk i Redigera inlägg för att ge ett inlägg en läsbar länk, som i.dindomän.com/mitt-inlagg.",
@@ -3102,7 +3102,7 @@
   "SETTINGS_DOMAINS_TOAST_NAME_COPIED": "Postnamn kopierat till urklipp!",
   "SETTINGS_DOMAINS_ERROR_NAME_COPY": "Kunde inte kopiera postnamnet till urklipp.",
   "SETTINGS_DOMAINS_CLOUDFLARE_HINT": "Använder du Cloudflare? Ställ in posten på Endast DNS (grått moln) så att Snipp kan verifiera den.",
-  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "En rotdomän som den här fungerar bara om dess DNS ligger hos Cloudflare. Ta bort den och lägg i stället till en underdomän, som i.dindomän.com.",
-  "SETTINGS_DOMAINS_ERROR_BARE": "En rotdomän fungerar bara om dess DNS ligger hos Cloudflare. Använd en underdomän, som i.dindomän.com.",
+  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "På en rotdomän som den här svarar din DNS-leverantör med IP-adresser i stället för CNAME-posten, så vi kan inte verifiera domänen. Ta bort den och lägg till en underdomän, som i.dindomän.com. Den fungerar med alla leverantörer. Om du vill behålla rotdomänen flyttar du dess DNS till Cloudflare och uppdaterar sedan den här sidan.",
+  "SETTINGS_DOMAINS_ERROR_BARE": "Använd en underdomän, som i.dindomän.com. En rotdomän fungerar bara om dess DNS ligger hos Cloudflare, eftersom andra leverantörer svarar med IP-adresser i stället för CNAME-posten, och då kan vi inte verifiera domänen.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CLOUDFLARE": "Om din DNS ligger hos Cloudflare, ställ in den posten på Endast DNS (grått moln) så att Snipp kan verifiera den."
 }

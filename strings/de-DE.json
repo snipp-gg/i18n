@@ -3079,7 +3079,7 @@
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ADD": "Gib eine Subdomain ein, die dir gehört, etwa i.deinedomain.com, und wähle Domain hinzufügen.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CNAME": "Füge dort, wo das DNS deiner Domain verwaltet wird, einen CNAME-Eintrag für diese Subdomain hinzu, der auf x.snipp.gg zeigt.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ACTIVE": "Snipp prüft den Eintrag und richtet HTTPS für dich ein, meist innerhalb weniger Minuten. Sobald der Status Aktiv anzeigt, wähle die Domain als deine Link-Domain aus.",
-  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Nutze eine Subdomain. Eine Root-Domain wie deinedomain.com funktioniert nur, wenn ihr DNS bei Cloudflare liegt.",
+  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Nutze eine Subdomain, denn sie funktioniert mit jedem DNS-Anbieter. Eine Root-Domain wie deinedomain.com funktioniert nur, wenn ihr DNS bei Cloudflare liegt, weil andere Anbieter mit IP-Adressen statt mit dem CNAME antworten und wir die Domain so nicht verifizieren können.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_PLANS": "Eine eigene Domain zu verbinden ist Teil von Plus und Ultra, und jedes Konto kann eine Domain verbinden.",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_HEADING": "Gib einem Beitrag seinen eigenen Link",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_ITEM_EDIT": "Solange deine eigene Domain deine Link-Domain ist, kannst du unter „Beitrag Bearbeiten“ das Feld „Eigener Link“ ausfüllen und einem Beitrag so einen lesbaren Link geben, etwa i.deinedomain.com/mein-beitrag.",
@@ -3102,7 +3102,7 @@
   "SETTINGS_DOMAINS_TOAST_NAME_COPIED": "Eintragsname in die Zwischenablage kopiert!",
   "SETTINGS_DOMAINS_ERROR_NAME_COPY": "Eintragsname konnte nicht in die Zwischenablage kopiert werden.",
   "SETTINGS_DOMAINS_CLOUDFLARE_HINT": "Nutzt du Cloudflare? Stell diesen Eintrag auf Nur DNS (graue Wolke), damit Snipp ihn verifizieren kann.",
-  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "Eine Root-Domain wie diese funktioniert nur, wenn ihr DNS bei Cloudflare liegt. Entferne sie und füge stattdessen eine Subdomain hinzu, etwa i.deinedomain.com.",
-  "SETTINGS_DOMAINS_ERROR_BARE": "Eine Root-Domain funktioniert nur, wenn ihr DNS bei Cloudflare liegt. Nutze eine Subdomain, etwa i.deinedomain.com.",
+  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "Bei einer Root-Domain wie dieser antwortet dein DNS-Anbieter mit IP-Adressen statt mit dem CNAME, sodass wir die Domain nicht verifizieren können. Entferne sie und füge eine Subdomain hinzu, etwa i.deinedomain.com, die mit jedem Anbieter funktioniert. Wenn du die Root-Domain behalten möchtest, zieh ihr DNS zu Cloudflare um und lade dann diese Seite neu.",
+  "SETTINGS_DOMAINS_ERROR_BARE": "Nutze eine Subdomain, etwa i.deinedomain.com. Eine Root-Domain funktioniert nur, wenn ihr DNS bei Cloudflare liegt, weil andere Anbieter mit IP-Adressen statt mit dem CNAME antworten und wir die Domain so nicht verifizieren können.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CLOUDFLARE": "Liegt dein DNS bei Cloudflare, stell diesen Eintrag auf Nur DNS (graue Wolke), damit Snipp ihn verifizieren kann."
 }

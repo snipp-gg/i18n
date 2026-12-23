@@ -3079,7 +3079,7 @@
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ADD": "Introduza um subdomínio que possui, como i.seudominio.com, e selecione Adicionar Domínio.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CNAME": "Onde quer que o DNS do seu domínio seja gerido, adicione um registo CNAME para esse subdomínio a apontar para x.snipp.gg.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ACTIVE": "O Snipp verifica o registo e configura o HTTPS por si, normalmente em poucos minutos. Quando o estado mostrar Ativo, escolha o domínio como domínio dos seus links.",
-  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Use um subdomínio. Um domínio raiz como seudominio.com só funciona se o respetivo DNS estiver na Cloudflare.",
+  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Use um subdomínio, que funciona com qualquer fornecedor de DNS. Um domínio raiz como seudominio.com só funciona se o respetivo DNS estiver na Cloudflare, porque os outros fornecedores respondem com endereços IP em vez do CNAME, pelo que não conseguimos verificar o domínio.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_PLANS": "Ligar o seu próprio domínio faz parte do Plus e do Ultra, e cada conta pode ligar um domínio.",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_HEADING": "Dê a uma publicação um link próprio",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_ITEM_EDIT": "Enquanto o seu próprio domínio for o domínio dos seus links, preencha Link Personalizado em Editar Publicação para dar a uma publicação um link legível, como i.seudominio.com/minha-publicacao.",
@@ -3102,7 +3102,7 @@
   "SETTINGS_DOMAINS_TOAST_NAME_COPIED": "Nome do registo copiado para a área de transferência!",
   "SETTINGS_DOMAINS_ERROR_NAME_COPY": "Falha ao copiar o nome do registo para a área de transferência.",
   "SETTINGS_DOMAINS_CLOUDFLARE_HINT": "Usa a Cloudflare? Defina este registo como Apenas DNS (nuvem cinzenta) para que o Snipp o possa verificar.",
-  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "Um domínio raiz como este só funciona se o respetivo DNS estiver na Cloudflare. Remova-o e adicione um subdomínio em vez dele, como i.seudominio.com.",
-  "SETTINGS_DOMAINS_ERROR_BARE": "Um domínio raiz só funciona se o respetivo DNS estiver na Cloudflare. Use um subdomínio, como i.seudominio.com.",
+  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "Num domínio raiz como este, o seu fornecedor de DNS responde com endereços IP em vez do CNAME, pelo que não conseguimos verificar o domínio. Remova-o e adicione um subdomínio, como i.seudominio.com, que funciona com qualquer fornecedor. Para manter o domínio raiz, mova o respetivo DNS para a Cloudflare e, em seguida, atualize esta página.",
+  "SETTINGS_DOMAINS_ERROR_BARE": "Use um subdomínio, como i.seudominio.com. Um domínio raiz só funciona se o respetivo DNS estiver na Cloudflare, porque os outros fornecedores respondem com endereços IP em vez do CNAME, pelo que não conseguimos verificar o domínio.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CLOUDFLARE": "Se o seu DNS estiver na Cloudflare, defina esse registo como Apenas DNS (nuvem cinzenta) para que o Snipp o possa verificar."
 }

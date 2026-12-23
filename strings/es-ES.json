@@ -3079,7 +3079,7 @@
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ADD": "Introduce un subdominio que sea tuyo, como i.tudominio.com, y selecciona Añadir dominio.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CNAME": "Allí donde se gestione el DNS de tu dominio, añade un registro CNAME para ese subdominio que apunte a x.snipp.gg.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ACTIVE": "Snipp comprueba el registro y configura HTTPS por ti, normalmente en pocos minutos. Cuando el estado muestre Activo, elige el dominio como tu dominio de enlaces.",
-  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Usa un subdominio. Un dominio raíz como tudominio.com solo funciona si su DNS está en Cloudflare.",
+  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Usa un subdominio, que funciona con cualquier proveedor de DNS. Un dominio raíz como tudominio.com solo funciona si su DNS está en Cloudflare, porque los demás proveedores responden con direcciones IP en lugar del CNAME y no podemos verificar el dominio.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_PLANS": "Conectar tu propio dominio forma parte de Plus y Ultra, y cada cuenta puede conectar un dominio.",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_HEADING": "Dale a una publicación su propio enlace",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_ITEM_EDIT": "Mientras tu propio dominio sea tu dominio de enlaces, rellena Enlace Personalizado en Editar Publicación para darle a una publicación un enlace legible, como i.tudominio.com/mi-publicacion.",
@@ -3102,7 +3102,7 @@
   "SETTINGS_DOMAINS_TOAST_NAME_COPIED": "¡Nombre del registro copiado al portapapeles!",
   "SETTINGS_DOMAINS_ERROR_NAME_COPY": "No se pudo copiar el nombre del registro al portapapeles.",
   "SETTINGS_DOMAINS_CLOUDFLARE_HINT": "¿Usas Cloudflare? Configura este registro como Solo DNS (nube gris) para que Snipp pueda verificarlo.",
-  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "Un dominio raíz como este solo funciona si su DNS está en Cloudflare. Quítalo y añade en su lugar un subdominio, como i.tudominio.com.",
-  "SETTINGS_DOMAINS_ERROR_BARE": "Un dominio raíz solo funciona si su DNS está en Cloudflare. Usa un subdominio, como i.tudominio.com.",
+  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "Con un dominio raíz como este, tu proveedor de DNS responde con direcciones IP en lugar del CNAME, así que no podemos verificar el dominio. Quítalo y añade un subdominio, como i.tudominio.com, que funciona con cualquier proveedor. Para conservar el dominio raíz, mueve su DNS a Cloudflare y luego recarga esta página.",
+  "SETTINGS_DOMAINS_ERROR_BARE": "Usa un subdominio, como i.tudominio.com. Un dominio raíz solo funciona si su DNS está en Cloudflare, porque los demás proveedores responden con direcciones IP en lugar del CNAME y no podemos verificar el dominio.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CLOUDFLARE": "Si tu DNS está en Cloudflare, configura ese registro como Solo DNS (nube gris) para que Snipp pueda verificarlo."
 }

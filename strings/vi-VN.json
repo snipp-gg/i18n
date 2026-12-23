@@ -3079,7 +3079,7 @@
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ADD": "Nhập một tên miền phụ bạn sở hữu, như i.tenmiencuaban.com, rồi chọn Thêm tên miền.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CNAME": "Tại nơi bạn quản lý DNS của tên miền, thêm một bản ghi CNAME cho tên miền phụ đó trỏ đến x.snipp.gg.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ACTIVE": "Snipp sẽ kiểm tra bản ghi và thiết lập HTTPS cho bạn, thường trong vài phút. Khi trạng thái hiển thị Đang hoạt động, hãy chọn tên miền đó làm tên miền liên kết của bạn.",
-  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Hãy dùng tên miền phụ. Tên miền gốc như tenmiencuaban.com chỉ hoạt động nếu DNS của nó ở Cloudflare.",
+  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Hãy dùng tên miền phụ, vốn hoạt động với mọi nhà cung cấp DNS. Tên miền gốc như tenmiencuaban.com chỉ hoạt động nếu DNS của nó ở Cloudflare, vì các nhà cung cấp khác trả về địa chỉ IP thay vì CNAME nên chúng tôi không thể xác minh tên miền.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_PLANS": "Kết nối tên miền của riêng bạn là một phần của Plus và Ultra, và mỗi tài khoản có thể kết nối một tên miền.",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_HEADING": "Đặt liên kết riêng cho bài đăng",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_ITEM_EDIT": "Khi tên miền của riêng bạn là tên miền liên kết, hãy điền Liên kết tùy chỉnh trong Chỉnh sửa bài đăng để bài đăng có liên kết dễ đọc, như i.tenmiencuaban.com/bai-dang-cua-toi.",
@@ -3102,7 +3102,7 @@
   "SETTINGS_DOMAINS_TOAST_NAME_COPIED": "Đã sao chép tên bản ghi vào bộ nhớ tạm!",
   "SETTINGS_DOMAINS_ERROR_NAME_COPY": "Không thể sao chép tên bản ghi vào bộ nhớ tạm.",
   "SETTINGS_DOMAINS_CLOUDFLARE_HINT": "Bạn dùng Cloudflare? Hãy đặt bản ghi này thành Chỉ DNS (đám mây xám) để Snipp có thể xác minh.",
-  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "Tên miền gốc như thế này chỉ hoạt động nếu DNS của nó ở Cloudflare. Hãy gỡ nó và thay bằng một tên miền phụ, như i.tenmiencuaban.com.",
-  "SETTINGS_DOMAINS_ERROR_BARE": "Tên miền gốc chỉ hoạt động nếu DNS của nó ở Cloudflare. Hãy dùng một tên miền phụ, như i.tenmiencuaban.com.",
+  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "Với tên miền gốc như thế này, nhà cung cấp DNS của bạn trả về địa chỉ IP thay vì CNAME nên chúng tôi không thể xác minh tên miền. Hãy gỡ nó và thêm một tên miền phụ, như i.tenmiencuaban.com, vốn hoạt động với mọi nhà cung cấp. Để giữ tên miền gốc, hãy chuyển DNS của nó sang Cloudflare, rồi làm mới trang này.",
+  "SETTINGS_DOMAINS_ERROR_BARE": "Hãy dùng một tên miền phụ, như i.tenmiencuaban.com. Tên miền gốc chỉ hoạt động nếu DNS của nó ở Cloudflare, vì các nhà cung cấp khác trả về địa chỉ IP thay vì CNAME nên chúng tôi không thể xác minh tên miền.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CLOUDFLARE": "Nếu DNS của bạn ở Cloudflare, hãy đặt bản ghi đó thành Chỉ DNS (đám mây xám) để Snipp có thể xác minh."
 }

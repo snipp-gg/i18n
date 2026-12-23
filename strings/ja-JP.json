@@ -3079,7 +3079,7 @@
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ADD": "i.yourdomain.com のような、所有しているサブドメインを入力し、「ドメインを追加」を選択します。",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CNAME": "ドメインの DNS を管理している場所で、そのサブドメインの CNAME レコードを追加し、x.snipp.gg に向けます。",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ACTIVE": "Snipp がレコードを確認し、HTTPS を設定します。通常は数分以内に完了します。ステータスが「有効」になったら、そのドメインをリンクドメインとして選びます。",
-  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "サブドメインを使ってください。yourdomain.com のようなルートドメインは、DNS が Cloudflare にある場合にのみ動作します。",
+  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "サブドメインを使ってください。どの DNS プロバイダーでも動作します。yourdomain.com のようなルートドメインは、DNS が Cloudflare にある場合にのみ動作します。他のプロバイダーは CNAME の代わりに IP アドレスを返すため、ドメインを確認できません。",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_PLANS": "独自ドメインの接続は Plus と Ultra に含まれており、各アカウントで 1 つのドメインを接続できます。",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_HEADING": "投稿に専用のリンクを付ける",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_ITEM_EDIT": "独自ドメインをリンクドメインにしている間は、「投稿を編集」の「カスタムリンク」に入力すると、i.yourdomain.com/my-post のような読みやすいリンクを投稿に付けられます。",
@@ -3102,7 +3102,7 @@
   "SETTINGS_DOMAINS_TOAST_NAME_COPIED": "レコード名をクリップボードにコピーしました！",
   "SETTINGS_DOMAINS_ERROR_NAME_COPY": "レコード名をクリップボードにコピーできませんでした。",
   "SETTINGS_DOMAINS_CLOUDFLARE_HINT": "Cloudflare をお使いですか？Snipp が確認できるよう、このレコードを「DNS のみ」（グレーの雲）に設定してください。",
-  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "このようなルートドメインは、DNS が Cloudflare にある場合にのみ動作します。削除して、代わりに i.yourdomain.com のようなサブドメインを追加してください。",
-  "SETTINGS_DOMAINS_ERROR_BARE": "ルートドメインは、DNS が Cloudflare にある場合にのみ動作します。i.yourdomain.com のようなサブドメインを使ってください。",
+  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "このようなルートドメインでは、お使いの DNS プロバイダーが CNAME の代わりに IP アドレスを返すため、ドメインを確認できません。削除して、i.yourdomain.com のようなサブドメインを追加してください。サブドメインはどのプロバイダーでも動作します。ルートドメインを使い続けるには、DNS を Cloudflare に移してから、このページを再読み込みしてください。",
+  "SETTINGS_DOMAINS_ERROR_BARE": "i.yourdomain.com のようなサブドメインを使ってください。ルートドメインは、DNS が Cloudflare にある場合にのみ動作します。他のプロバイダーは CNAME の代わりに IP アドレスを返すため、ドメインを確認できません。",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CLOUDFLARE": "DNS が Cloudflare にある場合は、Snipp が確認できるよう、そのレコードを「DNS のみ」（グレーの雲）に設定してください。"
 }

@@ -3079,7 +3079,7 @@
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ADD": "Skriv inn et underdomene du eier, som i.dittdomene.no, og velg Legg til domene.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CNAME": "Der DNS-en for domenet ditt administreres, legg til en CNAME-oppføring for det underdomenet som peker til x.snipp.gg.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ACTIVE": "Snipp sjekker oppføringen og setter opp HTTPS for deg, vanligvis i løpet av noen minutter. Når statusen viser Aktivt, velg domenet som lenkedomenet ditt.",
-  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Bruk et underdomene. Et rotdomene som dittdomene.no fungerer bare hvis DNS-en er hos Cloudflare.",
+  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Bruk et underdomene, som fungerer med alle DNS-leverandører. Et rotdomene som dittdomene.no fungerer bare hvis DNS-en er hos Cloudflare, fordi andre leverandører svarer med IP-adresser i stedet for CNAME-en, og da kan vi ikke bekrefte domenet.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_PLANS": "Å koble til ditt eget domene er en del av Plus og Ultra, og hver konto kan koble til ett domene.",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_HEADING": "Gi et innlegg en egen lenke",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_ITEM_EDIT": "Så lenge ditt eget domene er lenkedomenet ditt, kan du fylle ut Egendefinert lenke i Rediger innlegg for å gi et innlegg en lesbar lenke, som i.dittdomene.no/mitt-innlegg.",
@@ -3102,7 +3102,7 @@
   "SETTINGS_DOMAINS_TOAST_NAME_COPIED": "Oppføringsnavn kopiert til utklippstavlen!",
   "SETTINGS_DOMAINS_ERROR_NAME_COPY": "Kunne ikke kopiere oppføringsnavn til utklippstavlen.",
   "SETTINGS_DOMAINS_CLOUDFLARE_HINT": "Bruker du Cloudflare? Sett denne oppføringen til Kun DNS (grå sky) slik at Snipp kan bekrefte den.",
-  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "Et rotdomene som dette fungerer bare hvis DNS-en er hos Cloudflare. Fjern det og legg i stedet til et underdomene, som i.dittdomene.no.",
-  "SETTINGS_DOMAINS_ERROR_BARE": "Et rotdomene fungerer bare hvis DNS-en er hos Cloudflare. Bruk et underdomene, som i.dittdomene.no.",
+  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "På et rotdomene som dette svarer DNS-leverandøren din med IP-adresser i stedet for CNAME-en, så vi kan ikke bekrefte domenet. Fjern det og legg til et underdomene, som i.dittdomene.no. Det fungerer med alle leverandører. For å beholde rotdomenet, flytt DNS-en til Cloudflare og last deretter inn denne siden på nytt.",
+  "SETTINGS_DOMAINS_ERROR_BARE": "Bruk et underdomene, som i.dittdomene.no. Et rotdomene fungerer bare hvis DNS-en er hos Cloudflare, fordi andre leverandører svarer med IP-adresser i stedet for CNAME-en, og da kan vi ikke bekrefte domenet.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CLOUDFLARE": "Hvis DNS-en din er hos Cloudflare, sett den oppføringen til Kun DNS (grå sky) slik at Snipp kan bekrefte den."
 }

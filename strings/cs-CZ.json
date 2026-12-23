@@ -3079,7 +3079,7 @@
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ADD": "Zadejte subdoménu, kterou vlastníte, například i.vasedomena.cz, a zvolte Přidat doménu.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CNAME": "Tam, kde se spravuje DNS vaší domény, přidejte pro tuto subdoménu záznam CNAME odkazující na x.snipp.gg.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ACTIVE": "Snipp záznam zkontroluje a nastaví za vás HTTPS, obvykle během několika minut. Jakmile se zobrazí stav Aktivní, vyberte doménu jako svou doménu odkazů.",
-  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Použijte subdoménu. Kořenová doména, jako je vasedomena.cz, funguje jen tehdy, když má DNS u Cloudflare.",
+  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Použijte subdoménu, ta funguje u každého poskytovatele DNS. Kořenová doména, jako je vasedomena.cz, funguje jen tehdy, když má DNS u Cloudflare, protože jiní poskytovatelé vracejí IP adresy místo CNAME, takže ji nemůžeme ověřit.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_PLANS": "Připojení vlastní domény je součástí Plus a Ultra a každý účet může připojit jednu doménu.",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_HEADING": "Dejte příspěvku vlastní odkaz",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_ITEM_EDIT": "Když je vaší doménou odkazů vaše vlastní doména, vyplňte v části „Upravit příspěvek“ pole „Vlastní odkaz“ a dejte příspěvku čitelný odkaz, například i.vasedomena.cz/muj-prispevek.",
@@ -3102,7 +3102,7 @@
   "SETTINGS_DOMAINS_TOAST_NAME_COPIED": "Název záznamu zkopírován do schránky!",
   "SETTINGS_DOMAINS_ERROR_NAME_COPY": "Nepodařilo se zkopírovat název záznamu do schránky.",
   "SETTINGS_DOMAINS_CLOUDFLARE_HINT": "Používáte Cloudflare? Nastavte tento záznam na Pouze DNS (šedý mráček), aby ho Snipp mohl ověřit.",
-  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "Kořenová doména, jako je tato, funguje jen tehdy, když má DNS u Cloudflare. Odeberte ji a místo ní přidejte subdoménu, například i.vasedomena.cz.",
-  "SETTINGS_DOMAINS_ERROR_BARE": "Kořenová doména funguje jen tehdy, když má DNS u Cloudflare. Použijte subdoménu, například i.vasedomena.cz.",
+  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "U kořenové domény, jako je tato, vrací váš poskytovatel DNS IP adresy místo CNAME, takže ji nemůžeme ověřit. Odeberte ji a přidejte subdoménu, například i.vasedomena.cz, která funguje u každého poskytovatele. Pokud si chcete kořenovou doménu ponechat, přesuňte její DNS ke Cloudflare a potom obnovte tuto stránku.",
+  "SETTINGS_DOMAINS_ERROR_BARE": "Použijte subdoménu, například i.vasedomena.cz. Kořenová doména funguje jen tehdy, když má DNS u Cloudflare, protože jiní poskytovatelé vracejí IP adresy místo CNAME, takže ji nemůžeme ověřit.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CLOUDFLARE": "Pokud máte DNS u Cloudflare, nastavte tento záznam na Pouze DNS (šedý mráček), aby ho Snipp mohl ověřit."
 }

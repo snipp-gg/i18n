@@ -3079,7 +3079,7 @@
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ADD": "Maglagay ng subdomain na pagmamay-ari mo, gaya ng i.iyongdomain.com, at piliin ang Magdagdag ng Domain.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CNAME": "Kung saan man pinamamahalaan ang DNS ng iyong domain, magdagdag ng CNAME record para sa subdomain na iyon na nakaturo sa x.snipp.gg.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ACTIVE": "Sinusuri ng Snipp ang record at sine-set up ang HTTPS para sa iyo, karaniwan sa loob ng ilang minuto. Kapag Aktibo na ang ipinapakitang status, piliin ang domain bilang domain ng iyong mga link.",
-  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Gumamit ng subdomain. Gagana lang ang root domain gaya ng iyongdomain.com kung nasa Cloudflare ang DNS nito.",
+  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Gumamit ng subdomain, na gumagana sa kahit anong DNS provider. Gagana lang ang root domain gaya ng iyongdomain.com kung nasa Cloudflare ang DNS nito, dahil mga IP address ang isinasagot ng ibang provider sa halip na ang CNAME, kaya hindi namin ma-verify ang domain.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_PLANS": "Bahagi ng Plus at Ultra ang pagkonekta ng sarili mong domain, at makakakonekta ang bawat account ng isang domain.",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_HEADING": "Bigyan ang post ng sarili nitong link",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_ITEM_EDIT": "Habang ang sarili mong domain ang domain ng iyong mga link, punan ang Custom na Link sa I-edit ang Post para bigyan ang isang post ng madaling basahing link, gaya ng i.iyongdomain.com/aking-post.",
@@ -3102,7 +3102,7 @@
   "SETTINGS_DOMAINS_TOAST_NAME_COPIED": "Nakopya ang pangalan ng record sa clipboard!",
   "SETTINGS_DOMAINS_ERROR_NAME_COPY": "Hindi nakopya ang pangalan ng record sa clipboard.",
   "SETTINGS_DOMAINS_CLOUDFLARE_HINT": "Gumagamit ng Cloudflare? Itakda ang record na ito sa DNS lang (kulay-abong ulap) para ma-verify ito ng Snipp.",
-  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "Gagana lang ang root domain na gaya nito kung nasa Cloudflare ang DNS nito. Alisin ito at magdagdag na lang ng subdomain, gaya ng i.iyongdomain.com.",
-  "SETTINGS_DOMAINS_ERROR_BARE": "Gagana lang ang root domain kung nasa Cloudflare ang DNS nito. Gumamit ng subdomain, gaya ng i.iyongdomain.com.",
+  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "Sa root domain na gaya nito, mga IP address ang isinasagot ng iyong DNS provider sa halip na ang CNAME, kaya hindi namin ma-verify ang domain. Alisin ito at magdagdag ng subdomain, gaya ng i.iyongdomain.com, na gumagana sa kahit anong provider. Para mapanatili ang root domain, ilipat ang DNS nito sa Cloudflare, pagkatapos ay i-reload ang page na ito.",
+  "SETTINGS_DOMAINS_ERROR_BARE": "Gumamit ng subdomain, gaya ng i.iyongdomain.com. Gagana lang ang root domain kung nasa Cloudflare ang DNS nito, dahil mga IP address ang isinasagot ng ibang provider sa halip na ang CNAME, kaya hindi namin ma-verify ang domain.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CLOUDFLARE": "Kung nasa Cloudflare ang iyong DNS, itakda ang record na iyon sa DNS lang (kulay-abong ulap) para ma-verify ito ng Snipp."
 }

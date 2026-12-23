@@ -3079,7 +3079,7 @@
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ADD": "अपने स्वामित्व वाला कोई सबडोमेन दर्ज करें, जैसे i.yourdomain.com, और डोमेन जोड़ें चुनें।",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CNAME": "जहाँ भी आपके डोमेन का DNS मैनेज होता है, वहाँ उस सबडोमेन के लिए x.snipp.gg की ओर इशारा करने वाला एक CNAME रिकॉर्ड जोड़ें।",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ACTIVE": "Snipp रिकॉर्ड की जाँच करता है और आपके लिए HTTPS सेट अप करता है, आमतौर पर कुछ ही मिनटों में। जब स्थिति एक्टिव दिखाए, तो डोमेन को अपने लिंक डोमेन के रूप में चुनें।",
-  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "सबडोमेन इस्तेमाल करें। yourdomain.com जैसा रूट डोमेन तभी काम करता है जब उसका DNS Cloudflare पर हो।",
+  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "सबडोमेन इस्तेमाल करें, जो किसी भी DNS प्रदाता के साथ काम करता है। yourdomain.com जैसा रूट डोमेन तभी काम करता है जब उसका DNS Cloudflare पर हो, क्योंकि दूसरे प्रदाता CNAME की जगह IP पते लौटाते हैं और हम डोमेन को वेरिफ़ाई नहीं कर पाते।",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_PLANS": "अपना खुद का डोमेन कनेक्ट करना Plus और Ultra का हिस्सा है, और हर अकाउंट एक डोमेन कनेक्ट कर सकता है।",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_HEADING": "पोस्ट को उसका अपना लिंक दें",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_ITEM_EDIT": "जब तक आपका खुद का डोमेन आपका लिंक डोमेन है, पोस्ट एडिट करें में कस्टम लिंक भरकर पोस्ट को आसानी से पढ़ा जा सकने वाला लिंक दें, जैसे i.yourdomain.com/my-post।",
@@ -3102,7 +3102,7 @@
   "SETTINGS_DOMAINS_TOAST_NAME_COPIED": "रिकॉर्ड का नाम क्लिपबोर्ड पर कॉपी हो गया!",
   "SETTINGS_DOMAINS_ERROR_NAME_COPY": "रिकॉर्ड के नाम को क्लिपबोर्ड पर कॉपी करने में विफल।",
   "SETTINGS_DOMAINS_CLOUDFLARE_HINT": "Cloudflare इस्तेमाल कर रहे हैं? इस रिकॉर्ड को केवल DNS (ग्रे क्लाउड) पर सेट करें ताकि Snipp इसे वेरिफ़ाई कर सके।",
-  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "इस जैसा रूट डोमेन तभी काम करता है जब उसका DNS Cloudflare पर हो। इसे हटाएँ और इसकी जगह कोई सबडोमेन जोड़ें, जैसे i.yourdomain.com।",
-  "SETTINGS_DOMAINS_ERROR_BARE": "रूट डोमेन तभी काम करता है जब उसका DNS Cloudflare पर हो। कोई सबडोमेन इस्तेमाल करें, जैसे i.yourdomain.com।",
+  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "इस जैसे रूट डोमेन पर आपका DNS प्रदाता CNAME की जगह IP पते लौटाता है, इसलिए हम डोमेन को वेरिफ़ाई नहीं कर पाते। इसे हटाएँ और कोई सबडोमेन जोड़ें, जैसे i.yourdomain.com, जो किसी भी प्रदाता के साथ काम करता है। रूट डोमेन रखने के लिए उसका DNS Cloudflare पर ले जाएँ, फिर इस पेज को रीलोड करें।",
+  "SETTINGS_DOMAINS_ERROR_BARE": "कोई सबडोमेन इस्तेमाल करें, जैसे i.yourdomain.com। रूट डोमेन तभी काम करता है जब उसका DNS Cloudflare पर हो, क्योंकि दूसरे प्रदाता CNAME की जगह IP पते लौटाते हैं और हम डोमेन को वेरिफ़ाई नहीं कर पाते।",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CLOUDFLARE": "अगर आपका DNS Cloudflare पर है, तो उस रिकॉर्ड को केवल DNS (ग्रे क्लाउड) पर सेट करें ताकि Snipp इसे वेरिफ़ाई कर सके।"
 }

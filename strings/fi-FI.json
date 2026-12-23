@@ -3079,7 +3079,7 @@
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ADD": "Syötä omistamasi aliverkkotunnus, kuten i.verkkotunnuksesi.com, ja valitse Lisää verkkotunnus.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CNAME": "Lisää tälle aliverkkotunnukselle CNAME-tietue, joka osoittaa kohteeseen x.snipp.gg, siellä missä verkkotunnuksesi DNS:ää hallitaan.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ACTIVE": "Snipp tarkistaa tietueen ja määrittää HTTPS:n puolestasi, yleensä muutamassa minuutissa. Kun tilana näkyy Aktiivinen, valitse verkkotunnus linkkiesi verkkotunnukseksi.",
-  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Käytä aliverkkotunnusta. Juuriverkkotunnus, kuten verkkotunnuksesi.com, toimii vain, jos sen DNS on Cloudflaressa.",
+  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Käytä aliverkkotunnusta, sillä se toimii kaikilla DNS-palveluntarjoajilla. Juuriverkkotunnus, kuten verkkotunnuksesi.com, toimii vain, jos sen DNS on Cloudflaressa, koska muut palveluntarjoajat vastaavat IP-osoitteilla CNAME-tietueen sijaan, emmekä siksi voi vahvistaa verkkotunnusta.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_PLANS": "Oman verkkotunnuksen yhdistäminen sisältyy Plus- ja Ultra-tilauksiin, ja jokainen tili voi yhdistää yhden verkkotunnuksen.",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_HEADING": "Anna julkaisulle oma linkki",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_ITEM_EDIT": "Kun oma verkkotunnuksesi on linkkiesi verkkotunnus, täytä Mukautettu linkki kohdassa Muokkaa julkaisua, niin julkaisu saa helppolukuisen linkin, kuten i.verkkotunnuksesi.com/oma-julkaisu.",
@@ -3102,7 +3102,7 @@
   "SETTINGS_DOMAINS_TOAST_NAME_COPIED": "Tietueen nimi kopioitu leikepöydälle!",
   "SETTINGS_DOMAINS_ERROR_NAME_COPY": "Tietueen nimen kopiointi leikepöydälle epäonnistui.",
   "SETTINGS_DOMAINS_CLOUDFLARE_HINT": "Käytätkö Cloudflarea? Aseta tämä tietue tilaan Vain DNS (harmaa pilvi), jotta Snipp voi vahvistaa sen.",
-  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "Tällainen juuriverkkotunnus toimii vain, jos sen DNS on Cloudflaressa. Poista se ja lisää sen sijaan aliverkkotunnus, kuten i.verkkotunnuksesi.com.",
-  "SETTINGS_DOMAINS_ERROR_BARE": "Juuriverkkotunnus toimii vain, jos sen DNS on Cloudflaressa. Käytä aliverkkotunnusta, kuten i.verkkotunnuksesi.com.",
+  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "Tällaisen juuriverkkotunnuksen kohdalla DNS-palveluntarjoajasi vastaa IP-osoitteilla CNAME-tietueen sijaan, joten emme voi vahvistaa verkkotunnusta. Poista se ja lisää aliverkkotunnus, kuten i.verkkotunnuksesi.com, joka toimii kaikilla palveluntarjoajilla. Jos haluat säilyttää juuriverkkotunnuksen, siirrä sen DNS Cloudflareen ja päivitä sitten tämä sivu.",
+  "SETTINGS_DOMAINS_ERROR_BARE": "Käytä aliverkkotunnusta, kuten i.verkkotunnuksesi.com. Juuriverkkotunnus toimii vain, jos sen DNS on Cloudflaressa, koska muut palveluntarjoajat vastaavat IP-osoitteilla CNAME-tietueen sijaan, emmekä siksi voi vahvistaa verkkotunnusta.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CLOUDFLARE": "Jos DNS:si on Cloudflaressa, aseta tämä tietue tilaan Vain DNS (harmaa pilvi), jotta Snipp voi vahvistaa sen."
 }

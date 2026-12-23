@@ -3079,7 +3079,7 @@
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ADD": "Wpisz subdomenę, którą posiadasz, np. i.twojadomena.com, i wybierz Dodaj domenę.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CNAME": "Tam, gdzie zarządzasz DNS swojej domeny, dodaj rekord CNAME dla tej subdomeny wskazujący na x.snipp.gg.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ACTIVE": "Snipp sprawdza rekord i konfiguruje HTTPS za Ciebie, zwykle w ciągu kilku minut. Gdy status pokaże Aktywna, wybierz domenę jako domenę swoich linków.",
-  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Użyj subdomeny. Domena główna, taka jak twojadomena.com, działa tylko wtedy, gdy jej DNS jest w Cloudflare.",
+  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Użyj subdomeny, bo działa ona u każdego dostawcy DNS. Domena główna, taka jak twojadomena.com, działa tylko wtedy, gdy jej DNS jest w Cloudflare, ponieważ inni dostawcy zwracają adresy IP zamiast CNAME, więc nie możemy jej zweryfikować.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_PLANS": "Podłączenie własnej domeny jest częścią Plus i Ultra, a każde konto może podłączyć jedną domenę.",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_HEADING": "Nadaj postowi własny link",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_ITEM_EDIT": "Gdy domeną Twoich linków jest Twoja własna domena, wypełnij pole Własny Link w opcji Edytuj Post, aby nadać postowi czytelny link, np. i.twojadomena.com/moj-post.",
@@ -3102,7 +3102,7 @@
   "SETTINGS_DOMAINS_TOAST_NAME_COPIED": "Skopiowano nazwę rekordu do schowka!",
   "SETTINGS_DOMAINS_ERROR_NAME_COPY": "Nie udało się skopiować nazwy rekordu do schowka.",
   "SETTINGS_DOMAINS_CLOUDFLARE_HINT": "Używasz Cloudflare? Ustaw ten rekord na Tylko DNS (szara chmurka), aby Snipp mógł go zweryfikować.",
-  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "Domena główna, taka jak ta, działa tylko wtedy, gdy jej DNS jest w Cloudflare. Usuń ją i dodaj zamiast niej subdomenę, np. i.twojadomena.com.",
-  "SETTINGS_DOMAINS_ERROR_BARE": "Domena główna działa tylko wtedy, gdy jej DNS jest w Cloudflare. Użyj subdomeny, np. i.twojadomena.com.",
+  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "W przypadku domeny głównej, takiej jak ta, Twój dostawca DNS zwraca adresy IP zamiast CNAME, więc nie możemy jej zweryfikować. Usuń ją i dodaj subdomenę, np. i.twojadomena.com, która działa u każdego dostawcy. Aby zachować domenę główną, przenieś jej DNS do Cloudflare, a następnie odśwież tę stronę.",
+  "SETTINGS_DOMAINS_ERROR_BARE": "Użyj subdomeny, np. i.twojadomena.com. Domena główna działa tylko wtedy, gdy jej DNS jest w Cloudflare, ponieważ inni dostawcy zwracają adresy IP zamiast CNAME, więc nie możemy jej zweryfikować.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CLOUDFLARE": "Jeśli Twój DNS jest w Cloudflare, ustaw ten rekord na Tylko DNS (szara chmurka), aby Snipp mógł go zweryfikować."
 }

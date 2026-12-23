@@ -3079,7 +3079,7 @@
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ADD": "Inserisci un sottodominio di tua proprietà, come i.tuodominio.com, e seleziona Aggiungi dominio.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CNAME": "Ovunque sia gestito il DNS del tuo dominio, aggiungi un record CNAME per quel sottodominio che punti a x.snipp.gg.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_ACTIVE": "Snipp verifica il record e configura HTTPS per te, di solito entro pochi minuti. Quando lo stato mostra Attivo, scegli il dominio come dominio dei tuoi link.",
-  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Usa un sottodominio. Un dominio radice come tuodominio.com funziona solo se il suo DNS è su Cloudflare.",
+  "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_SUBDOMAIN": "Usa un sottodominio, che funziona con qualsiasi provider DNS. Un dominio radice come tuodominio.com funziona solo se il suo DNS è su Cloudflare, perché gli altri provider rispondono con indirizzi IP invece che con il CNAME e non possiamo verificare il dominio.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_PLANS": "Collegare il tuo dominio fa parte di Plus e Ultra, e ogni account può collegare un dominio.",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_HEADING": "Dai a un post un link tutto suo",
   "SUPPORT_CUSTOM_DOMAINS_LINKS_ITEM_EDIT": "Finché usi il tuo dominio come dominio dei tuoi link, compila Link personalizzato in Modifica post per dare a un post un link leggibile, come i.tuodominio.com/il-mio-post.",
@@ -3102,7 +3102,7 @@
   "SETTINGS_DOMAINS_TOAST_NAME_COPIED": "Nome record copiato negli appunti!",
   "SETTINGS_DOMAINS_ERROR_NAME_COPY": "Impossibile copiare il nome record negli appunti.",
   "SETTINGS_DOMAINS_CLOUDFLARE_HINT": "Usi Cloudflare? Imposta questo record su Solo DNS (nuvola grigia) così Snipp può verificarlo.",
-  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "Un dominio radice come questo funziona solo se il suo DNS è su Cloudflare. Rimuovilo e aggiungi invece un sottodominio, come i.tuodominio.com.",
-  "SETTINGS_DOMAINS_ERROR_BARE": "Un dominio radice funziona solo se il suo DNS è su Cloudflare. Usa un sottodominio, come i.tuodominio.com.",
+  "SETTINGS_DOMAINS_FAILED_BARE_HINT": "Con un dominio radice come questo, il tuo provider DNS risponde con indirizzi IP invece che con il CNAME, quindi non possiamo verificare il dominio. Rimuovilo e aggiungi un sottodominio, come i.tuodominio.com, che funziona con qualsiasi provider. Per mantenere il dominio radice, sposta il suo DNS su Cloudflare, poi ricarica questa pagina.",
+  "SETTINGS_DOMAINS_ERROR_BARE": "Usa un sottodominio, come i.tuodominio.com. Un dominio radice funziona solo se il suo DNS è su Cloudflare, perché gli altri provider rispondono con indirizzi IP invece che con il CNAME e non possiamo verificare il dominio.",
   "SUPPORT_CUSTOM_DOMAINS_OWN_ITEM_CLOUDFLARE": "Se il tuo DNS è su Cloudflare, imposta quel record su Solo DNS (nuvola grigia) così Snipp può verificarlo."
 }
