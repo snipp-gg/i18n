@@ -1557,7 +1557,7 @@
   "USER_PROFILE_DISCOVER_SHOW_CONFIRM_MESSAGE": "Their public posts will show in Discover again, old and new. They'll be notified.",
   "USER_PROFILE_POSTS_TAB": "Posts",
   "USER_PROFILE_POSTS_EMPTY_HEADING": "No posts here yet...",
-  "USER_PROFILE_POSTS_EMPTY_MESSAGE": "This user hasn't posted anything yet.",
+  "USER_PROFILE_POSTS_EMPTY_MESSAGE": "This user hasn't posted anything.",
   "USER_PROFILE_ERROR_SUSPEND_USER": "Failed to suspend user. Please try again.",
   "USER_PROFILE_ERROR_UPDATE_BLOCK_STATUS": "Failed to update block status. Please try again.",
   "USER_PROFILE_ERROR_UPDATE_DISCOVER": "Failed to update Discover visibility. Please try again.",
