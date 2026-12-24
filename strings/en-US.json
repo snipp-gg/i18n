@@ -3062,7 +3062,7 @@
   "SETTINGS_DOMAINS_TOAST_REMOVED": "Domain removed.",
   "SETTINGS_DOMAINS_PATTERN_HEADING": "Link Pattern",
   "SETTINGS_DOMAINS_PATTERN_HINT": "New posts get a link built from this pattern instead of a random code. Unlisted and private posts also get a random part, so their links stay hard to guess.",
-  "SETTINGS_DOMAINS_PATTERN_PREVIEW": "Preview: {link}",
+  "SETTINGS_DOMAINS_PATTERN_PREVIEW_PREFIX": "Preview: ",
   "SETTINGS_DOMAINS_PATTERN_ERROR_INVALID": "Use letters, numbers, dashes, dots, underscores, slashes and the variables above. Start and end with a letter, number or variable.",
   "SETTINGS_DOMAINS_PATTERN_TOAST_SAVED": "Link Pattern saved!",
   "SUPPORT_CATEGORY_CUSTOM_DOMAINS": "Custom Domains",
