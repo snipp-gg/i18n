@@ -386,7 +386,7 @@
   "MODAL_EMBED_BUILDER_PREVIEW_LABEL": "Náhľad",
   "MODAL_EMBED_BUILDER_PREVIEW_EMPTY": "Zatiaľ nie je čo zobraziť.",
   "MODAL_EMBED_BUILDER_PREVIEW_TOO_LONG": "Toto je viac, než sa v Discorde zmestí do jedného náhľadu, takže časť sa vynechá. Skráť text alebo odstráň tlačidlo.",
-  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "X zobrazuje len tvoj súbor a názov.",
+  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "X zobrazuje len názov a tvoj prvý súbor.",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "Tlačidlá",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Tlačidlá s odkazmi v náhľadoch tvojich príspevkov v Discorde. Odkazy môžu viesť na tvoj profil Snipp alebo na weby ako YouTube, X, Twitch alebo GitHub.",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "Každé tlačidlo potrebuje popisok alebo emoji a tiež odkaz na podporovaný web, napríklad YouTube alebo X.",

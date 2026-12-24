@@ -386,7 +386,7 @@
   "MODAL_EMBED_BUILDER_PREVIEW_LABEL": "Anteprima",
   "MODAL_EMBED_BUILDER_PREVIEW_EMPTY": "Ancora niente da mostrare.",
   "MODAL_EMBED_BUILDER_PREVIEW_TOO_LONG": "È più di quanto Discord possa mostrare in un'anteprima, quindi una parte verrà omessa. Accorcia il testo o rimuovi un pulsante.",
-  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "X mostra solo il tuo file e il titolo.",
+  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "X mostra solo il tuo primo file e il titolo.",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "Pulsanti",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Pulsanti con link nelle anteprime dei tuoi post su Discord. I link possono portare al tuo profilo Snipp o a siti come YouTube, X, Twitch o GitHub.",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "Ogni pulsante deve avere un'etichetta o un'emoji, oltre a un link a un sito supportato, come YouTube o X.",

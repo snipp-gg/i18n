@@ -386,7 +386,7 @@
   "MODAL_EMBED_BUILDER_PREVIEW_LABEL": "Önizleme",
   "MODAL_EMBED_BUILDER_PREVIEW_EMPTY": "Henüz gösterilecek bir şey yok.",
   "MODAL_EMBED_BUILDER_PREVIEW_TOO_LONG": "Bu, Discord'un tek bir önizlemeye sığdırabileceğinden fazla, bu yüzden bir kısmı gösterilmeyecek. Metni kısaltın veya bir düğmeyi kaldırın.",
-  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "X yalnızca dosyanızı ve başlığı gösterir.",
+  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "X yalnızca başlığı ve ilk dosyanızı gösterir.",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "Düğmeler",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Discord'daki gönderi önizlemelerinizde görünen bağlantı düğmeleri. Bağlantılar Snipp profilinize ya da YouTube, X, Twitch veya GitHub gibi sitelere gidebilir.",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "Her düğmenin bir etiketi veya emojisi, ayrıca YouTube veya X gibi desteklenen bir siteye bağlantısı olmalıdır.",

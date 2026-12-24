@@ -386,7 +386,7 @@
   "MODAL_EMBED_BUILDER_PREVIEW_LABEL": "Previzualizare",
   "MODAL_EMBED_BUILDER_PREVIEW_EMPTY": "Încă nu e nimic de afișat.",
   "MODAL_EMBED_BUILDER_PREVIEW_TOO_LONG": "E mai mult decât încape într-o previzualizare de pe Discord, așa că o parte va fi omisă. Scurtează textul sau elimină un buton.",
-  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "X afișează doar fișierul tău și titlul.",
+  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "X afișează doar primul tău fișier și titlul.",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "Butoane",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Butoane cu linkuri în previzualizările postărilor tale pe Discord. Linkurile pot duce către profilul tău Snipp sau către site-uri precum YouTube, X, Twitch sau GitHub.",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "Fiecare buton are nevoie de o etichetă sau de un emoji, dar și de un link către un site acceptat, precum YouTube sau X.",

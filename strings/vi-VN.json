@@ -386,7 +386,7 @@
   "MODAL_EMBED_BUILDER_PREVIEW_LABEL": "Xem trước",
   "MODAL_EMBED_BUILDER_PREVIEW_EMPTY": "Chưa có gì để hiển thị.",
   "MODAL_EMBED_BUILDER_PREVIEW_TOO_LONG": "Nội dung này vượt quá mức Discord có thể hiển thị trong một bản xem trước, nên một phần sẽ bị lược bỏ. Hãy rút ngắn văn bản hoặc gỡ một nút.",
-  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "X chỉ hiện tệp của bạn và tiêu đề.",
+  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "X chỉ hiện tệp đầu tiên của bạn và tiêu đề.",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "Nút",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Các nút liên kết trong bản xem trước bài đăng của bạn trên Discord. Liên kết có thể dẫn đến hồ sơ Snipp của bạn hoặc các trang web như YouTube, X, Twitch hoặc GitHub.",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "Mỗi nút cần có nhãn hoặc emoji, cùng với liên kết đến một trang web được hỗ trợ, như YouTube hoặc X.",

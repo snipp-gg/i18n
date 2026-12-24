@@ -386,7 +386,7 @@
   "MODAL_EMBED_BUILDER_PREVIEW_LABEL": "プレビュー",
   "MODAL_EMBED_BUILDER_PREVIEW_EMPTY": "まだ表示するものがありません。",
   "MODAL_EMBED_BUILDER_PREVIEW_TOO_LONG": "Discordの1つのプレビューに収まる量を超えているため、一部は表示されません。テキストを短くするか、ボタンを削除してください。",
-  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "Xでは、アップロードしたファイルとタイトルだけが表示されます。",
+  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "Xでは、タイトルと最初のファイルだけが表示されます。",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "ボタン",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Discordの投稿プレビューに表示されるリンクボタンです。リンク先にはSnippのプロフィールや、YouTube、X、Twitch、GitHubなどのサイトを指定できます。",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "各ボタンにはラベルまたは絵文字と、YouTubeやXなど対応サイトへのリンクが必要です。",

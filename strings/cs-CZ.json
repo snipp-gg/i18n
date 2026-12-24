@@ -386,7 +386,7 @@
   "MODAL_EMBED_BUILDER_PREVIEW_LABEL": "Náhled",
   "MODAL_EMBED_BUILDER_PREVIEW_EMPTY": "Zatím tu není co zobrazit.",
   "MODAL_EMBED_BUILDER_PREVIEW_TOO_LONG": "Tohle je víc, než se na Discordu vejde do jednoho náhledu, takže část bude vynechána. Zkraťte text nebo odeberte tlačítko.",
-  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "X zobrazuje jen váš soubor a název.",
+  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "X zobrazuje jen název a váš první soubor.",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "Tlačítka",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Tlačítka s odkazy v náhledech vašich příspěvků na Discordu. Odkazy mohou vést na váš profil Snipp nebo na weby jako YouTube, X, Twitch nebo GitHub.",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "Každé tlačítko musí mít popisek nebo emoji a také odkaz na podporovaný web, například YouTube nebo X.",

@@ -386,7 +386,7 @@
   "MODAL_EMBED_BUILDER_PREVIEW_LABEL": "Preview",
   "MODAL_EMBED_BUILDER_PREVIEW_EMPTY": "Wala pang maipapakita.",
   "MODAL_EMBED_BUILDER_PREVIEW_TOO_LONG": "Higit ito sa kasya sa isang preview sa Discord, kaya may bahaging hindi isasama. Paikliin ang teksto o mag-alis ng button.",
-  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "Ang iyong file at ang pamagat lang ang ipinapakita ng X.",
+  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "Ang iyong unang file at ang pamagat lang ang ipinapakita ng X.",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "Mga Button",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Mga link button sa mga preview ng iyong mga post sa Discord. Puwedeng pumunta ang mga link sa iyong Snipp profile o sa mga site tulad ng YouTube, X, Twitch o GitHub.",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "Kailangan ng bawat button ng label o emoji, at link sa isang suportadong site, tulad ng YouTube o X.",

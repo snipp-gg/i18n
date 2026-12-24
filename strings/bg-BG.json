@@ -386,7 +386,7 @@
   "MODAL_EMBED_BUILDER_PREVIEW_LABEL": "Преглед",
   "MODAL_EMBED_BUILDER_PREVIEW_EMPTY": "Все още няма какво да се покаже.",
   "MODAL_EMBED_BUILDER_PREVIEW_TOO_LONG": "Това е повече, отколкото Discord побира в една визуализация, затова част от него няма да се покаже. Съкратете текста или премахнете бутон.",
-  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "X показва само вашия файл и заглавието.",
+  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "X показва само вашия първи файл и заглавието.",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "Бутони",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Бутони с връзки във визуализациите на публикациите ви в Discord. Връзките могат да водят към профила ви в Snipp или към сайтове като YouTube, X, Twitch или GitHub.",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "Всеки бутон трябва да има надпис или емоджи, както и връзка към поддържан сайт, като YouTube или X.",

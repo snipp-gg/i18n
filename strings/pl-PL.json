@@ -386,7 +386,7 @@
   "MODAL_EMBED_BUILDER_PREVIEW_LABEL": "Podgląd",
   "MODAL_EMBED_BUILDER_PREVIEW_EMPTY": "Nie ma jeszcze nic do pokazania.",
   "MODAL_EMBED_BUILDER_PREVIEW_TOO_LONG": "To więcej, niż mieści się w jednym podglądzie na Discordzie, więc część zostanie pominięta. Skróć tekst lub usuń przycisk.",
-  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "X wyświetla tylko Twój plik i tytuł.",
+  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "X wyświetla tylko tytuł i Twój pierwszy plik.",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "Przyciski",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Przyciski z linkami w podglądach Twoich postów na Discordzie. Linki mogą prowadzić do Twojego profilu Snipp lub do stron takich jak YouTube, X, Twitch czy GitHub.",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "Każdy przycisk musi mieć etykietę lub emoji oraz link do obsługiwanej strony, takiej jak YouTube czy X.",

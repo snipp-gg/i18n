@@ -386,7 +386,7 @@
   "MODAL_EMBED_BUILDER_PREVIEW_LABEL": "Προεπισκόπηση",
   "MODAL_EMBED_BUILDER_PREVIEW_EMPTY": "Δεν υπάρχει κάτι να εμφανιστεί ακόμα.",
   "MODAL_EMBED_BUILDER_PREVIEW_TOO_LONG": "Αυτά είναι περισσότερα απ' όσα χωράνε σε μία προεπισκόπηση του Discord, οπότε κάποια θα παραλειφθούν. Συντομεύστε το κείμενο ή αφαιρέστε ένα κουμπί.",
-  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "Το X εμφανίζει μόνο το αρχείο σας και τον τίτλο.",
+  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "Το X εμφανίζει μόνο το πρώτο αρχείο σας και τον τίτλο.",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "Κουμπιά",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Κουμπιά συνδέσμων στις προεπισκοπήσεις των αναρτήσεών σας στο Discord. Οι σύνδεσμοι μπορούν να οδηγούν στο προφίλ σας στο Snipp ή σε ιστότοπους όπως YouTube, X, Twitch ή GitHub.",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "Κάθε κουμπί χρειάζεται ετικέτα ή emoji, καθώς και σύνδεσμο προς υποστηριζόμενο ιστότοπο, όπως YouTube ή X.",

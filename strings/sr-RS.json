@@ -386,7 +386,7 @@
   "MODAL_EMBED_BUILDER_PREVIEW_LABEL": "Pretpregled",
   "MODAL_EMBED_BUILDER_PREVIEW_EMPTY": "Još nema ničega za prikaz.",
   "MODAL_EMBED_BUILDER_PREVIEW_TOO_LONG": "Ovo je više nego što staje u jedan pretpregled na Discord-u, pa će deo biti izostavljen. Skratite tekst ili uklonite dugme.",
-  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "X prikazuje samo vaš fajl i naslov.",
+  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "X prikazuje samo naslov i vaš prvi fajl.",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "Dugmad",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Dugmad sa linkovima u pretpregledima vaših objava na Discord-u. Linkovi mogu da vode na vaš Snipp profil ili na sajtove kao što su YouTube, X, Twitch ili GitHub.",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "Svako dugme mora da ima oznaku ili emodži, kao i link ka podržanom sajtu, kao što su YouTube ili X.",

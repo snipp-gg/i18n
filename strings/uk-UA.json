@@ -386,7 +386,7 @@
   "MODAL_EMBED_BUILDER_PREVIEW_LABEL": "Попередній перегляд",
   "MODAL_EMBED_BUILDER_PREVIEW_EMPTY": "Поки нічого показувати.",
   "MODAL_EMBED_BUILDER_PREVIEW_TOO_LONG": "Це більше, ніж вміщується в один попередній перегляд у Discord, тому частину не буде показано. Скоротіть текст або приберіть кнопку.",
-  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "X показує лише ваш файл та заголовок.",
+  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "X показує лише заголовок та ваш перший файл.",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "Кнопки",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Кнопки-посилання у попередньому перегляді ваших дописів у Discord. Посилання можуть вести на ваш профіль Snipp або на такі сайти, як YouTube, X, Twitch або GitHub.",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "Кожна кнопка повинна мати напис або емодзі, а також посилання на підтримуваний сайт, наприклад YouTube або X.",
