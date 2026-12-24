@@ -3062,7 +3062,7 @@
   "SETTINGS_DOMAINS_TOAST_REMOVED": "Domen uklonjen.",
   "SETTINGS_DOMAINS_PATTERN_HEADING": "Šablon linkova",
   "SETTINGS_DOMAINS_PATTERN_HINT": "Nove objave dobijaju link napravljen po ovom šablonu umesto nasumičnog koda. Nelistirane i privatne objave dobijaju i nasumični deo, pa je njihove linkove i dalje teško pogoditi.",
-  "SETTINGS_DOMAINS_PATTERN_PREVIEW": "Pretpregled: {link}",
+  "SETTINGS_DOMAINS_PATTERN_PREVIEW_PREFIX": "Pretpregled: ",
   "SETTINGS_DOMAINS_PATTERN_ERROR_INVALID": "Koristite slova, brojeve, crtice, tačke, donje crte, kose crte i promenljive iznad. Počnite i završite slovom, brojem ili promenljivom.",
   "SETTINGS_DOMAINS_PATTERN_TOAST_SAVED": "Šablon linkova sačuvan!",
   "SUPPORT_CATEGORY_CUSTOM_DOMAINS": "Prilagođeni domeni",

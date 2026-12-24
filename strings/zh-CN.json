@@ -3062,7 +3062,7 @@
   "SETTINGS_DOMAINS_TOAST_REMOVED": "域名已移除。",
   "SETTINGS_DOMAINS_PATTERN_HEADING": "链接模板",
   "SETTINGS_DOMAINS_PATTERN_HINT": "新帖子的链接将按此模板生成，而不是使用随机代码。未列出和私有的帖子还会加上一段随机内容，因此链接仍然难以猜到。",
-  "SETTINGS_DOMAINS_PATTERN_PREVIEW": "预览：{link}",
+  "SETTINGS_DOMAINS_PATTERN_PREVIEW_PREFIX": "预览：",
   "SETTINGS_DOMAINS_PATTERN_ERROR_INVALID": "请使用英文字母、数字、连字符、点、下划线、斜杠和上方的变量。开头和结尾必须是字母、数字或变量。",
   "SETTINGS_DOMAINS_PATTERN_TOAST_SAVED": "链接模板已保存！",
   "SUPPORT_CATEGORY_CUSTOM_DOMAINS": "自定义域名",

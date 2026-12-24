@@ -3062,7 +3062,7 @@
   "SETTINGS_DOMAINS_TOAST_REMOVED": "Đã gỡ tên miền.",
   "SETTINGS_DOMAINS_PATTERN_HEADING": "Mẫu liên kết",
   "SETTINGS_DOMAINS_PATTERN_HINT": "Bài đăng mới nhận liên kết được tạo từ mẫu này thay vì mã ngẫu nhiên. Bài đăng không công khai và riêng tư còn có thêm một phần ngẫu nhiên, nên liên kết vẫn khó đoán.",
-  "SETTINGS_DOMAINS_PATTERN_PREVIEW": "Xem trước: {link}",
+  "SETTINGS_DOMAINS_PATTERN_PREVIEW_PREFIX": "Xem trước: ",
   "SETTINGS_DOMAINS_PATTERN_ERROR_INVALID": "Dùng chữ cái, số, dấu gạch ngang, dấu chấm, dấu gạch dưới, dấu gạch chéo và các biến ở trên. Bắt đầu và kết thúc bằng chữ cái, số hoặc biến.",
   "SETTINGS_DOMAINS_PATTERN_TOAST_SAVED": "Đã lưu Mẫu liên kết!",
   "SUPPORT_CATEGORY_CUSTOM_DOMAINS": "Tên miền tùy chỉnh",

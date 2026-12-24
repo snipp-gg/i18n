@@ -3062,7 +3062,7 @@
   "SETTINGS_DOMAINS_TOAST_REMOVED": "Domain dihapus.",
   "SETTINGS_DOMAINS_PATTERN_HEADING": "Pola Tautan",
   "SETTINGS_DOMAINS_PATTERN_HINT": "Postingan baru mendapat tautan yang dibuat dari pola ini, bukan kode acak. Postingan tidak terdaftar dan pribadi juga mendapat bagian acak, sehingga tautannya tetap sulit ditebak.",
-  "SETTINGS_DOMAINS_PATTERN_PREVIEW": "Pratinjau: {link}",
+  "SETTINGS_DOMAINS_PATTERN_PREVIEW_PREFIX": "Pratinjau: ",
   "SETTINGS_DOMAINS_PATTERN_ERROR_INVALID": "Gunakan huruf, angka, tanda hubung, titik, garis bawah, garis miring, dan variabel di atas. Awali dan akhiri dengan huruf, angka, atau variabel.",
   "SETTINGS_DOMAINS_PATTERN_TOAST_SAVED": "Pola Tautan disimpan!",
   "SUPPORT_CATEGORY_CUSTOM_DOMAINS": "Domain Kustom",

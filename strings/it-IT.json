@@ -3062,7 +3062,7 @@
   "SETTINGS_DOMAINS_TOAST_REMOVED": "Dominio rimosso.",
   "SETTINGS_DOMAINS_PATTERN_HEADING": "Modello dei link",
   "SETTINGS_DOMAINS_PATTERN_HINT": "I nuovi post ricevono un link creato da questo modello invece di un codice casuale. I post non in elenco e privati ricevono anche una parte casuale, così i loro link restano difficili da indovinare.",
-  "SETTINGS_DOMAINS_PATTERN_PREVIEW": "Anteprima: {link}",
+  "SETTINGS_DOMAINS_PATTERN_PREVIEW_PREFIX": "Anteprima: ",
   "SETTINGS_DOMAINS_PATTERN_ERROR_INVALID": "Usa lettere, numeri, trattini, punti, trattini bassi, barre e le variabili qui sopra. Inizia e finisci con una lettera, un numero o una variabile.",
   "SETTINGS_DOMAINS_PATTERN_TOAST_SAVED": "Modello dei link salvato!",
   "SUPPORT_CATEGORY_CUSTOM_DOMAINS": "Domini personalizzati",

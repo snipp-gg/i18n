@@ -3062,7 +3062,7 @@
   "SETTINGS_DOMAINS_TOAST_REMOVED": "ドメインを削除しました。",
   "SETTINGS_DOMAINS_PATTERN_HEADING": "リンクパターン",
   "SETTINGS_DOMAINS_PATTERN_HINT": "新しい投稿には、ランダムなコードの代わりに、このパターンから作成されたリンクが付きます。限定公開と非公開の投稿にはランダムな文字列も追加されるため、リンクは推測されにくいままです。",
-  "SETTINGS_DOMAINS_PATTERN_PREVIEW": "プレビュー：{link}",
+  "SETTINGS_DOMAINS_PATTERN_PREVIEW_PREFIX": "プレビュー：",
   "SETTINGS_DOMAINS_PATTERN_ERROR_INVALID": "英字、数字、ハイフン、ドット、アンダースコア、スラッシュ、上記の変数を使用してください。最初と最後は英字、数字、変数のいずれかにしてください。",
   "SETTINGS_DOMAINS_PATTERN_TOAST_SAVED": "リンクパターンを保存しました！",
   "SUPPORT_CATEGORY_CUSTOM_DOMAINS": "カスタムドメイン",

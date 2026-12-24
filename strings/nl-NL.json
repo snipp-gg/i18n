@@ -3062,7 +3062,7 @@
   "SETTINGS_DOMAINS_TOAST_REMOVED": "Domein verwijderd.",
   "SETTINGS_DOMAINS_PATTERN_HEADING": "Linkpatroon",
   "SETTINGS_DOMAINS_PATTERN_HINT": "Nieuwe posts krijgen een link op basis van dit patroon in plaats van een willekeurige code. Verborgen en privéposts krijgen ook een willekeurig deel, zodat hun links moeilijk te raden blijven.",
-  "SETTINGS_DOMAINS_PATTERN_PREVIEW": "Voorbeeld: {link}",
+  "SETTINGS_DOMAINS_PATTERN_PREVIEW_PREFIX": "Voorbeeld: ",
   "SETTINGS_DOMAINS_PATTERN_ERROR_INVALID": "Gebruik letters, cijfers, koppeltekens, punten, liggende streepjes, schuine strepen en de variabelen hierboven. Begin en eindig met een letter, cijfer of variabele.",
   "SETTINGS_DOMAINS_PATTERN_TOAST_SAVED": "Linkpatroon opgeslagen!",
   "SUPPORT_CATEGORY_CUSTOM_DOMAINS": "Aangepaste domeinen",

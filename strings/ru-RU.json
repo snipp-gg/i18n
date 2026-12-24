@@ -3062,7 +3062,7 @@
   "SETTINGS_DOMAINS_TOAST_REMOVED": "Домен убран.",
   "SETTINGS_DOMAINS_PATTERN_HEADING": "Шаблон ссылок",
   "SETTINGS_DOMAINS_PATTERN_HINT": "Новые посты получают ссылку по этому шаблону вместо случайного кода. Посты с доступом по ссылке и приватные посты также получают случайную часть, поэтому их ссылки по-прежнему трудно угадать.",
-  "SETTINGS_DOMAINS_PATTERN_PREVIEW": "Предпросмотр: {link}",
+  "SETTINGS_DOMAINS_PATTERN_PREVIEW_PREFIX": "Предпросмотр: ",
   "SETTINGS_DOMAINS_PATTERN_ERROR_INVALID": "Используйте латинские буквы, цифры, дефисы, точки, подчёркивания, косые черты и переменные выше. Начинайте и заканчивайте буквой, цифрой или переменной.",
   "SETTINGS_DOMAINS_PATTERN_TOAST_SAVED": "Шаблон ссылок сохранён!",
   "SUPPORT_CATEGORY_CUSTOM_DOMAINS": "Пользовательские домены",

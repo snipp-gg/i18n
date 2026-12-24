@@ -3062,7 +3062,7 @@
   "SETTINGS_DOMAINS_TOAST_REMOVED": "Domene fjernet.",
   "SETTINGS_DOMAINS_PATTERN_HEADING": "Lenkemønster",
   "SETTINGS_DOMAINS_PATTERN_HINT": "Nye innlegg får en lenke laget ut fra dette mønsteret i stedet for en tilfeldig kode. Uoppførte og private innlegg får også en tilfeldig del, slik at lenkene forblir vanskelige å gjette.",
-  "SETTINGS_DOMAINS_PATTERN_PREVIEW": "Forhåndsvisning: {link}",
+  "SETTINGS_DOMAINS_PATTERN_PREVIEW_PREFIX": "Forhåndsvisning: ",
   "SETTINGS_DOMAINS_PATTERN_ERROR_INVALID": "Bruk bokstaver, tall, bindestreker, punktum, understreker, skråstreker og variablene ovenfor. Start og slutt med en bokstav, et tall eller en variabel.",
   "SETTINGS_DOMAINS_PATTERN_TOAST_SAVED": "Lenkemønster lagret!",
   "SUPPORT_CATEGORY_CUSTOM_DOMAINS": "Egendefinerte domener",

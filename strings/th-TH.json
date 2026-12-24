@@ -3062,7 +3062,7 @@
   "SETTINGS_DOMAINS_TOAST_REMOVED": "ลบโดเมนแล้ว",
   "SETTINGS_DOMAINS_PATTERN_HEADING": "รูปแบบลิงก์",
   "SETTINGS_DOMAINS_PATTERN_HINT": "โพสต์ใหม่จะได้ลิงก์ที่สร้างจากรูปแบบนี้แทนรหัสสุ่ม โพสต์ที่ไม่อยู่ในรายการและโพสต์ส่วนตัวจะมีส่วนที่สุ่มเพิ่มด้วย ลิงก์จึงยังคงเดาได้ยาก",
-  "SETTINGS_DOMAINS_PATTERN_PREVIEW": "ตัวอย่าง: {link}",
+  "SETTINGS_DOMAINS_PATTERN_PREVIEW_PREFIX": "ตัวอย่าง: ",
   "SETTINGS_DOMAINS_PATTERN_ERROR_INVALID": "ใช้ตัวอักษรภาษาอังกฤษ ตัวเลข ขีดกลาง จุด ขีดล่าง เครื่องหมายทับ และตัวแปรด้านบน เริ่มต้นและลงท้ายด้วยตัวอักษร ตัวเลข หรือตัวแปร",
   "SETTINGS_DOMAINS_PATTERN_TOAST_SAVED": "บันทึกรูปแบบลิงก์แล้ว!",
   "SUPPORT_CATEGORY_CUSTOM_DOMAINS": "โดเมนที่กำหนดเอง",

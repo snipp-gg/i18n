@@ -3062,7 +3062,7 @@
   "SETTINGS_DOMAINS_TOAST_REMOVED": "Домен прибрано.",
   "SETTINGS_DOMAINS_PATTERN_HEADING": "Шаблон посилань",
   "SETTINGS_DOMAINS_PATTERN_HINT": "Нові дописи отримують посилання за цим шаблоном замість випадкового коду. Приховані та приватні дописи також отримують випадкову частину, тому їхні посилання й надалі важко вгадати.",
-  "SETTINGS_DOMAINS_PATTERN_PREVIEW": "Попередній перегляд: {link}",
+  "SETTINGS_DOMAINS_PATTERN_PREVIEW_PREFIX": "Попередній перегляд: ",
   "SETTINGS_DOMAINS_PATTERN_ERROR_INVALID": "Використовуйте латинські літери, цифри, дефіси, крапки, символи підкреслення, скісні риски та змінні вище. Починайте й закінчуйте літерою, цифрою або змінною.",
   "SETTINGS_DOMAINS_PATTERN_TOAST_SAVED": "Шаблон посилань збережено!",
   "SUPPORT_CATEGORY_CUSTOM_DOMAINS": "Власні домени",

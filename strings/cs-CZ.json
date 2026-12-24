@@ -3062,7 +3062,7 @@
   "SETTINGS_DOMAINS_TOAST_REMOVED": "Doména odebrána.",
   "SETTINGS_DOMAINS_PATTERN_HEADING": "Vzor odkazů",
   "SETTINGS_DOMAINS_PATTERN_HINT": "Nové příspěvky dostanou odkaz podle tohoto vzoru místo náhodného kódu. Neuvedené a soukromé příspěvky dostanou navíc náhodnou část, aby se jejich odkazy daly jen těžko uhodnout.",
-  "SETTINGS_DOMAINS_PATTERN_PREVIEW": "Náhled: {link}",
+  "SETTINGS_DOMAINS_PATTERN_PREVIEW_PREFIX": "Náhled: ",
   "SETTINGS_DOMAINS_PATTERN_ERROR_INVALID": "Použijte písmena, čísla, pomlčky, tečky, podtržítka, lomítka a proměnné uvedené výše. Začněte a skončete písmenem, číslem nebo proměnnou.",
   "SETTINGS_DOMAINS_PATTERN_TOAST_SAVED": "Vzor odkazů uložen!",
   "SUPPORT_CATEGORY_CUSTOM_DOMAINS": "Vlastní domény",

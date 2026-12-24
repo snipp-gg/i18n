@@ -3062,7 +3062,7 @@
   "SETTINGS_DOMAINS_TOAST_REMOVED": "Alan adı kaldırıldı.",
   "SETTINGS_DOMAINS_PATTERN_HEADING": "Bağlantı Kalıbı",
   "SETTINGS_DOMAINS_PATTERN_HINT": "Yeni gönderiler rastgele bir kod yerine bu kalıptan oluşturulan bir bağlantı alır. Liste dışı ve özel gönderilere ayrıca rastgele bir bölüm eklenir, böylece bağlantılarını tahmin etmek zor kalır.",
-  "SETTINGS_DOMAINS_PATTERN_PREVIEW": "Önizleme: {link}",
+  "SETTINGS_DOMAINS_PATTERN_PREVIEW_PREFIX": "Önizleme: ",
   "SETTINGS_DOMAINS_PATTERN_ERROR_INVALID": "Harf, sayı, tire, nokta, alt çizgi, eğik çizgi ve yukarıdaki değişkenleri kullanın. Bir harf, sayı veya değişkenle başlayıp bitirin.",
   "SETTINGS_DOMAINS_PATTERN_TOAST_SAVED": "Bağlantı Kalıbı kaydedildi!",
   "SUPPORT_CATEGORY_CUSTOM_DOMAINS": "Özel Alan Adları",

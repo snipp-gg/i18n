@@ -3062,7 +3062,7 @@
   "SETTINGS_DOMAINS_TOAST_REMOVED": "Domaine retiré.",
   "SETTINGS_DOMAINS_PATTERN_HEADING": "Modèle des liens",
   "SETTINGS_DOMAINS_PATTERN_HINT": "Les nouveaux posts reçoivent un lien créé à partir de ce modèle au lieu d'un code aléatoire. Les posts non répertoriés et privés reçoivent aussi une partie aléatoire, pour que leurs liens restent difficiles à deviner.",
-  "SETTINGS_DOMAINS_PATTERN_PREVIEW": "Aperçu : {link}",
+  "SETTINGS_DOMAINS_PATTERN_PREVIEW_PREFIX": "Aperçu : ",
   "SETTINGS_DOMAINS_PATTERN_ERROR_INVALID": "Utilisez des lettres, des chiffres, des tirets, des points, des tirets bas, des barres obliques et les variables ci-dessus. Commencez et terminez par une lettre, un chiffre ou une variable.",
   "SETTINGS_DOMAINS_PATTERN_TOAST_SAVED": "Modèle des liens enregistré !",
   "SUPPORT_CATEGORY_CUSTOM_DOMAINS": "Domaines personnalisés",

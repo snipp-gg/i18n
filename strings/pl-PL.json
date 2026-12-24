@@ -3062,7 +3062,7 @@
   "SETTINGS_DOMAINS_TOAST_REMOVED": "Domena usunięta.",
   "SETTINGS_DOMAINS_PATTERN_HEADING": "Wzór Linków",
   "SETTINGS_DOMAINS_PATTERN_HINT": "Nowe posty otrzymują link utworzony według tego wzoru zamiast losowego kodu. Posty niepubliczne i prywatne otrzymują też losową część, aby ich linki były trudne do odgadnięcia.",
-  "SETTINGS_DOMAINS_PATTERN_PREVIEW": "Podgląd: {link}",
+  "SETTINGS_DOMAINS_PATTERN_PREVIEW_PREFIX": "Podgląd: ",
   "SETTINGS_DOMAINS_PATTERN_ERROR_INVALID": "Użyj liter, cyfr, myślników, kropek, podkreśleń, ukośników i powyższych zmiennych. Zacznij i zakończ literą, cyfrą lub zmienną.",
   "SETTINGS_DOMAINS_PATTERN_TOAST_SAVED": "Wzór linków zapisany!",
   "SUPPORT_CATEGORY_CUSTOM_DOMAINS": "Własne Domeny",

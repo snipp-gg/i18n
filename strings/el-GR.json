@@ -3062,7 +3062,7 @@
   "SETTINGS_DOMAINS_TOAST_REMOVED": "Ο τομέας αφαιρέθηκε.",
   "SETTINGS_DOMAINS_PATTERN_HEADING": "Μοτίβο Συνδέσμων",
   "SETTINGS_DOMAINS_PATTERN_HINT": "Οι νέες αναρτήσεις παίρνουν σύνδεσμο με βάση αυτό το μοτίβο αντί για τυχαίο κωδικό. Οι εκτός λίστας και οι ιδιωτικές αναρτήσεις παίρνουν επιπλέον ένα τυχαίο τμήμα, ώστε οι σύνδεσμοί τους να μαντεύονται δύσκολα.",
-  "SETTINGS_DOMAINS_PATTERN_PREVIEW": "Προεπισκόπηση: {link}",
+  "SETTINGS_DOMAINS_PATTERN_PREVIEW_PREFIX": "Προεπισκόπηση: ",
   "SETTINGS_DOMAINS_PATTERN_ERROR_INVALID": "Χρησιμοποιήστε λατινικά γράμματα, αριθμούς, παύλες, τελείες, κάτω παύλες, καθέτους και τις παραπάνω μεταβλητές. Η αρχή και το τέλος πρέπει να είναι γράμμα, αριθμός ή μεταβλητή.",
   "SETTINGS_DOMAINS_PATTERN_TOAST_SAVED": "Το Μοτίβο Συνδέσμων αποθηκεύτηκε!",
   "SUPPORT_CATEGORY_CUSTOM_DOMAINS": "Προσαρμοσμένοι Τομείς",

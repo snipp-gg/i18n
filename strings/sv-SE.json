@@ -3062,7 +3062,7 @@
   "SETTINGS_DOMAINS_TOAST_REMOVED": "Domän borttagen.",
   "SETTINGS_DOMAINS_PATTERN_HEADING": "Länkmönster",
   "SETTINGS_DOMAINS_PATTERN_HINT": "Nya inlägg får en länk som skapas utifrån det här mönstret i stället för en slumpmässig kod. Olistade och privata inlägg får också en slumpmässig del, så att deras länkar förblir svåra att gissa.",
-  "SETTINGS_DOMAINS_PATTERN_PREVIEW": "Förhandsvisning: {link}",
+  "SETTINGS_DOMAINS_PATTERN_PREVIEW_PREFIX": "Förhandsvisning: ",
   "SETTINGS_DOMAINS_PATTERN_ERROR_INVALID": "Använd bokstäver, siffror, bindestreck, punkter, understreck, snedstreck och variablerna ovan. Börja och sluta med en bokstav, siffra eller variabel.",
   "SETTINGS_DOMAINS_PATTERN_TOAST_SAVED": "Länkmönster sparat!",
   "SUPPORT_CATEGORY_CUSTOM_DOMAINS": "Anpassade domäner",

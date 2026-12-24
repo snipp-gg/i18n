@@ -3062,7 +3062,7 @@
   "SETTINGS_DOMAINS_TOAST_REMOVED": "도메인이 제거되었습니다.",
   "SETTINGS_DOMAINS_PATTERN_HEADING": "링크 패턴",
   "SETTINGS_DOMAINS_PATTERN_HINT": "새 게시물은 무작위 코드 대신 이 패턴으로 만든 링크를 받습니다. 링크 공개 및 비공개 게시물에는 무작위 문자열도 추가되므로 여전히 링크를 추측하기 어렵습니다.",
-  "SETTINGS_DOMAINS_PATTERN_PREVIEW": "미리보기: {link}",
+  "SETTINGS_DOMAINS_PATTERN_PREVIEW_PREFIX": "미리보기: ",
   "SETTINGS_DOMAINS_PATTERN_ERROR_INVALID": "영문자, 숫자, 하이픈, 마침표, 밑줄, 슬래시와 위의 변수를 사용하세요. 처음과 끝은 영문자, 숫자 또는 변수여야 합니다.",
   "SETTINGS_DOMAINS_PATTERN_TOAST_SAVED": "링크 패턴이 저장되었습니다!",
   "SUPPORT_CATEGORY_CUSTOM_DOMAINS": "사용자 지정 도메인",

@@ -3062,7 +3062,7 @@
   "SETTINGS_DOMAINS_TOAST_REMOVED": "Verkkotunnus poistettu.",
   "SETTINGS_DOMAINS_PATTERN_HEADING": "Linkkien malli",
   "SETTINGS_DOMAINS_PATTERN_HINT": "Uudet julkaisut saavat tämän mallin mukaisen linkin satunnaisen koodin sijaan. Listaamattomat ja yksityiset julkaisut saavat lisäksi satunnaisen osan, joten niiden linkkejä on edelleen vaikea arvata.",
-  "SETTINGS_DOMAINS_PATTERN_PREVIEW": "Esikatselu: {link}",
+  "SETTINGS_DOMAINS_PATTERN_PREVIEW_PREFIX": "Esikatselu: ",
   "SETTINGS_DOMAINS_PATTERN_ERROR_INVALID": "Käytä kirjaimia, numeroita, yhdysmerkkejä, pisteitä, alaviivoja, vinoviivoja ja yllä olevia muuttujia. Alussa ja lopussa on oltava kirjain, numero tai muuttuja.",
   "SETTINGS_DOMAINS_PATTERN_TOAST_SAVED": "Linkkien malli tallennettu!",
   "SUPPORT_CATEGORY_CUSTOM_DOMAINS": "Mukautetut verkkotunnukset",

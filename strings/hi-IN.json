@@ -3062,7 +3062,7 @@
   "SETTINGS_DOMAINS_TOAST_REMOVED": "डोमेन हटा दिया गया।",
   "SETTINGS_DOMAINS_PATTERN_HEADING": "लिंक पैटर्न",
   "SETTINGS_DOMAINS_PATTERN_HINT": "नई पोस्ट को रैंडम कोड की जगह इस पैटर्न से बना लिंक मिलता है। अनलिस्टेड और प्राइवेट पोस्ट में एक रैंडम हिस्सा भी जुड़ता है, ताकि उनके लिंक का अनुमान लगाना मुश्किल रहे।",
-  "SETTINGS_DOMAINS_PATTERN_PREVIEW": "प्रीव्यू: {link}",
+  "SETTINGS_DOMAINS_PATTERN_PREVIEW_PREFIX": "प्रीव्यू: ",
   "SETTINGS_DOMAINS_PATTERN_ERROR_INVALID": "अंग्रेज़ी अक्षर, अंक, डैश, डॉट, अंडरस्कोर, स्लैश और ऊपर दिए गए वेरिएबल्स इस्तेमाल करें। शुरुआत और अंत किसी अक्षर, अंक या वेरिएबल से करें।",
   "SETTINGS_DOMAINS_PATTERN_TOAST_SAVED": "लिंक पैटर्न सेव हो गया!",
   "SUPPORT_CATEGORY_CUSTOM_DOMAINS": "कस्टम डोमेन",

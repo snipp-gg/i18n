@@ -3062,7 +3062,7 @@
   "SETTINGS_DOMAINS_TOAST_REMOVED": "Domínio removido.",
   "SETTINGS_DOMAINS_PATTERN_HEADING": "Padrão do Link",
   "SETTINGS_DOMAINS_PATTERN_HINT": "As novas publicações recebem um link criado a partir deste padrão em vez de um código aleatório. As publicações não listadas e privadas recebem também uma parte aleatória, para que os seus links continuem difíceis de adivinhar.",
-  "SETTINGS_DOMAINS_PATTERN_PREVIEW": "Pré-visualização: {link}",
+  "SETTINGS_DOMAINS_PATTERN_PREVIEW_PREFIX": "Pré-visualização: ",
   "SETTINGS_DOMAINS_PATTERN_ERROR_INVALID": "Use letras, números, hífenes, pontos, underscores, barras e as variáveis acima. Comece e termine com uma letra, um número ou uma variável.",
   "SETTINGS_DOMAINS_PATTERN_TOAST_SAVED": "Padrão do Link guardado!",
   "SUPPORT_CATEGORY_CUSTOM_DOMAINS": "Domínios Personalizados",
