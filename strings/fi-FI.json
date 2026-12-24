@@ -386,7 +386,7 @@
   "MODAL_EMBED_BUILDER_PREVIEW_LABEL": "Esikatselu",
   "MODAL_EMBED_BUILDER_PREVIEW_EMPTY": "Ei vielä mitään näytettävää.",
   "MODAL_EMBED_BUILDER_PREVIEW_TOO_LONG": "Tämä on enemmän kuin Discordin yhteen esikatseluun mahtuu, joten osa jää pois. Lyhennä tekstiä tai poista painike.",
-  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "X näyttää vain kuvan ja otsikkosi.",
+  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "X näyttää vain tiedostosi ja otsikon.",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "Painikkeet",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Linkkipainikkeet julkaisujesi esikatseluissa Discordissa. Linkit voivat johtaa Snipp-profiiliisi tai esimerkiksi YouTubeen, X:ään, Twitchiin tai GitHubiin.",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "Jokaisella painikkeella on oltava teksti tai emoji sekä linkki tuetulle sivustolle, kuten YouTubeen tai X:ään.",

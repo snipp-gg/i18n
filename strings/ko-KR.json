@@ -386,7 +386,7 @@
   "MODAL_EMBED_BUILDER_PREVIEW_LABEL": "미리보기",
   "MODAL_EMBED_BUILDER_PREVIEW_EMPTY": "아직 표시할 내용이 없습니다.",
   "MODAL_EMBED_BUILDER_PREVIEW_TOO_LONG": "Discord 미리보기 하나에 담을 수 있는 양을 넘어서 일부가 빠집니다. 텍스트를 줄이거나 버튼을 제거하세요.",
-  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "X에서는 이미지와 입력한 제목만 표시됩니다.",
+  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "X에서는 업로드한 파일과 제목만 표시됩니다.",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "버튼",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Discord에서 게시물 미리보기에 표시되는 링크 버튼입니다. 내 Snipp 프로필이나 YouTube, X, Twitch, GitHub 같은 사이트로 연결할 수 있습니다.",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "각 버튼에는 라벨 또는 이모지와, YouTube나 X 같은 지원되는 사이트의 링크가 필요합니다.",

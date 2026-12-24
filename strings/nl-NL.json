@@ -386,7 +386,7 @@
   "MODAL_EMBED_BUILDER_PREVIEW_LABEL": "Voorbeeld",
   "MODAL_EMBED_BUILDER_PREVIEW_EMPTY": "Nog niets om te tonen.",
   "MODAL_EMBED_BUILDER_PREVIEW_TOO_LONG": "Dit is meer dan er in één Discord-voorbeeld past, dus een deel wordt weggelaten. Maak de tekst korter of verwijder een knop.",
-  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "X toont alleen de afbeelding en je titel.",
+  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "X toont alleen je bestand en de titel.",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "Knoppen",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Linkknoppen in je postvoorbeelden in Discord. Links kunnen naar je Snipp-profiel of naar sites als YouTube, X, Twitch of GitHub gaan.",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "Elke knop heeft een label of een emoji, en een link naar een ondersteunde site nodig, zoals YouTube of X.",

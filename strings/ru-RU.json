@@ -386,7 +386,7 @@
   "MODAL_EMBED_BUILDER_PREVIEW_LABEL": "Предпросмотр",
   "MODAL_EMBED_BUILDER_PREVIEW_EMPTY": "Пока нечего показывать.",
   "MODAL_EMBED_BUILDER_PREVIEW_TOO_LONG": "Это больше, чем помещается в один предпросмотр Discord, поэтому часть не будет показана. Сократите текст или уберите кнопку.",
-  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "X показывает только изображение и ваш заголовок.",
+  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "X показывает только ваш файл и заголовок.",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "Кнопки",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Кнопки-ссылки в предпросмотре ваших постов в Discord. Ссылки могут вести на ваш профиль Snipp или на такие сайты, как YouTube, X, Twitch или GitHub.",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "У каждой кнопки должны быть надпись или эмодзи, а также ссылка на поддерживаемый сайт, например YouTube или X.",

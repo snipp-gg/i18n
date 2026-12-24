@@ -386,7 +386,7 @@
   "MODAL_EMBED_BUILDER_PREVIEW_LABEL": "Pretpregled",
   "MODAL_EMBED_BUILDER_PREVIEW_EMPTY": "Još nema ničega za prikaz.",
   "MODAL_EMBED_BUILDER_PREVIEW_TOO_LONG": "Ovo je više nego što stane u jedan pretpregled na Discordu, pa će dio biti izostavljen. Skrati tekst ili ukloni gumb.",
-  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "X prikazuje samo sliku i tvoj naslov.",
+  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "X prikazuje samo tvoju datoteku i naslov.",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "Gumbi",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Gumbi s poveznicama u pretpregledima tvojih objava na Discordu. Poveznice mogu voditi na tvoj Snipp profil ili na stranice kao što su YouTube, X, Twitch ili GitHub.",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "Svaki gumb mora imati oznaku ili emoji te poveznicu na podržanu stranicu, kao što su YouTube ili X.",

@@ -386,7 +386,7 @@
   "MODAL_EMBED_BUILDER_PREVIEW_LABEL": "Pratinjau",
   "MODAL_EMBED_BUILDER_PREVIEW_EMPTY": "Belum ada yang bisa ditampilkan.",
   "MODAL_EMBED_BUILDER_PREVIEW_TOO_LONG": "Ini melebihi yang muat dalam satu pratinjau Discord, jadi sebagian akan dihilangkan. Persingkat teks atau hapus sebuah tombol.",
-  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "X hanya menampilkan gambar dan judul Anda.",
+  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "X hanya menampilkan file Anda dan judulnya.",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "Tombol",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Tombol tautan dalam pratinjau postingan Anda di Discord. Tautan dapat mengarah ke profil Snipp Anda atau ke situs seperti YouTube, X, Twitch, atau GitHub.",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "Setiap tombol memerlukan label atau emoji, serta tautan ke situs yang didukung, seperti YouTube atau X.",

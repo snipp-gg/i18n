@@ -386,7 +386,7 @@
   "MODAL_EMBED_BUILDER_PREVIEW_LABEL": "Pré-visualização",
   "MODAL_EMBED_BUILDER_PREVIEW_EMPTY": "Ainda não há nada para mostrar.",
   "MODAL_EMBED_BUILDER_PREVIEW_TOO_LONG": "Isto é mais do que cabe numa pré-visualização do Discord, por isso uma parte ficará de fora. Encurte o texto ou remova um botão.",
-  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "O X mostra apenas a imagem e o seu título.",
+  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "O X mostra apenas o seu ficheiro e o título.",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "Botões",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Botões de link nas pré-visualizações das suas publicações no Discord. Os links podem levar ao seu perfil Snipp ou a sites como YouTube, X, Twitch ou GitHub.",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "Cada botão precisa de uma etiqueta ou de um emoji, e de um link para um site compatível, como YouTube ou X.",

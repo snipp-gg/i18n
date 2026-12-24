@@ -386,7 +386,7 @@
   "MODAL_EMBED_BUILDER_PREVIEW_LABEL": "Förhandsvisning",
   "MODAL_EMBED_BUILDER_PREVIEW_EMPTY": "Inget att visa än.",
   "MODAL_EMBED_BUILDER_PREVIEW_TOO_LONG": "Det här är mer än vad som får plats i en förhandsvisning i Discord, så en del utelämnas. Korta texten eller ta bort en knapp.",
-  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "X visar bara bilden och din titel.",
+  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "X visar bara din fil och titeln.",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "Knappar",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Länkknappar i förhandsvisningarna av dina inlägg i Discord. Länkarna kan gå till din Snipp-profil eller till webbplatser som YouTube, X, Twitch eller GitHub.",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "Varje knapp behöver en etikett eller en emoji samt en länk till en webbplats som stöds, som YouTube eller X.",

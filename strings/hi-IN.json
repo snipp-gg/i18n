@@ -386,7 +386,7 @@
   "MODAL_EMBED_BUILDER_PREVIEW_LABEL": "प्रीव्यू",
   "MODAL_EMBED_BUILDER_PREVIEW_EMPTY": "अभी दिखाने के लिए कुछ नहीं है।",
   "MODAL_EMBED_BUILDER_PREVIEW_TOO_LONG": "यह Discord के एक प्रीव्यू में समाने से ज़्यादा है, इसलिए इसका कुछ हिस्सा छूट जाएगा। टेक्स्ट छोटा करें या कोई बटन हटाएँ।",
-  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "X सिर्फ़ इमेज और आपका टाइटल दिखाता है।",
+  "MODAL_EMBED_BUILDER_PREVIEW_X_HINT": "X सिर्फ़ आपकी फ़ाइल और टाइटल दिखाता है।",
   "MODAL_EMBED_BUILDER_BUTTONS_LABEL": "बटन",
   "MODAL_EMBED_BUILDER_BUTTONS_HINT": "Discord पर आपकी पोस्ट के प्रीव्यू में लिंक बटन। लिंक आपकी Snipp प्रोफ़ाइल पर या YouTube, X, Twitch या GitHub जैसी साइटों पर ले जा सकते हैं।",
   "MODAL_EMBED_BUILDER_BUTTONS_INVALID": "हर बटन के लिए एक लेबल या इमोजी, और किसी सपोर्टेड साइट, जैसे YouTube या X, का लिंक ज़रूरी है।",
