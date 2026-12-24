@@ -17,7 +17,7 @@
   "COMMON_PREFERENCES": "Asetukset",
   "COMMON_NOTIFICATIONS": "Ilmoitukset",
   "SETTINGS_PREFS_DESCRIPTION": "Kieli, latauskäyttäytyminen, tehosteet ja muut henkilökohtaiset asetukset.",
-  "SETTINGS_PREFS_EMBED_HEADING": "Mukautettu upotus",
+  "SETTINGS_PREFS_EMBED_HEADING": "Mukautetut upotukset",
   "SETTINGS_PREFS_EMBED_HINT": "Mukauta, miltä latauksesi näyttävät jaettuina alustoilla.",
   "SETTINGS_PREFS_EMBED_CUSTOMIZE_BUTTON": "Mukauta",
   "SETTINGS_PREFS_POST_PRIVACY_LABEL": "Julkaisun oletusyksityisyys",
