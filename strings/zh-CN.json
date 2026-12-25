@@ -977,7 +977,7 @@
   "LEGAL_PRIVACY_PROCESSOR_ANTHROPIC_LABEL": "Anthropic：",
   "LEGAL_PRIVACY_PROCESSOR_ANTHROPIC_TEXT": "AI 客服助手（Snippy）。您发送给它的消息、在编辑器中、帖子上或上传页面上请它查看的图片、开启模糊个人信息时您上传的图片，以及为帮助您或我们的客服团队所需的账户信息，会被处理以生成它的回复和编辑。",
   "LEGAL_PRIVACY_COOKIES_HEADING": "Cookie",
-  "LEGAL_PRIVACY_COOKIES_BODY": "Snipp 仅使用严格必要的第一方 Cookie：用于保持您登录状态的安全 Cookie、CSRF 防护令牌、您使用已连接账户或通行密钥时的临时登录状态，以及您连接到 Warp 期间的临时 Cookie。您的主题、语言和其他显示偏好也以相同方式存储，而您的 Cookie 选择则保存在您浏览器的本地。我们不使用跟踪、分析或广告 Cookie。",
+  "LEGAL_PRIVACY_COOKIES_BODY": "Snipp 仅使用严格必要的第一方 Cookie：用于保持您登录状态的安全 Cookie、CSRF 防护令牌、您使用已连接账户或通行密钥时的临时登录状态，以及您连接到 Warp 期间的临时 Cookie。您的主题、语言、时区和其他显示偏好也以相同方式存储，而您的 Cookie 选择则保存在您浏览器的本地。我们不使用跟踪、分析或广告 Cookie。",
   "LEGAL_PRIVACY_RETENTION_HEADING": "数据保留与删除",
   "LEGAL_PRIVACY_RETENTION_BODY": "只要您的账户处于活跃状态，我们就会保留您的账户信息。您可以随时删除单个上传文件，也可以在设置中永久删除您的账户及其数据。当您删除账户时，我们会移除您的个人资料、上传的文件以及相关的社交数据，例如评论、点赞和关注。出于法律、税务、安全或防欺诈目的而需要保留的某些记录可能会被保留，例如交易历史记录或与政策执行相关的记录。",
   "LEGAL_PRIVACY_DISCLOSURE_HEADING": "披露您的信息",
