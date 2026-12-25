@@ -43,7 +43,7 @@
   "SETTINGS_PREFS_PARTY_MODE_LABEL": "パーティーモード",
   "SETTINGS_PREFS_PARTY_MODE_HINT": "アップロード時に紙吹雪やキラキラなど、ちょっとしたお祝い演出を表示します。",
   "SETTINGS_PREFS_SEASONAL_EFFECTS_LABEL": "季節のエフェクト",
-  "SETTINGS_PREFS_SEASONAL_EFFECTS_HINT": "特別な日に、雪や花火などのエフェクトを背景に表示します。",
+  "SETTINGS_PREFS_SEASONAL_EFFECTS_HINT": "特別な日に、雪や花火などのエフェクトを表示します。",
   "SETTINGS_PREFS_REDUCED_MOTION_LABEL": "視差効果を減らす",
   "SETTINGS_PREFS_REDUCED_MOTION_HINT": "サイト全体のアニメーションを減らし、落ち着いた体験を提供します。",
   "SETTINGS_PREFS_TOAST_PARTY_MODE_ENABLED": "パーティーモードを有効にしました！",

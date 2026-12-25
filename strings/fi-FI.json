@@ -43,7 +43,7 @@
   "SETTINGS_PREFS_PARTY_MODE_LABEL": "Juhlatila",
   "SETTINGS_PREFS_PARTY_MODE_HINT": "Konfettia, kimalluksia ja muita pieniä juhlintoja latauksen yhteydessä.",
   "SETTINGS_PREFS_SEASONAL_EFFECTS_LABEL": "Kausitehosteet",
-  "SETTINGS_PREFS_SEASONAL_EFFECTS_HINT": "Lunta, ilotulituksia ja muita tehosteita taustalla juhlapäivinä.",
+  "SETTINGS_PREFS_SEASONAL_EFFECTS_HINT": "Lunta, ilotulituksia ja muita tehosteita juhlapäivinä.",
   "SETTINGS_PREFS_REDUCED_MOTION_LABEL": "Vähennetty liike",
   "SETTINGS_PREFS_REDUCED_MOTION_HINT": "Vähentää animaatioita kautta sivuston rauhallisempaa kokemusta varten.",
   "SETTINGS_PREFS_TOAST_PARTY_MODE_ENABLED": "Juhlatila käytössä!",
