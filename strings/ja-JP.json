@@ -1910,6 +1910,7 @@
   "MESSAGES_TYPING_MANY": "複数の人が入力中",
   "MESSAGES_UPLOADING": "アップロード中 {percent}%",
   "MESSAGES_POST_GONE": "投稿を表示できません",
+  "MESSAGES_SHOW_POST": "非表示の投稿を表示",
   "MESSAGES_ATTACH": "投稿またはファイルを追加",
   "MESSAGES_ATTACH_GALLERY": "ギャラリーから選択",
   "MESSAGES_ATTACH_UPLOAD": "ファイルをアップロード",

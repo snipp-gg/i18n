@@ -1910,6 +1910,7 @@
   "MESSAGES_TYPING_MANY": "Ilang tao ang nagta-type",
   "MESSAGES_UPLOADING": "Ina-upload {percent}%",
   "MESSAGES_POST_GONE": "Hindi available ang post",
+  "MESSAGES_SHOW_POST": "Ipakita ang Post",
   "MESSAGES_ATTACH": "Magdagdag ng post o file",
   "MESSAGES_ATTACH_GALLERY": "Mula sa galerya",
   "MESSAGES_ATTACH_UPLOAD": "Mag-upload ng file",

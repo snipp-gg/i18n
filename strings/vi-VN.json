@@ -1910,6 +1910,7 @@
   "MESSAGES_TYPING_MANY": "Nhiều người đang nhập",
   "MESSAGES_UPLOADING": "Đang tải lên {percent}%",
   "MESSAGES_POST_GONE": "Bài đăng không khả dụng",
+  "MESSAGES_SHOW_POST": "Hiện bài đăng",
   "MESSAGES_ATTACH": "Thêm bài đăng hoặc tệp",
   "MESSAGES_ATTACH_GALLERY": "Từ thư viện",
   "MESSAGES_ATTACH_UPLOAD": "Tải tệp lên",

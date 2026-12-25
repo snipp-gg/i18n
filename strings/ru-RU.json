@@ -1910,6 +1910,7 @@
   "MESSAGES_TYPING_MANY": "Несколько человек печатают",
   "MESSAGES_UPLOADING": "Загрузка {percent}%",
   "MESSAGES_POST_GONE": "Пост недоступен",
+  "MESSAGES_SHOW_POST": "Показать пост",
   "MESSAGES_ATTACH": "Добавить пост или файл",
   "MESSAGES_ATTACH_GALLERY": "Из галереи",
   "MESSAGES_ATTACH_UPLOAD": "Загрузить файл",

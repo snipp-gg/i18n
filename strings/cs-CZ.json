@@ -1910,6 +1910,7 @@
   "MESSAGES_TYPING_MANY": "Píše více lidí",
   "MESSAGES_UPLOADING": "Nahrávání {percent}%",
   "MESSAGES_POST_GONE": "Příspěvek nedostupný",
+  "MESSAGES_SHOW_POST": "Odkrýt příspěvek",
   "MESSAGES_ATTACH": "Přidat příspěvek nebo soubor",
   "MESSAGES_ATTACH_GALLERY": "Z galerie",
   "MESSAGES_ATTACH_UPLOAD": "Nahrát soubor",

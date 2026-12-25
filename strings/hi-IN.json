@@ -1910,6 +1910,7 @@
   "MESSAGES_TYPING_MANY": "कई लोग टाइप कर रहे हैं",
   "MESSAGES_UPLOADING": "{percent}% अपलोड हुआ",
   "MESSAGES_POST_GONE": "पोस्ट उपलब्ध नहीं है",
+  "MESSAGES_SHOW_POST": "पोस्ट दिखाएँ",
   "MESSAGES_ATTACH": "पोस्ट या फ़ाइल जोड़ें",
   "MESSAGES_ATTACH_GALLERY": "गैलरी से",
   "MESSAGES_ATTACH_UPLOAD": "फ़ाइल अपलोड करें",

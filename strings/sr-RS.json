@@ -1910,6 +1910,7 @@
   "MESSAGES_TYPING_MANY": "Nekoliko ljudi kuca",
   "MESSAGES_UPLOADING": "Otpremanje {percent}%",
   "MESSAGES_POST_GONE": "Objava nedostupna",
+  "MESSAGES_SHOW_POST": "Prikaži objavu",
   "MESSAGES_ATTACH": "Dodaj objavu ili fajl",
   "MESSAGES_ATTACH_GALLERY": "Iz galerije",
   "MESSAGES_ATTACH_UPLOAD": "Otpremi fajl",

@@ -1910,6 +1910,7 @@
   "MESSAGES_TYPING_MANY": "Няколко души пишат",
   "MESSAGES_UPLOADING": "Качване {percent}%",
   "MESSAGES_POST_GONE": "Публикацията не е налична",
+  "MESSAGES_SHOW_POST": "Показване на публикацията",
   "MESSAGES_ATTACH": "Добавяне на публикация или файл",
   "MESSAGES_ATTACH_GALLERY": "От галерията",
   "MESSAGES_ATTACH_UPLOAD": "Качване на файл",

@@ -1910,6 +1910,7 @@
   "MESSAGES_TYPING_MANY": "Mai multe persoane scriu",
   "MESSAGES_UPLOADING": "Se încarcă {percent}%",
   "MESSAGES_POST_GONE": "Postare indisponibilă",
+  "MESSAGES_SHOW_POST": "Afișează postarea",
   "MESSAGES_ATTACH": "Adaugă o postare sau un fișier",
   "MESSAGES_ATTACH_GALLERY": "Din galerie",
   "MESSAGES_ATTACH_UPLOAD": "Încarcă un fișier",

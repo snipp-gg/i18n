@@ -1910,6 +1910,7 @@
   "MESSAGES_TYPING_MANY": "หลายคนกำลังพิมพ์",
   "MESSAGES_UPLOADING": "กำลังอัปโหลด {percent}%",
   "MESSAGES_POST_GONE": "โพสต์ไม่พร้อมใช้งาน",
+  "MESSAGES_SHOW_POST": "แสดงโพสต์",
   "MESSAGES_ATTACH": "เพิ่มโพสต์หรือไฟล์",
   "MESSAGES_ATTACH_GALLERY": "จากแกลเลอรี",
   "MESSAGES_ATTACH_UPLOAD": "อัปโหลดไฟล์",

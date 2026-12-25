@@ -1910,6 +1910,7 @@
   "MESSAGES_TYPING_MANY": "Flere personer skriver",
   "MESSAGES_UPLOADING": "Laster opp {percent}%",
   "MESSAGES_POST_GONE": "Innlegg utilgjengelig",
+  "MESSAGES_SHOW_POST": "Vis innlegg",
   "MESSAGES_ATTACH": "Legg til et innlegg eller en fil",
   "MESSAGES_ATTACH_GALLERY": "Fra galleriet",
   "MESSAGES_ATTACH_UPLOAD": "Last opp en fil",

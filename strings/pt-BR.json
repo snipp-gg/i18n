@@ -1910,6 +1910,7 @@
   "MESSAGES_TYPING_MANY": "Várias pessoas estão digitando",
   "MESSAGES_UPLOADING": "Enviando {percent}%",
   "MESSAGES_POST_GONE": "Publicação indisponível",
+  "MESSAGES_SHOW_POST": "Mostrar publicação",
   "MESSAGES_ATTACH": "Adicionar publicação ou arquivo",
   "MESSAGES_ATTACH_GALLERY": "Da galeria",
   "MESSAGES_ATTACH_UPLOAD": "Enviar um arquivo",

@@ -1910,6 +1910,7 @@
   "MESSAGES_TYPING_MANY": "Nekoliko osoba piše",
   "MESSAGES_UPLOADING": "Prijenos {percent}%",
   "MESSAGES_POST_GONE": "Objava nedostupna",
+  "MESSAGES_SHOW_POST": "Prikaži objavu",
   "MESSAGES_ATTACH": "Dodaj objavu ili datoteku",
   "MESSAGES_ATTACH_GALLERY": "Iz galerije",
   "MESSAGES_ATTACH_UPLOAD": "Prenesi datoteku",

@@ -1910,6 +1910,7 @@
   "MESSAGES_TYPING_MANY": "Mehrere Personen schreiben",
   "MESSAGES_UPLOADING": "Upload: {percent}%",
   "MESSAGES_POST_GONE": "Beitrag nicht verfügbar",
+  "MESSAGES_SHOW_POST": "Beitrag einblenden",
   "MESSAGES_ATTACH": "Beitrag oder Datei hinzufügen",
   "MESSAGES_ATTACH_GALLERY": "Aus der Galerie",
   "MESSAGES_ATTACH_UPLOAD": "Datei hochladen",

@@ -1910,6 +1910,7 @@
   "MESSAGES_TYPING_MANY": "Meerdere mensen zijn aan het typen",
   "MESSAGES_UPLOADING": "Uploaden {percent}%",
   "MESSAGES_POST_GONE": "Post niet beschikbaar",
+  "MESSAGES_SHOW_POST": "Post tonen",
   "MESSAGES_ATTACH": "Post of bestand toevoegen",
   "MESSAGES_ATTACH_GALLERY": "Uit galerij",
   "MESSAGES_ATTACH_UPLOAD": "Bestand uploaden",

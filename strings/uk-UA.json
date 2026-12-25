@@ -1910,6 +1910,7 @@
   "MESSAGES_TYPING_MANY": "Кілька людей пишуть",
   "MESSAGES_UPLOADING": "Завантаження {percent}%",
   "MESSAGES_POST_GONE": "Допис недоступний",
+  "MESSAGES_SHOW_POST": "Показати допис",
   "MESSAGES_ATTACH": "Додати допис або файл",
   "MESSAGES_ATTACH_GALLERY": "З галереї",
   "MESSAGES_ATTACH_UPLOAD": "Завантажити файл",

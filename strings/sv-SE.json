@@ -1910,6 +1910,7 @@
   "MESSAGES_TYPING_MANY": "Flera personer skriver",
   "MESSAGES_UPLOADING": "Laddar upp {percent}%",
   "MESSAGES_POST_GONE": "Inlägget är inte tillgängligt",
+  "MESSAGES_SHOW_POST": "Visa dolt inlägg",
   "MESSAGES_ATTACH": "Lägg till ett inlägg eller en fil",
   "MESSAGES_ATTACH_GALLERY": "Från galleriet",
   "MESSAGES_ATTACH_UPLOAD": "Ladda upp en fil",

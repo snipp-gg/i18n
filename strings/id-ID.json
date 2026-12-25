@@ -1910,6 +1910,7 @@
   "MESSAGES_TYPING_MANY": "Beberapa orang sedang mengetik",
   "MESSAGES_UPLOADING": "Mengunggah {percent}%",
   "MESSAGES_POST_GONE": "Postingan tidak tersedia",
+  "MESSAGES_SHOW_POST": "Tampilkan Postingan",
   "MESSAGES_ATTACH": "Tambahkan postingan atau file",
   "MESSAGES_ATTACH_GALLERY": "Dari galeri",
   "MESSAGES_ATTACH_UPLOAD": "Unggah file",

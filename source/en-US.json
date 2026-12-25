@@ -1910,6 +1910,7 @@
   "MESSAGES_TYPING_MANY": "Several people are typing",
   "MESSAGES_UPLOADING": "Uploading {percent}%",
   "MESSAGES_POST_GONE": "Post unavailable",
+  "MESSAGES_SHOW_POST": "Show Post",
   "MESSAGES_ATTACH": "Add a post or file",
   "MESSAGES_ATTACH_GALLERY": "From gallery",
   "MESSAGES_ATTACH_UPLOAD": "Upload a file",

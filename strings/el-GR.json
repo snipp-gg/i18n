@@ -1910,6 +1910,7 @@
   "MESSAGES_TYPING_MANY": "Πληκτρολογούν πολλά άτομα",
   "MESSAGES_UPLOADING": "Ανέβασμα {percent}%",
   "MESSAGES_POST_GONE": "Η ανάρτηση δεν είναι διαθέσιμη",
+  "MESSAGES_SHOW_POST": "Εμφάνιση Ανάρτησης",
   "MESSAGES_ATTACH": "Προσθήκη ανάρτησης ή αρχείου",
   "MESSAGES_ATTACH_GALLERY": "Από τη γκαλερί",
   "MESSAGES_ATTACH_UPLOAD": "Ανέβασμα αρχείου",
