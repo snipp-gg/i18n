@@ -3187,6 +3187,7 @@
   "SUPPORT_CHAT_REFUSAL": "Désolé, je ne peux pas vous aider sur ce point.",
   "SUPPORT_CHAT_STUCK": "Je bloque sur ce point. Pouvez-vous le formuler autrement ?",
   "COMMON_BETA_BADGE": "BÊTA",
+  "COMMON_BOT_BADGE": "BOT",
   "COMMON_DOMAINS": "Domaines",
   "SETTINGS_NAV_DOMAINS_SUBTITLE": "Changer le domaine de vos liens",
   "SETTINGS_DOMAINS_SUBHEADING": "Choisissez le domaine utilisé par les liens de vos posts, ou connectez le vôtre.",

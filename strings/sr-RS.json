@@ -3187,6 +3187,7 @@
   "SUPPORT_CHAT_REFUSAL": "Žao mi je, s tim ne mogu da pomognem.",
   "SUPPORT_CHAT_STUCK": "Zapeo sam na tome. Možete li to reći drugačije?",
   "COMMON_BETA_BADGE": "BETA",
+  "COMMON_BOT_BADGE": "BOT",
   "COMMON_DOMAINS": "Domeni",
   "SETTINGS_NAV_DOMAINS_SUBTITLE": "Promenite domen svojih linkova",
   "SETTINGS_DOMAINS_SUBHEADING": "Izaberite domen koji koriste linkovi vaših objava ili povežite sopstveni.",

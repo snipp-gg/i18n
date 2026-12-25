@@ -3187,6 +3187,7 @@
   "SUPPORT_CHAT_REFUSAL": "Przepraszam, w tym nie mogę pomóc.",
   "SUPPORT_CHAT_STUCK": "Utknąłem na tym. Możesz to ująć inaczej?",
   "COMMON_BETA_BADGE": "BETA",
+  "COMMON_BOT_BADGE": "BOT",
   "COMMON_DOMAINS": "Domeny",
   "SETTINGS_NAV_DOMAINS_SUBTITLE": "Zmień domenę swoich linków",
   "SETTINGS_DOMAINS_SUBHEADING": "Wybierz domenę, której używają linki do Twoich postów, lub podłącz własną.",

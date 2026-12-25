@@ -3187,6 +3187,7 @@
   "SUPPORT_CHAT_REFUSAL": "माफ़ कीजिए, इसमें मैं मदद नहीं कर सकता।",
   "SUPPORT_CHAT_STUCK": "मैं इसमें अटक गया। क्या आप इसे किसी और तरह से कह सकते हैं?",
   "COMMON_BETA_BADGE": "बीटा",
+  "COMMON_BOT_BADGE": "बॉट",
   "COMMON_DOMAINS": "डोमेन",
   "SETTINGS_NAV_DOMAINS_SUBTITLE": "अपना लिंक डोमेन बदलें",
   "SETTINGS_DOMAINS_SUBHEADING": "चुनें कि आपके पोस्ट लिंक कौन-सा डोमेन इस्तेमाल करें, या अपना खुद का डोमेन कनेक्ट करें।",

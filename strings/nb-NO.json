@@ -3187,6 +3187,7 @@
   "SUPPORT_CHAT_REFUSAL": "Beklager, det kan jeg ikke hjelpe med.",
   "SUPPORT_CHAT_STUCK": "Der satt jeg fast. Kan du si det på en annen måte?",
   "COMMON_BETA_BADGE": "BETA",
+  "COMMON_BOT_BADGE": "BOT",
   "COMMON_DOMAINS": "Domener",
   "SETTINGS_NAV_DOMAINS_SUBTITLE": "Endre lenkedomenet ditt",
   "SETTINGS_DOMAINS_SUBHEADING": "Velg domenet innleggslenkene dine bruker, eller koble til ditt eget.",

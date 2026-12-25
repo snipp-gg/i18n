@@ -3187,6 +3187,7 @@
   "SUPPORT_CHAT_REFUSAL": "ขอโทษด้วย เรื่องนี้ฉันช่วยไม่ได้",
   "SUPPORT_CHAT_STUCK": "ฉันติดอยู่ตรงนี้ ช่วยพูดอีกแบบได้ไหม?",
   "COMMON_BETA_BADGE": "เบต้า",
+  "COMMON_BOT_BADGE": "บอท",
   "COMMON_DOMAINS": "โดเมน",
   "SETTINGS_NAV_DOMAINS_SUBTITLE": "เปลี่ยนโดเมนลิงก์ของคุณ",
   "SETTINGS_DOMAINS_SUBHEADING": "เลือกโดเมนที่ลิงก์โพสต์ของคุณใช้ หรือเชื่อมต่อโดเมนของคุณเอง",

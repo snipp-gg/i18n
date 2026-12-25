@@ -3187,6 +3187,7 @@
   "SUPPORT_CHAT_REFUSAL": "Xin lỗi, việc này tôi không giúp được.",
   "SUPPORT_CHAT_STUCK": "Tôi chưa hiểu rõ chỗ này. Bạn có thể nói theo cách khác không?",
   "COMMON_BETA_BADGE": "BETA",
+  "COMMON_BOT_BADGE": "BOT",
   "COMMON_DOMAINS": "Tên miền",
   "SETTINGS_NAV_DOMAINS_SUBTITLE": "Đổi tên miền liên kết của bạn",
   "SETTINGS_DOMAINS_SUBHEADING": "Chọn tên miền mà liên kết bài đăng của bạn sử dụng, hoặc kết nối tên miền của riêng bạn.",

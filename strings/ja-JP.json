@@ -3187,6 +3187,7 @@
   "SUPPORT_CHAT_REFUSAL": "すみません、それはお手伝いできません。",
   "SUPPORT_CHAT_STUCK": "うまく理解できませんでした。別の言い方で教えていただけますか？",
   "COMMON_BETA_BADGE": "ベータ",
+  "COMMON_BOT_BADGE": "ボット",
   "COMMON_DOMAINS": "ドメイン",
   "SETTINGS_NAV_DOMAINS_SUBTITLE": "リンクドメインを変更",
   "SETTINGS_DOMAINS_SUBHEADING": "投稿リンクに使うドメインを選ぶか、独自ドメインを接続します。",

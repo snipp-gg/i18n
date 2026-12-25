@@ -3187,6 +3187,7 @@
   "SUPPORT_CHAT_REFUSAL": "Üzgünüm, bu konuda yardımcı olamıyorum.",
   "SUPPORT_CHAT_STUCK": "Bu konuda takıldım. Farklı bir şekilde söyleyebilir misiniz?",
   "COMMON_BETA_BADGE": "BETA",
+  "COMMON_BOT_BADGE": "BOT",
   "COMMON_DOMAINS": "Alan Adları",
   "SETTINGS_NAV_DOMAINS_SUBTITLE": "Bağlantı alan adınızı değiştirin",
   "SETTINGS_DOMAINS_SUBHEADING": "Gönderi bağlantılarınızın kullandığı alan adını seçin veya kendi alan adınızı bağlayın.",

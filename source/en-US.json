@@ -3187,6 +3187,7 @@
   "SUPPORT_CHAT_REFUSAL": "Sorry, I can't help with that one.",
   "SUPPORT_CHAT_STUCK": "I got stuck on that one. Could you say it a different way?",
   "COMMON_BETA_BADGE": "BETA",
+  "COMMON_BOT_BADGE": "BOT",
   "COMMON_DOMAINS": "Domains",
   "SETTINGS_NAV_DOMAINS_SUBTITLE": "Change your link domain",
   "SETTINGS_DOMAINS_SUBHEADING": "Choose the domain your post links use, or connect your own.",

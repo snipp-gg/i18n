@@ -3187,6 +3187,7 @@
   "SUPPORT_CHAT_REFUSAL": "Îmi pare rău, cu asta nu te pot ajuta.",
   "SUPPORT_CHAT_STUCK": "M-am blocat la asta. Poți să o spui altfel?",
   "COMMON_BETA_BADGE": "BETA",
+  "COMMON_BOT_BADGE": "BOT",
   "COMMON_DOMAINS": "Domenii",
   "SETTINGS_NAV_DOMAINS_SUBTITLE": "Schimbă domeniul linkurilor tale",
   "SETTINGS_DOMAINS_SUBHEADING": "Alege domeniul folosit de linkurile postărilor tale sau conectează-l pe al tău.",

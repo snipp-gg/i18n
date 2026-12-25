@@ -3187,6 +3187,7 @@
   "SUPPORT_CHAT_REFUSAL": "Съжалявам, с това не мога да помогна.",
   "SUPPORT_CHAT_STUCK": "Затрудних се с това. Може ли да го кажете по друг начин?",
   "COMMON_BETA_BADGE": "БЕТА",
+  "COMMON_BOT_BADGE": "БОТ",
   "COMMON_DOMAINS": "Домейни",
   "SETTINGS_NAV_DOMAINS_SUBTITLE": "Сменете домейна за връзките си",
   "SETTINGS_DOMAINS_SUBHEADING": "Изберете домейна, който връзките към публикациите ви използват, или свържете свой собствен.",

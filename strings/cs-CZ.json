@@ -3187,6 +3187,7 @@
   "SUPPORT_CHAT_REFUSAL": "Promiňte, s tímhle vám nepomůžu.",
   "SUPPORT_CHAT_STUCK": "Na tomhle jsem se zasekl. Mohli byste to říct jinak?",
   "COMMON_BETA_BADGE": "BETA",
+  "COMMON_BOT_BADGE": "BOT",
   "COMMON_DOMAINS": "Domény",
   "SETTINGS_NAV_DOMAINS_SUBTITLE": "Změnit doménu odkazů",
   "SETTINGS_DOMAINS_SUBHEADING": "Vyberte doménu, kterou používají odkazy na vaše příspěvky, nebo připojte vlastní.",

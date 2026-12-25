@@ -3187,6 +3187,7 @@
   "SUPPORT_CHAT_REFUSAL": "Maaf, saya tidak bisa membantu untuk yang satu itu.",
   "SUPPORT_CHAT_STUCK": "Saya bingung dengan yang satu itu. Bisa dijelaskan dengan cara lain?",
   "COMMON_BETA_BADGE": "BETA",
+  "COMMON_BOT_BADGE": "BOT",
   "COMMON_DOMAINS": "Domain",
   "SETTINGS_NAV_DOMAINS_SUBTITLE": "Ubah domain tautan Anda",
   "SETTINGS_DOMAINS_SUBHEADING": "Pilih domain yang digunakan tautan postingan Anda, atau hubungkan domain Anda sendiri.",

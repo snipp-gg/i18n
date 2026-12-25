@@ -3187,6 +3187,7 @@
   "SUPPORT_CHAT_REFUSAL": "죄송하지만 그 부분은 도와드릴 수 없습니다.",
   "SUPPORT_CHAT_STUCK": "그 부분에서 막혔습니다. 다른 방식으로 말씀해 주시겠어요?",
   "COMMON_BETA_BADGE": "베타",
+  "COMMON_BOT_BADGE": "봇",
   "COMMON_DOMAINS": "도메인",
   "SETTINGS_NAV_DOMAINS_SUBTITLE": "링크 도메인 변경",
   "SETTINGS_DOMAINS_SUBHEADING": "게시물 링크에 사용할 도메인을 선택하거나 자신의 도메인을 연결하세요.",

@@ -3187,6 +3187,7 @@
   "SUPPORT_CHAT_REFUSAL": "Valitettavasti en voi auttaa tässä.",
   "SUPPORT_CHAT_STUCK": "Jäin jumiin tähän. Voisitko sanoa sen toisin?",
   "COMMON_BETA_BADGE": "BETA",
+  "COMMON_BOT_BADGE": "BOTTI",
   "COMMON_DOMAINS": "Verkkotunnukset",
   "SETTINGS_NAV_DOMAINS_SUBTITLE": "Vaihda linkkiesi verkkotunnusta",
   "SETTINGS_DOMAINS_SUBHEADING": "Valitse verkkotunnus, jota julkaisujesi linkit käyttävät, tai yhdistä oma verkkotunnuksesi.",

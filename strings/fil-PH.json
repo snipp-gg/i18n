@@ -3187,6 +3187,7 @@
   "SUPPORT_CHAT_REFUSAL": "Pasensya na, hindi ako makakatulong diyan.",
   "SUPPORT_CHAT_STUCK": "Natigil ako diyan. Puwede mo bang sabihin sa ibang paraan?",
   "COMMON_BETA_BADGE": "BETA",
+  "COMMON_BOT_BADGE": "BOT",
   "COMMON_DOMAINS": "Mga Domain",
   "SETTINGS_NAV_DOMAINS_SUBTITLE": "Palitan ang domain ng iyong mga link",
   "SETTINGS_DOMAINS_SUBHEADING": "Piliin ang domain na gagamitin ng mga link ng iyong post, o ikonekta ang sarili mong domain.",

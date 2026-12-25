@@ -3187,6 +3187,7 @@
   "SUPPORT_CHAT_REFUSAL": "Sorry, daar kan ik niet bij helpen.",
   "SUPPORT_CHAT_STUCK": "Daar liep ik op vast. Kun je het anders zeggen?",
   "COMMON_BETA_BADGE": "BÈTA",
+  "COMMON_BOT_BADGE": "BOT",
   "COMMON_DOMAINS": "Domeinen",
   "SETTINGS_NAV_DOMAINS_SUBTITLE": "Verander je linkdomein",
   "SETTINGS_DOMAINS_SUBHEADING": "Kies het domein dat je postlinks gebruiken, of koppel je eigen domein.",

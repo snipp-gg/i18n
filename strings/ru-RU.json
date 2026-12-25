@@ -3187,6 +3187,7 @@
   "SUPPORT_CHAT_REFUSAL": "Извините, с этим я помочь не могу.",
   "SUPPORT_CHAT_STUCK": "Я на этом застрял. Можете сказать это иначе?",
   "COMMON_BETA_BADGE": "БЕТА",
+  "COMMON_BOT_BADGE": "БОТ",
   "COMMON_DOMAINS": "Домены",
   "SETTINGS_NAV_DOMAINS_SUBTITLE": "Изменить домен ссылок",
   "SETTINGS_DOMAINS_SUBHEADING": "Выберите домен для ссылок на ваши посты или подключите собственный.",
