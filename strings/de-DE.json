@@ -3294,6 +3294,7 @@
   "SUPPORT_MESSAGES_DO_ITEM_CODE": "Markiere am Computer Text im Nachrichtenfeld, um ihn fett, kursiv, durchgestrichen oder als Code zu formatieren. Du kannst Code auch selbst eingeben: Setze drei Backticks (```) davor und dahinter, um ihn als Block mit einem Button zum Kopieren zu senden, oder für etwas Kurzes wie einen Dateinamen einen Backtick (`) auf jede Seite.",
   "SUPPORT_MESSAGES_DO_ITEM_GROUPS": "Erstelle eine Gruppe und gib ihr einen Namen. Alle in einer Gruppe können Personen hinzufügen, und Admins können sie umbenennen, Personen entfernen und andere Mitglieder zu Admins machen. Gib @ ein, um jemanden zu erwähnen.",
   "SUPPORT_MESSAGES_DO_ITEM_MUTE": "Schalte einen Chat stumm, damit er nicht bei deinen ungelesenen Nachrichten mitzählt, oder lösche ihn aus deiner Liste. In einer stummgeschalteten Gruppe siehst du trotzdem, wenn dich jemand erwähnt oder dir antwortet.",
+  "SUPPORT_MESSAGES_DO_ITEM_LINK": "Teile deinen Chat-Link, damit andere dir schreiben können. Er lautet snipp.chat/ gefolgt von deinem Benutzernamen, zum Beispiel snipp.chat/Snipp.",
   "SUPPORT_MESSAGES_WHO_HEADING": "Wer dir schreiben darf",
   "SUPPORT_MESSAGES_WHO_P1": "Du entscheidest, ob alle, nur Personen, denen du folgst, oder niemand einen neuen Chat mit dir starten darf. Chats, die du schon hast, bleiben offen.",
   "SUPPORT_MESSAGES_WHO_P2": "Wenn dir jemand schreibt, dem du nicht folgst, erscheint der Chat zuerst unter „Nachrichtenanfragen“. Solange du nicht annimmst, kann die Person bis zu 3 Nachrichten senden und erfährt nicht, dass du sie gesehen hast.",

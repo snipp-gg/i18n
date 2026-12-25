@@ -3294,6 +3294,7 @@
   "SUPPORT_MESSAGES_DO_ITEM_CODE": "På en datamaskin kan du merke tekst i meldingsfeltet for å gjøre den fet, kursiv, gjennomstreket eller om til kode. Du kan også skrive kode selv: Sett tre backticks (```) før og etter den for å sende den som en blokk med en kopieringsknapp, eller én backtick (`) på hver side for noe kort, som et filnavn.",
   "SUPPORT_MESSAGES_DO_ITEM_GROUPS": "Opprett en gruppe og gi den et navn. Alle i en gruppe kan legge til personer, og administratorer kan endre navnet på gruppen, fjerne personer og gjøre andre medlemmer til administratorer. Skriv @ for å nevne noen.",
   "SUPPORT_MESSAGES_DO_ITEM_MUTE": "Demp en chat for å holde den utenfor antallet uleste, eller slett den fra listen din. I en dempet gruppe ser du fortsatt når noen nevner deg eller svarer deg.",
+  "SUPPORT_MESSAGES_DO_ITEM_LINK": "Del chattelenken din, så folk kan sende deg meldinger. Den er snipp.chat/ etterfulgt av brukernavnet ditt, for eksempel snipp.chat/Snipp.",
   "SUPPORT_MESSAGES_WHO_HEADING": "Hvem som kan sende deg meldinger",
   "SUPPORT_MESSAGES_WHO_P1": "Du velger om alle, bare personer du følger eller ingen kan starte en ny chat med deg. Chatter du allerede har, forblir åpne.",
   "SUPPORT_MESSAGES_WHO_P2": "Hvis noen du ikke følger, sender deg en melding, vises den først under Meldingsforespørsler. Personen kan sende opptil 3 meldinger før du godtar, og får ikke vite at du har sett dem.",

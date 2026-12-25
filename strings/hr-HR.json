@@ -3294,6 +3294,7 @@
   "SUPPORT_MESSAGES_DO_ITEM_CODE": "Na računalu označi tekst u polju za poruku da ga podebljaš, staviš u kurziv, precrtaš ili pretvoriš u kod. Kod možeš upisati i ručno: stavi tri obrnuta apostrofa (```) ispred i iza njega i poslat će se kao blok s gumbom za kopiranje, ili po jedan obrnuti apostrof (`) sa svake strane za nešto kratko, poput naziva datoteke.",
   "SUPPORT_MESSAGES_DO_ITEM_GROUPS": "Izradi grupu i daj joj naziv. Svi u grupi mogu dodavati osobe, a administratori je mogu preimenovati, uklanjati osobe i postavljati druge članove za administratore. Ako želiš nekoga spomenuti, upiši @.",
   "SUPPORT_MESSAGES_DO_ITEM_MUTE": "Utišaj razgovor kako se ne bi ubrajao u nepročitane poruke ili ga izbriši sa svog popisa. U utišanoj grupi i dalje ćeš vidjeti kad te netko spomene ili ti odgovori.",
+  "SUPPORT_MESSAGES_DO_ITEM_LINK": "Podijeli svoju poveznicu za chat kako bi ti ljudi mogli slati poruke. To je snipp.chat/ i iza toga tvoje korisničko ime, na primjer snipp.chat/Snipp.",
   "SUPPORT_MESSAGES_WHO_HEADING": "Tko ti može slati poruke",
   "SUPPORT_MESSAGES_WHO_P1": "Ti odlučuješ mogu li novi razgovor s tobom započeti svi, samo osobe koje pratiš ili nitko. Razgovori koje već imaš ostaju otvoreni.",
   "SUPPORT_MESSAGES_WHO_P2": "Ako ti poruku pošalje netko koga ne pratiš, najprije se prikazuje pod Zahtjevi za poruke. Ta osoba može poslati najviše 3 poruke dok ne prihvatiš zahtjev i neće znati da su viđene.",

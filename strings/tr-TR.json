@@ -3294,6 +3294,7 @@
   "SUPPORT_MESSAGES_DO_ITEM_CODE": "Bilgisayarda, mesaj kutusundaki metni seçerek kalın, italik, üstü çizili veya kod yapabilirsiniz. Kodu kendiniz de yazabilirsiniz: kopyalama düğmesi olan bir blok hâlinde göndermek için başına ve sonuna üç ters tırnak (```), dosya adı gibi kısa bir şey için ise her iki yanına birer ters tırnak (`) koyun.",
   "SUPPORT_MESSAGES_DO_ITEM_GROUPS": "Bir grup oluşturup ona ad verin. Gruptaki herkes kişi ekleyebilir; yöneticiler ise grubun adını değiştirebilir, kişileri gruptan çıkarabilir ve diğer üyeleri yönetici yapabilir. Birinden bahsetmek için @ yazın.",
   "SUPPORT_MESSAGES_DO_ITEM_MUTE": "Okunmamış sayınıza dahil edilmemesi için bir sohbeti sessize alın veya sohbeti listenizden silin. Sessize alınmış bir grupta, biri sizden bahsettiğinde veya size yanıt verdiğinde bunu yine de görürsünüz.",
+  "SUPPORT_MESSAGES_DO_ITEM_LINK": "İnsanların size mesaj gönderebilmesi için sohbet bağlantınızı paylaşın. Bağlantı, snipp.chat/ ve ardından kullanıcı adınızdan oluşur, örneğin snipp.chat/Snipp.",
   "SUPPORT_MESSAGES_WHO_HEADING": "Size mesaj gönderebilecek kişiler",
   "SUPPORT_MESSAGES_WHO_P1": "Sizinle kimin yeni sohbet başlatabileceğini siz seçersiniz: herkes, yalnızca takip ettiğiniz kişiler veya hiç kimse. Mevcut sohbetleriniz açık kalır.",
   "SUPPORT_MESSAGES_WHO_P2": "Takip etmediğiniz biri size mesaj gönderirse mesaj önce Mesaj istekleri bölümünde görünür. Siz kabul edene kadar en fazla 3 mesaj gönderebilir ve bunları gördüğünüzü bilmez.",

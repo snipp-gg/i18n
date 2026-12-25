@@ -3294,6 +3294,7 @@
   "SUPPORT_MESSAGES_DO_ITEM_CODE": "En un ordenador, selecciona texto en el cuadro de mensaje para ponerlo en negrita, en cursiva, tachado o como código. También puedes escribir el código a mano: pon tres acentos graves (```) antes y después para enviarlo como un bloque con un botón para copiarlo, o un acento grave (`) a cada lado para algo corto, como el nombre de un archivo.",
   "SUPPORT_MESSAGES_DO_ITEM_GROUPS": "Crea un grupo y ponle nombre. Cualquier persona del grupo puede añadir a otras, y los admins pueden cambiarle el nombre, quitar a personas y hacer admins a otros miembros. Escribe @ para mencionar a alguien.",
   "SUPPORT_MESSAGES_DO_ITEM_MUTE": "Silencia un chat para que no cuente entre tus mensajes sin leer, o elimínalo de tu lista. En un grupo silenciado, seguirás viendo cuándo alguien te menciona o te responde.",
+  "SUPPORT_MESSAGES_DO_ITEM_LINK": "Comparte el enlace de tu chat para que otras personas puedan escribirte. Es snipp.chat/ seguido de tu nombre de usuario, por ejemplo snipp.chat/Snipp.",
   "SUPPORT_MESSAGES_WHO_HEADING": "Quién puede enviarte mensajes",
   "SUPPORT_MESSAGES_WHO_P1": "Tú eliges si todos, solo las personas a las que sigues o nadie puede iniciar un chat nuevo contigo. Los chats que ya tienes siguen abiertos.",
   "SUPPORT_MESSAGES_WHO_P2": "Si te escribe alguien a quien no sigues, el chat aparece primero en Solicitudes de mensajes. Puede enviarte un máximo de 3 mensajes hasta que aceptes, y no sabrá que los has visto.",

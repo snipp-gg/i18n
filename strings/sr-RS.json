@@ -3294,6 +3294,7 @@
   "SUPPORT_MESSAGES_DO_ITEM_CODE": "Na računaru izaberite tekst u polju za poruku da biste ga podebljali, stavili u kurziv, precrtali ili pretvorili u kod. Kod možete i sami da ukucate: stavite tri obrnuta apostrofa (```) pre i posle njega da biste ga poslali kao blok sa dugmetom za kopiranje, ili po jedan obrnuti apostrof (`) sa svake strane za nešto kratko, kao što je naziv fajla.",
   "SUPPORT_MESSAGES_DO_ITEM_GROUPS": "Kreirajte grupu i dajte joj naziv. Svi u grupi mogu da dodaju ljude, a admini mogu da je preimenuju, uklanjaju ljude i postavljaju druge članove za admine. Ukucajte @ da biste nekoga pomenuli.",
   "SUPPORT_MESSAGES_DO_ITEM_MUTE": "Isključite obaveštenja za čet da se ne bi računao u broj nepročitanih ili ga obrišite sa svoje liste. U grupi sa isključenim obaveštenjima i dalje ćete videti kada vas neko pomene ili vam odgovori.",
+  "SUPPORT_MESSAGES_DO_ITEM_LINK": "Podelite link svog četa da bi ljudi mogli da vam pišu. To je snipp.chat/ i iza toga vaše korisničko ime, na primer snipp.chat/Snipp.",
   "SUPPORT_MESSAGES_WHO_HEADING": "Ko može da vam piše",
   "SUPPORT_MESSAGES_WHO_P1": "Vi birate da li novi čet sa vama mogu da započnu svi, samo ljudi koje pratite ili niko. Četovi koje već imate ostaju otvoreni.",
   "SUPPORT_MESSAGES_WHO_P2": "Ako vam piše neko koga ne pratite, čet se prvo prikazuje u odeljku Zahtevi za poruke. Dok ne prihvatite zahtev, ta osoba može da pošalje najviše 3 poruke i neće znati da ste ih videli.",

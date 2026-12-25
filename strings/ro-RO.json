@@ -3294,6 +3294,7 @@
   "SUPPORT_MESSAGES_DO_ITEM_CODE": "Pe computer, selectează text în caseta de mesaj pentru a-l face aldin, cursiv, tăiat sau cod. Poți scrie codul și manual: pune trei semne backtick (```) înainte de el și după el pentru a-l trimite ca bloc cu un buton de copiere sau câte un semn backtick (`) de fiecare parte pentru ceva scurt, cum ar fi un nume de fișier.",
   "SUPPORT_MESSAGES_DO_ITEM_GROUPS": "Creează un grup și dă-i un nume. Oricine dintr-un grup poate adăuga persoane, iar adminii îi pot schimba numele, pot elimina persoane și pot seta alți membri ca admini. Scrie @ pentru a menționa pe cineva.",
   "SUPPORT_MESSAGES_DO_ITEM_MUTE": "Dezactivează sunetul unei conversații ca să nu mai fie inclusă în numărul de mesaje necitite sau șterge-o din lista ta. Într-un grup cu sunetul dezactivat, vei vedea în continuare când cineva te menționează sau îți răspunde.",
+  "SUPPORT_MESSAGES_DO_ITEM_LINK": "Distribuie linkul tău de chat pentru ca alții să îți poată trimite mesaje. Este snipp.chat/ urmat de numele tău de utilizator, de exemplu snipp.chat/Snipp.",
   "SUPPORT_MESSAGES_WHO_HEADING": "Cine îți poate trimite mesaje",
   "SUPPORT_MESSAGES_WHO_P1": "Tu alegi cine poate începe o conversație nouă cu tine: toată lumea, doar persoanele pe care le urmărești sau nimeni. Conversațiile pe care le ai deja rămân deschise.",
   "SUPPORT_MESSAGES_WHO_P2": "Dacă îți scrie cineva pe care nu îl urmărești, mesajul apare mai întâi în Solicitări de mesaje. Persoana respectivă poate trimite cel mult 3 mesaje până când accepți și nu va ști că le-ai văzut.",

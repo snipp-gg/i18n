@@ -3294,6 +3294,7 @@
   "SUPPORT_MESSAGES_DO_ITEM_CODE": "Di komputer, pilih teks di kotak pesan untuk membuatnya tebal, miring, dicoret, atau menjadi kode. Anda juga dapat mengetik kode sendiri: letakkan tiga backtick (```) sebelum dan sesudahnya untuk mengirimnya sebagai blok dengan tombol salin, atau satu backtick (`) di setiap sisi untuk teks singkat, seperti nama file.",
   "SUPPORT_MESSAGES_DO_ITEM_GROUPS": "Buat grup dan beri nama. Semua orang di grup dapat menambahkan orang, dan admin dapat mengganti nama grup, menghapus orang, serta menjadikan anggota lain admin. Ketik @ untuk menyebut seseorang.",
   "SUPPORT_MESSAGES_DO_ITEM_MUTE": "Bisukan obrolan agar tidak masuk hitungan pesan belum dibaca, atau hapus dari daftar Anda. Di grup yang dibisukan, Anda tetap akan melihat saat seseorang menyebut atau membalas Anda.",
+  "SUPPORT_MESSAGES_DO_ITEM_LINK": "Bagikan tautan obrolan Anda agar orang lain dapat mengirimi Anda pesan. Tautannya adalah snipp.chat/ diikuti nama pengguna Anda, misalnya snipp.chat/Snipp.",
   "SUPPORT_MESSAGES_WHO_HEADING": "Siapa yang dapat mengirimi Anda pesan",
   "SUPPORT_MESSAGES_WHO_P1": "Anda memilih apakah semua orang, hanya orang yang Anda ikuti, atau tidak seorang pun dapat memulai obrolan baru dengan Anda. Obrolan yang sudah ada tetap terbuka.",
   "SUPPORT_MESSAGES_WHO_P2": "Jika seseorang yang tidak Anda ikuti mengirimi Anda pesan, pesan itu akan muncul di Permintaan pesan terlebih dahulu. Mereka dapat mengirim hingga 3 pesan sampai Anda menerimanya, dan mereka tidak akan tahu Anda telah melihatnya.",

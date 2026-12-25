@@ -3294,6 +3294,7 @@
   "SUPPORT_MESSAGES_DO_ITEM_CODE": "Na počítači označte text v poli pro zprávu a nastavte mu tučné písmo, kurzívu, přeškrtnutí nebo formát kódu. Kód můžete zapsat i ručně: vložte před něj i za něj tři zpětné apostrofy (```) a odešle se jako blok s tlačítkem pro kopírování, nebo u něčeho krátkého, třeba názvu souboru, použijte jeden zpětný apostrof (`) z každé strany.",
   "SUPPORT_MESSAGES_DO_ITEM_GROUPS": "Vytvořte skupinu a pojmenujte ji. Přidávat lidi může každý ve skupině a správci ji mohou přejmenovat, odebírat lidi a nastavit další členy jako správce. Pokud chcete někoho zmínit, napište @.",
   "SUPPORT_MESSAGES_DO_ITEM_MUTE": "Ztlumte chat, aby se nezapočítával do nepřečtených zpráv, nebo ho smažte ze svého seznamu. Ve ztlumené skupině stále uvidíte, když vás někdo zmíní nebo vám odpoví.",
+  "SUPPORT_MESSAGES_DO_ITEM_LINK": "Sdílejte odkaz na svůj chat, aby vám lidé mohli psát. Je to snipp.chat/ a za ním vaše uživatelské jméno, například snipp.chat/Snipp.",
   "SUPPORT_MESSAGES_WHO_HEADING": "Kdo vám může psát",
   "SUPPORT_MESSAGES_WHO_P1": "Sami si vyberete, jestli s vámi může zahájit nový chat každý, jen lidé, které sledujete, nebo nikdo. Chaty, které už máte, zůstanou otevřené.",
   "SUPPORT_MESSAGES_WHO_P2": "Když vám napíše někdo, koho nesledujete, zobrazí se chat nejdřív v části „Žádosti o zprávy“. Dokud žádost nepřijmete, může vám poslat nejvýše 3 zprávy a nedozví se, že jste je viděli.",

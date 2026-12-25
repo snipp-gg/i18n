@@ -3294,6 +3294,7 @@
   "SUPPORT_MESSAGES_DO_ITEM_CODE": "On a computer, select text in the message box to make it bold, italic, crossed out, or code. You can also type code yourself: put three backticks (```) before and after it to send it as a block with a copy button, or one backtick (`) on each side for something short, like a file name.",
   "SUPPORT_MESSAGES_DO_ITEM_GROUPS": "Create a group and pick a name for it. Everyone in it can add people, and admins can rename it, remove people, and make others admins too. Type @ to mention someone.",
   "SUPPORT_MESSAGES_DO_ITEM_MUTE": "Mute a chat to keep it out of your unread count, or delete it to clear it from your list. In a muted group, you'll still see when someone mentions you or replies to you.",
+  "SUPPORT_MESSAGES_DO_ITEM_LINK": "Share your chat link so people can message you. It's snipp.chat/ followed by your username, like snipp.chat/Snipp.",
   "SUPPORT_MESSAGES_WHO_HEADING": "Who can message you",
   "SUPPORT_MESSAGES_WHO_P1": "You choose whether everyone, only people you follow, or nobody can start a new chat with you. Chats you already have stay open.",
   "SUPPORT_MESSAGES_WHO_P2": "If someone you don't follow messages you, it shows up under Message requests first. They can send up to 3 messages before you accept, and they can't tell whether you've seen them.",

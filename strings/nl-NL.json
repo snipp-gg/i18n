@@ -3294,6 +3294,7 @@
   "SUPPORT_MESSAGES_DO_ITEM_CODE": "Selecteer op een computer tekst in het berichtvak om die vet, cursief, doorgehaald of als code weer te geven. Je kunt code ook zelf typen: zet er drie backticks (```) voor en achter om die te versturen als blok met een kopieerknop, of één backtick (`) aan elke kant voor iets korts, zoals een bestandsnaam.",
   "SUPPORT_MESSAGES_DO_ITEM_GROUPS": "Maak een groep aan en geef die een naam. Iedereen in een groep kan mensen toevoegen, en beheerders kunnen de naam wijzigen, mensen verwijderen en andere leden beheerder maken. Typ @ om iemand te vermelden.",
   "SUPPORT_MESSAGES_DO_ITEM_MUTE": "Demp een chat zodat die niet meetelt bij je ongelezen berichten, of verwijder de chat uit je lijst. In een gedempte groep zie je nog steeds wanneer iemand je vermeldt of je antwoordt.",
+  "SUPPORT_MESSAGES_DO_ITEM_LINK": "Deel je chatlink zodat mensen je berichten kunnen sturen. Het is snipp.chat/ gevolgd door je gebruikersnaam, bijvoorbeeld snipp.chat/Snipp.",
   "SUPPORT_MESSAGES_WHO_HEADING": "Wie jou berichten kan sturen",
   "SUPPORT_MESSAGES_WHO_P1": "Je kiest of iedereen, alleen mensen die je volgt of niemand een nieuwe chat met je kan starten. Chats die je al hebt, blijven open.",
   "SUPPORT_MESSAGES_WHO_P2": "Als iemand die je niet volgt je een bericht stuurt, verschijnt dat eerst onder Berichtverzoeken. Diegene kan maximaal 3 berichten sturen totdat je accepteert en weet niet dat je ze hebt gezien.",

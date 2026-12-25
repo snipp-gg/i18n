@@ -3294,6 +3294,7 @@
   "SUPPORT_MESSAGES_DO_ITEM_CODE": "Na komputerze zaznacz tekst w polu wiadomości, aby go pogrubić, pochylić, przekreślić lub zapisać jako kod. Kod możesz też wpisać samodzielnie: wstaw trzy odwrócone apostrofy (```) przed nim i po nim, aby wysłać go jako blok z przyciskiem kopiowania, lub po jednym odwróconym apostrofie (`) z każdej strony w przypadku czegoś krótkiego, np. nazwy pliku.",
   "SUPPORT_MESSAGES_DO_ITEM_GROUPS": "Utwórz grupę i nadaj jej nazwę. Każdy w grupie może dodawać osoby, a admini mogą zmieniać jej nazwę, usuwać osoby i nadawać innym członkom rolę admina. Wpisz @, aby o kimś wspomnieć.",
   "SUPPORT_MESSAGES_DO_ITEM_MUTE": "Wycisz czat, aby nie był wliczany do liczby nieprzeczytanych, lub usuń go ze swojej listy. W wyciszonej grupie nadal zobaczysz, gdy ktoś o Tobie wspomni lub Ci odpowie.",
+  "SUPPORT_MESSAGES_DO_ITEM_LINK": "Udostępnij link do swojego czatu, aby inni mogli do Ciebie pisać. To snipp.chat/ i Twoja nazwa użytkownika, na przykład snipp.chat/Snipp.",
   "SUPPORT_MESSAGES_WHO_HEADING": "Kto może do Ciebie pisać",
   "SUPPORT_MESSAGES_WHO_P1": "Wybierasz, kto może rozpocząć z Tobą nowy czat: wszyscy, tylko osoby, które obserwujesz, lub nikt. Czaty, które już masz, pozostają otwarte.",
   "SUPPORT_MESSAGES_WHO_P2": "Jeśli napisze do Ciebie ktoś, kogo nie obserwujesz, wiadomość pojawi się najpierw w sekcji Prośby o wiadomość. Dopóki nie zaakceptujesz prośby, ta osoba może wysłać maksymalnie 3 wiadomości i nie dowie się, że zostały wyświetlone.",

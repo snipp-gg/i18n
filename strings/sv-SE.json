@@ -3294,6 +3294,7 @@
   "SUPPORT_MESSAGES_DO_ITEM_CODE": "På en dator kan du markera text i meddelanderutan för att göra den fet, kursiv, genomstruken eller till kod. Du kan också skriva kod själv: skriv tre backticks (```) före och efter koden för att skicka den som ett block med en kopieringsknapp, eller en backtick (`) på varje sida för något kort, som ett filnamn.",
   "SUPPORT_MESSAGES_DO_ITEM_GROUPS": "Skapa en grupp och ge den ett namn. Alla i en grupp kan lägga till personer, och admins kan byta namn på den, ta bort personer och göra andra medlemmar till admins. Skriv @ för att nämna någon.",
   "SUPPORT_MESSAGES_DO_ITEM_MUTE": "Stäng av aviseringar för en chatt så att den inte räknas med bland dina olästa, eller radera den från din lista. I en grupp med avstängda aviseringar ser du fortfarande när någon nämner dig eller svarar dig.",
+  "SUPPORT_MESSAGES_DO_ITEM_LINK": "Dela din chattlänk så att andra kan skriva till dig. Den är snipp.chat/ följt av ditt användarnamn, till exempel snipp.chat/Snipp.",
   "SUPPORT_MESSAGES_WHO_HEADING": "Vem som kan skriva till dig",
   "SUPPORT_MESSAGES_WHO_P1": "Du väljer om alla, bara personer du följer eller ingen kan starta en ny chatt med dig. Chattar du redan har förblir öppna.",
   "SUPPORT_MESSAGES_WHO_P2": "Om någon du inte följer skriver till dig visas det först under Meddelandeförfrågningar. Personen kan skicka upp till 3 meddelanden tills du accepterar och får inte veta att du har sett dem.",

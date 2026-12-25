@@ -3294,6 +3294,7 @@
   "SUPPORT_MESSAGES_DO_ITEM_CODE": "Trên máy tính, hãy chọn văn bản trong ô nhập tin nhắn để in đậm, in nghiêng, gạch ngang hoặc chuyển thành mã. Bạn cũng có thể tự nhập mã: đặt ba dấu backtick (```) trước và sau đoạn mã để gửi dưới dạng khối có nút sao chép, hoặc một dấu backtick (`) ở mỗi bên với nội dung ngắn, như tên tệp.",
   "SUPPORT_MESSAGES_DO_ITEM_GROUPS": "Tạo nhóm và đặt tên cho nhóm. Mọi người trong nhóm đều có thể thêm người, còn quản trị viên có thể đổi tên nhóm, gỡ người khỏi nhóm và đặt thành viên khác làm quản trị viên. Nhập @ để nhắc đến ai đó.",
   "SUPPORT_MESSAGES_DO_ITEM_MUTE": "Tắt thông báo của một cuộc trò chuyện để không tính vào số tin chưa đọc, hoặc xóa cuộc trò chuyện đó khỏi danh sách của bạn. Trong nhóm đã tắt thông báo, bạn vẫn sẽ thấy khi có người nhắc đến bạn hoặc trả lời bạn.",
+  "SUPPORT_MESSAGES_DO_ITEM_LINK": "Chia sẻ liên kết trò chuyện của bạn để mọi người có thể nhắn tin cho bạn. Đó là snipp.chat/ và theo sau là tên người dùng của bạn, ví dụ snipp.chat/Snipp.",
   "SUPPORT_MESSAGES_WHO_HEADING": "Ai có thể nhắn tin cho bạn",
   "SUPPORT_MESSAGES_WHO_P1": "Bạn chọn ai có thể bắt đầu cuộc trò chuyện mới với bạn: mọi người, chỉ những người bạn theo dõi, hoặc không ai. Những cuộc trò chuyện bạn đang có vẫn mở.",
   "SUPPORT_MESSAGES_WHO_P2": "Nếu người bạn không theo dõi nhắn tin cho bạn, tin nhắn sẽ hiện trong mục Yêu cầu nhắn tin trước. Họ có thể gửi tối đa 3 tin nhắn cho đến khi bạn chấp nhận và sẽ không biết bạn đã xem.",

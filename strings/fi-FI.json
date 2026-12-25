@@ -3294,6 +3294,7 @@
   "SUPPORT_MESSAGES_DO_ITEM_CODE": "Valitse tietokoneella tekstiä viestikentässä, niin voit lihavoida, kursivoida tai yliviivata sen tai muotoilla sen koodiksi. Voit myös kirjoittaa koodin itse: lisää sen eteen ja perään kolme gravis-merkkiä (```), niin se lähetetään lohkona, jossa on kopiointipainike. Lyhyessä tekstissä, kuten tiedostonimessä, riittää yksi gravis-merkki (`) kummallakin puolella.",
   "SUPPORT_MESSAGES_DO_ITEM_GROUPS": "Luo ryhmä ja anna sille nimi. Kaikki ryhmän jäsenet voivat lisätä henkilöitä, ja ylläpitäjät voivat vaihtaa ryhmän nimen, poistaa henkilöitä ja tehdä muista jäsenistä ylläpitäjiä. Mainitse joku kirjoittamalla @.",
   "SUPPORT_MESSAGES_DO_ITEM_MUTE": "Mykistä keskustelu, jotta se ei näy lukemattomien määrässä, tai poista se luettelostasi. Mykistetyssä ryhmässä näet silti, kun joku mainitsee sinut tai vastaa sinulle.",
+  "SUPPORT_MESSAGES_DO_ITEM_LINK": "Jaa keskustelulinkkisi, niin ihmiset voivat lähettää sinulle viestejä. Se on snipp.chat/ ja sen perässä käyttäjänimesi, esimerkiksi snipp.chat/Snipp.",
   "SUPPORT_MESSAGES_WHO_HEADING": "Kuka voi lähettää sinulle viestejä",
   "SUPPORT_MESSAGES_WHO_P1": "Sinä päätät, voivatko uuden keskustelun kanssasi aloittaa kaikki, vain ihmiset, joita seuraat, vai ei kukaan. Nykyiset keskustelusi pysyvät avoinna.",
   "SUPPORT_MESSAGES_WHO_P2": "Jos joku, jota et seuraa, lähettää sinulle viestin, se näkyy ensin kohdassa Viestipyynnöt. Hän voi lähettää enintään 3 viestiä, ennen kuin hyväksyt pyynnön, eikä hän tiedä sinun nähneen niitä.",
