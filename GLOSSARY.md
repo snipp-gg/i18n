@@ -981,3 +981,39 @@ Source of truth is `Website/utils/i18n/strings/<locale>.json`; `i18n/strings/` m
 | uk-UA | Ключі доступу |
 | vi-VN | Khóa truy cập |
 | zh-CN | 通行密钥 |
+
+## Guest
+
+`COMMON_GUEST` = "Guest" (the author shown on a post uploaded without an account)
+
+| Locale | Value |
+| --- | --- |
+| bg-BG | Гост |
+| cs-CZ | Host |
+| de-DE | Gast |
+| el-GR | Επισκέπτης |
+| es-ES | Invitado |
+| fi-FI | Vieras |
+| fil-PH | Bisita |
+| fr-FR | Invité |
+| hi-IN | गेस्ट |
+| hr-HR | Gost |
+| id-ID | Tamu |
+| it-IT | Ospite |
+| ja-JP | ゲスト |
+| ko-KR | 게스트 |
+| nb-NO | Gjest |
+| nl-NL | Gast |
+| pl-PL | Gość |
+| pt-BR | Visitante |
+| pt-PT | Visitante |
+| ro-RO | Vizitator |
+| ru-RU | Гость |
+| sk-SK | Hosť |
+| sr-RS | Gost |
+| sv-SE | Gäst |
+| th-TH | ผู้เยี่ยมชม |
+| tr-TR | Misafir |
+| uk-UA | Гість |
+| vi-VN | Khách |
+| zh-CN | 访客 |
