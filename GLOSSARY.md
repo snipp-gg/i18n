@@ -945,3 +945,39 @@ Source of truth is `Website/utils/i18n/strings/<locale>.json`; `i18n/strings/` m
 | uk-UA | Піти з ефіру |
 | vi-VN | Chuyển sang ngoại tuyến |
 | zh-CN | 下播 |
+
+## Passkeys
+
+`SETTINGS_PASSKEYS_HEADING` = "Passkeys"
+
+| Locale | Value |
+| --- | --- |
+| bg-BG | Ключове за достъп |
+| cs-CZ | Přístupové klíče |
+| de-DE | Passkeys |
+| el-GR | Κλειδιά πρόσβασης |
+| es-ES | Llaves de acceso |
+| fi-FI | Pääsyavaimet |
+| fil-PH | Mga passkey |
+| fr-FR | Clés d'accès |
+| hi-IN | पासकी |
+| hr-HR | Pristupni ključevi |
+| id-ID | Kunci sandi |
+| it-IT | Passkey |
+| ja-JP | パスキー |
+| ko-KR | 패스키 |
+| nb-NO | Passnøkler |
+| nl-NL | Toegangssleutels |
+| pl-PL | Klucze dostępu |
+| pt-BR | Chaves de acesso |
+| pt-PT | Chaves de acesso |
+| ro-RO | Chei de acces |
+| ru-RU | Ключи доступа |
+| sk-SK | Prístupové kľúče |
+| sr-RS | Pristupni ključevi |
+| sv-SE | Nycklar |
+| th-TH | พาสคีย์ |
+| tr-TR | Geçiş anahtarları |
+| uk-UA | Ключі доступу |
+| vi-VN | Khóa truy cập |
+| zh-CN | 通行密钥 |
