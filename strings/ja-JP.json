@@ -1909,7 +1909,7 @@
   "MESSAGES_TYPING": "{name}さんが入力中",
   "MESSAGES_TYPING_MANY": "複数の人が入力中",
   "MESSAGES_UPLOADING": "アップロード中 {percent}%",
-  "MESSAGES_POST_GONE": "この投稿は表示できなくなりました。",
+  "MESSAGES_POST_GONE": "投稿を表示できません",
   "MESSAGES_ATTACH": "投稿またはファイルを追加",
   "MESSAGES_ATTACH_GALLERY": "ギャラリーから選択",
   "MESSAGES_ATTACH_UPLOAD": "ファイルをアップロード",

@@ -1909,7 +1909,7 @@
   "MESSAGES_TYPING": "{name} yazıyor",
   "MESSAGES_TYPING_MANY": "Birkaç kişi yazıyor",
   "MESSAGES_UPLOADING": "Yükleniyor %{percent}",
-  "MESSAGES_POST_GONE": "Bu gönderi artık kullanılamıyor.",
+  "MESSAGES_POST_GONE": "Gönderi kullanılamıyor",
   "MESSAGES_ATTACH": "Gönderi veya dosya ekle",
   "MESSAGES_ATTACH_GALLERY": "Galeriden",
   "MESSAGES_ATTACH_UPLOAD": "Dosya yükle",

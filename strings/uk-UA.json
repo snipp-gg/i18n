@@ -1909,7 +1909,7 @@
   "MESSAGES_TYPING": "{name} пише",
   "MESSAGES_TYPING_MANY": "Кілька людей пишуть",
   "MESSAGES_UPLOADING": "Завантаження {percent}%",
-  "MESSAGES_POST_GONE": "Цей допис більше недоступний.",
+  "MESSAGES_POST_GONE": "Допис недоступний",
   "MESSAGES_ATTACH": "Додати допис або файл",
   "MESSAGES_ATTACH_GALLERY": "З галереї",
   "MESSAGES_ATTACH_UPLOAD": "Завантажити файл",

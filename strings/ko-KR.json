@@ -1909,7 +1909,7 @@
   "MESSAGES_TYPING": "{name}님이 입력 중",
   "MESSAGES_TYPING_MANY": "여러 명이 입력 중",
   "MESSAGES_UPLOADING": "업로드 중 {percent}%",
-  "MESSAGES_POST_GONE": "이 게시물은 더 이상 볼 수 없습니다.",
+  "MESSAGES_POST_GONE": "볼 수 없는 게시물입니다",
   "MESSAGES_ATTACH": "게시물 또는 파일 추가",
   "MESSAGES_ATTACH_GALLERY": "갤러리에서 선택",
   "MESSAGES_ATTACH_UPLOAD": "파일 업로드",

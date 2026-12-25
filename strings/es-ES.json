@@ -1909,7 +1909,7 @@
   "MESSAGES_TYPING": "{name} está escribiendo",
   "MESSAGES_TYPING_MANY": "Varias personas están escribiendo",
   "MESSAGES_UPLOADING": "Subiendo {percent}%",
-  "MESSAGES_POST_GONE": "Esta publicación ya no está disponible.",
+  "MESSAGES_POST_GONE": "Publicación no disponible",
   "MESSAGES_ATTACH": "Añadir una publicación o un archivo",
   "MESSAGES_ATTACH_GALLERY": "Desde la galería",
   "MESSAGES_ATTACH_UPLOAD": "Subir un archivo",

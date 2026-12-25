@@ -1909,7 +1909,7 @@
   "MESSAGES_TYPING": "{name} piše",
   "MESSAGES_TYPING_MANY": "Nekoliko osoba piše",
   "MESSAGES_UPLOADING": "Prijenos {percent}%",
-  "MESSAGES_POST_GONE": "Ova objava više nije dostupna.",
+  "MESSAGES_POST_GONE": "Objava nedostupna",
   "MESSAGES_ATTACH": "Dodaj objavu ili datoteku",
   "MESSAGES_ATTACH_GALLERY": "Iz galerije",
   "MESSAGES_ATTACH_UPLOAD": "Prenesi datoteku",

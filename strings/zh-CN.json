@@ -1909,7 +1909,7 @@
   "MESSAGES_TYPING": "{name} 正在输入",
   "MESSAGES_TYPING_MANY": "多人正在输入",
   "MESSAGES_UPLOADING": "正在上传 {percent}%",
-  "MESSAGES_POST_GONE": "此帖子已不再可用。",
+  "MESSAGES_POST_GONE": "帖子不可用",
   "MESSAGES_ATTACH": "添加帖子或文件",
   "MESSAGES_ATTACH_GALLERY": "从画廊选择",
   "MESSAGES_ATTACH_UPLOAD": "上传文件",

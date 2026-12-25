@@ -1909,7 +1909,7 @@
   "MESSAGES_TYPING": "{name} kirjoittaa",
   "MESSAGES_TYPING_MANY": "Useat ihmiset kirjoittavat",
   "MESSAGES_UPLOADING": "Ladataan {percent} %",
-  "MESSAGES_POST_GONE": "Tämä julkaisu ei ole enää saatavilla.",
+  "MESSAGES_POST_GONE": "Julkaisu ei saatavilla",
   "MESSAGES_ATTACH": "Lisää julkaisu tai tiedosto",
   "MESSAGES_ATTACH_GALLERY": "Galleriasta",
   "MESSAGES_ATTACH_UPLOAD": "Lataa tiedosto",

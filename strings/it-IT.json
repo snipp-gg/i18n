@@ -1909,7 +1909,7 @@
   "MESSAGES_TYPING": "{name} sta scrivendo",
   "MESSAGES_TYPING_MANY": "Più persone stanno scrivendo",
   "MESSAGES_UPLOADING": "Caricamento {percent}%",
-  "MESSAGES_POST_GONE": "Questo post non è più disponibile.",
+  "MESSAGES_POST_GONE": "Post non disponibile",
   "MESSAGES_ATTACH": "Aggiungi un post o un file",
   "MESSAGES_ATTACH_GALLERY": "Dalla galleria",
   "MESSAGES_ATTACH_UPLOAD": "Carica un file",

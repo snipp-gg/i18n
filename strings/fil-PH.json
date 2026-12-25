@@ -1909,7 +1909,7 @@
   "MESSAGES_TYPING": "Nagta-type si {name}",
   "MESSAGES_TYPING_MANY": "Ilang tao ang nagta-type",
   "MESSAGES_UPLOADING": "Ina-upload {percent}%",
-  "MESSAGES_POST_GONE": "Hindi na available ang post na ito.",
+  "MESSAGES_POST_GONE": "Hindi available ang post",
   "MESSAGES_ATTACH": "Magdagdag ng post o file",
   "MESSAGES_ATTACH_GALLERY": "Mula sa galerya",
   "MESSAGES_ATTACH_UPLOAD": "Mag-upload ng file",

@@ -1909,7 +1909,7 @@
   "MESSAGES_TYPING": "{name} écrit",
   "MESSAGES_TYPING_MANY": "Plusieurs personnes écrivent",
   "MESSAGES_UPLOADING": "Envoi : {percent}%",
-  "MESSAGES_POST_GONE": "Ce post n'est plus disponible.",
+  "MESSAGES_POST_GONE": "Post indisponible",
   "MESSAGES_ATTACH": "Ajouter un post ou un fichier",
   "MESSAGES_ATTACH_GALLERY": "Depuis la galerie",
   "MESSAGES_ATTACH_UPLOAD": "Envoyer un fichier",

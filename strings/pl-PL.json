@@ -1909,7 +1909,7 @@
   "MESSAGES_TYPING": "{name} pisze",
   "MESSAGES_TYPING_MANY": "Kilka osób pisze",
   "MESSAGES_UPLOADING": "Przesyłanie {percent}%",
-  "MESSAGES_POST_GONE": "Ten post nie jest już dostępny.",
+  "MESSAGES_POST_GONE": "Post niedostępny",
   "MESSAGES_ATTACH": "Dodaj post lub plik",
   "MESSAGES_ATTACH_GALLERY": "Z galerii",
   "MESSAGES_ATTACH_UPLOAD": "Prześlij plik",

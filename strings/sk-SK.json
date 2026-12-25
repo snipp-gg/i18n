@@ -1909,7 +1909,7 @@
   "MESSAGES_TYPING": "{name} píše",
   "MESSAGES_TYPING_MANY": "Píše viacero ľudí",
   "MESSAGES_UPLOADING": "Nahráva sa {percent} %",
-  "MESSAGES_POST_GONE": "Tento príspevok už nie je dostupný.",
+  "MESSAGES_POST_GONE": "Príspevok nedostupný",
   "MESSAGES_ATTACH": "Pridať príspevok alebo súbor",
   "MESSAGES_ATTACH_GALLERY": "Z galérie",
   "MESSAGES_ATTACH_UPLOAD": "Nahrať súbor",
