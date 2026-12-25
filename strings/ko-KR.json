@@ -1867,6 +1867,7 @@
   "MESSAGES_PREVIEW_OWN": "나: {text}",
   "MESSAGES_PREVIEW_AUTHOR": "{name}: {text}",
   "MESSAGES_PREVIEW_POST": "게시물을 공유했습니다",
+  "MESSAGES_MENTIONED": "누군가 회원님을 언급했거나 회원님에게 답장했습니다",
   "MESSAGES_GROUP_FALLBACK": "그룹 채팅",
   "MESSAGES_NEW_CHAT_HINT": "메시지를 보낼 사람을 검색하세요. 두 명 이상 선택하면 그룹을 만들 수 있습니다.",
   "MESSAGES_RECENT": "최근",

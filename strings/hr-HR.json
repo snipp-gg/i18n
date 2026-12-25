@@ -1867,6 +1867,7 @@
   "MESSAGES_PREVIEW_OWN": "Ti: {text}",
   "MESSAGES_PREVIEW_AUTHOR": "{name}: {text}",
   "MESSAGES_PREVIEW_POST": "Podijeljena objava",
+  "MESSAGES_MENTIONED": "Netko te je spomenuo ili ti je odgovorio",
   "MESSAGES_GROUP_FALLBACK": "Grupni razgovor",
   "MESSAGES_NEW_CHAT_HINT": "Potraži osobu kojoj želiš poslati poruku. Odaberi dvije ili više osoba za izradu grupe.",
   "MESSAGES_RECENT": "Nedavno",

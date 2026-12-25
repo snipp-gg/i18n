@@ -1867,6 +1867,7 @@
   "MESSAGES_PREVIEW_OWN": "Εσείς: {text}",
   "MESSAGES_PREVIEW_AUTHOR": "{name}: {text}",
   "MESSAGES_PREVIEW_POST": "Κοινοποίηση ανάρτησης",
+  "MESSAGES_MENTIONED": "Κάποιος σας ανέφερε ή σας απάντησε",
   "MESSAGES_GROUP_FALLBACK": "Ομαδική συνομιλία",
   "MESSAGES_NEW_CHAT_HINT": "Αναζητήστε σε ποιον θέλετε να στείλετε μήνυμα. Επιλέξτε δύο ή περισσότερα άτομα για να δημιουργήσετε ομάδα.",
   "MESSAGES_RECENT": "Πρόσφατα",

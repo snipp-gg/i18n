@@ -1867,6 +1867,7 @@
   "MESSAGES_PREVIEW_OWN": "Jij: {text}",
   "MESSAGES_PREVIEW_AUTHOR": "{name}: {text}",
   "MESSAGES_PREVIEW_POST": "Post gedeeld",
+  "MESSAGES_MENTIONED": "Iemand heeft je vermeld of je geantwoord",
   "MESSAGES_GROUP_FALLBACK": "Groepschat",
   "MESSAGES_NEW_CHAT_HINT": "Zoek iemand om een bericht te sturen. Kies twee of meer mensen om een groep aan te maken.",
   "MESSAGES_RECENT": "Recent",

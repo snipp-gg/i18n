@@ -1867,6 +1867,7 @@
   "MESSAGES_PREVIEW_OWN": "Вие: {text}",
   "MESSAGES_PREVIEW_AUTHOR": "{name}: {text}",
   "MESSAGES_PREVIEW_POST": "Споделена публикация",
+  "MESSAGES_MENTIONED": "Някой ви спомена или ви отговори",
   "MESSAGES_GROUP_FALLBACK": "Групов чат",
   "MESSAGES_NEW_CHAT_HINT": "Потърсете човек, на когото да пишете. Изберете двама или повече души, за да създадете група.",
   "MESSAGES_RECENT": "Скорошни",

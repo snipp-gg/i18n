@@ -1867,6 +1867,7 @@
   "MESSAGES_PREVIEW_OWN": "Anda: {text}",
   "MESSAGES_PREVIEW_AUTHOR": "{name}: {text}",
   "MESSAGES_PREVIEW_POST": "Membagikan postingan",
+  "MESSAGES_MENTIONED": "Seseorang menyebut atau membalas Anda",
   "MESSAGES_GROUP_FALLBACK": "Obrolan grup",
   "MESSAGES_NEW_CHAT_HINT": "Cari orang untuk dikirimi pesan. Pilih dua orang atau lebih untuk membuat grup.",
   "MESSAGES_RECENT": "Terbaru",

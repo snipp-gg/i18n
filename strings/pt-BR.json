@@ -1867,6 +1867,7 @@
   "MESSAGES_PREVIEW_OWN": "Você: {text}",
   "MESSAGES_PREVIEW_AUTHOR": "{name}: {text}",
   "MESSAGES_PREVIEW_POST": "Publicação compartilhada",
+  "MESSAGES_MENTIONED": "Alguém mencionou você ou respondeu a você",
   "MESSAGES_GROUP_FALLBACK": "Chat em grupo",
   "MESSAGES_NEW_CHAT_HINT": "Pesquise alguém para enviar uma mensagem. Escolha duas ou mais pessoas para criar um grupo.",
   "MESSAGES_RECENT": "Recentes",

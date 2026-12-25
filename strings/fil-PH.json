@@ -1867,6 +1867,7 @@
   "MESSAGES_PREVIEW_OWN": "Ikaw: {text}",
   "MESSAGES_PREVIEW_AUTHOR": "{name}: {text}",
   "MESSAGES_PREVIEW_POST": "Nagbahagi ng post",
+  "MESSAGES_MENTIONED": "May nag-mention o tumugon sa iyo",
   "MESSAGES_GROUP_FALLBACK": "Group chat",
   "MESSAGES_NEW_CHAT_HINT": "Maghanap ng taong ime-message. Pumili ng dalawa o higit pang tao para gumawa ng group.",
   "MESSAGES_RECENT": "Kamakailan",

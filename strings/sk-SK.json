@@ -1867,6 +1867,7 @@
   "MESSAGES_PREVIEW_OWN": "Ty: {text}",
   "MESSAGES_PREVIEW_AUTHOR": "{name}: {text}",
   "MESSAGES_PREVIEW_POST": "Zdieľaný príspevok",
+  "MESSAGES_MENTIONED": "Niekto ťa spomenul alebo ti odpovedal",
   "MESSAGES_GROUP_FALLBACK": "Skupinový chat",
   "MESSAGES_NEW_CHAT_HINT": "Nájdi niekoho, komu chceš napísať. Ak chceš vytvoriť skupinu, vyber dvoch alebo viacerých ľudí.",
   "MESSAGES_RECENT": "Nedávne",

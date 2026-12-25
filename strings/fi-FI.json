@@ -1867,6 +1867,7 @@
   "MESSAGES_PREVIEW_OWN": "Sinä: {text}",
   "MESSAGES_PREVIEW_AUTHOR": "{name}: {text}",
   "MESSAGES_PREVIEW_POST": "Jaettu julkaisu",
+  "MESSAGES_MENTIONED": "Joku mainitsi sinut tai vastasi sinulle",
   "MESSAGES_GROUP_FALLBACK": "Ryhmäkeskustelu",
   "MESSAGES_NEW_CHAT_HINT": "Hae henkilö, jolle haluat lähettää viestin. Luo ryhmä valitsemalla vähintään kaksi henkilöä.",
   "MESSAGES_RECENT": "Viimeisimmät",

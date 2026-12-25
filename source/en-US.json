@@ -1867,6 +1867,7 @@
   "MESSAGES_PREVIEW_OWN": "You: {text}",
   "MESSAGES_PREVIEW_AUTHOR": "{name}: {text}",
   "MESSAGES_PREVIEW_POST": "Shared a post",
+  "MESSAGES_MENTIONED": "Someone mentioned or replied to you",
   "MESSAGES_GROUP_FALLBACK": "Group chat",
   "MESSAGES_NEW_CHAT_HINT": "Search for someone to message. Pick two or more people to create a group.",
   "MESSAGES_RECENT": "Recent",

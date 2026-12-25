@@ -1867,6 +1867,7 @@
   "MESSAGES_PREVIEW_OWN": "Tu: {text}",
   "MESSAGES_PREVIEW_AUTHOR": "{name}: {text}",
   "MESSAGES_PREVIEW_POST": "Post condiviso",
+  "MESSAGES_MENTIONED": "Qualcuno ti ha menzionato o ti ha risposto",
   "MESSAGES_GROUP_FALLBACK": "Chat di gruppo",
   "MESSAGES_NEW_CHAT_HINT": "Cerca qualcuno a cui scrivere. Scegli due o più persone per creare un gruppo.",
   "MESSAGES_RECENT": "Recenti",

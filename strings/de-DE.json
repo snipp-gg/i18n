@@ -1867,6 +1867,7 @@
   "MESSAGES_PREVIEW_OWN": "Du: {text}",
   "MESSAGES_PREVIEW_AUTHOR": "{name}: {text}",
   "MESSAGES_PREVIEW_POST": "Beitrag geteilt",
+  "MESSAGES_MENTIONED": "Jemand hat dich erwähnt oder dir geantwortet",
   "MESSAGES_GROUP_FALLBACK": "Gruppenchat",
   "MESSAGES_NEW_CHAT_HINT": "Suche nach jemandem, dem du schreiben möchtest. Wähle zwei oder mehr Personen aus, um eine Gruppe zu erstellen.",
   "MESSAGES_RECENT": "Zuletzt",

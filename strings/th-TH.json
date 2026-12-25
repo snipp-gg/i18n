@@ -1867,6 +1867,7 @@
   "MESSAGES_PREVIEW_OWN": "คุณ: {text}",
   "MESSAGES_PREVIEW_AUTHOR": "{name}: {text}",
   "MESSAGES_PREVIEW_POST": "แชร์โพสต์",
+  "MESSAGES_MENTIONED": "มีคนกล่าวถึงคุณหรือตอบกลับคุณ",
   "MESSAGES_GROUP_FALLBACK": "แชทกลุ่ม",
   "MESSAGES_NEW_CHAT_HINT": "ค้นหาคนที่คุณต้องการส่งข้อความหา เลือกสองคนขึ้นไปเพื่อสร้างกลุ่ม",
   "MESSAGES_RECENT": "ล่าสุด",

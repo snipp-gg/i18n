@@ -1867,6 +1867,7 @@
   "MESSAGES_PREVIEW_OWN": "आप: {text}",
   "MESSAGES_PREVIEW_AUTHOR": "{name}: {text}",
   "MESSAGES_PREVIEW_POST": "एक पोस्ट शेयर की",
+  "MESSAGES_MENTIONED": "किसी ने आपको मेंशन किया या जवाब दिया",
   "MESSAGES_GROUP_FALLBACK": "ग्रुप चैट",
   "MESSAGES_NEW_CHAT_HINT": "मैसेज करने के लिए किसी को खोजें। ग्रुप बनाने के लिए दो या ज़्यादा लोग चुनें।",
   "MESSAGES_RECENT": "हाल ही के",

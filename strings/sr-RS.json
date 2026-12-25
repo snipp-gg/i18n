@@ -1867,6 +1867,7 @@
   "MESSAGES_PREVIEW_OWN": "Vi: {text}",
   "MESSAGES_PREVIEW_AUTHOR": "{name}: {text}",
   "MESSAGES_PREVIEW_POST": "Podeljena objava",
+  "MESSAGES_MENTIONED": "Neko vas je pomenuo ili vam je odgovorio",
   "MESSAGES_GROUP_FALLBACK": "Grupni čet",
   "MESSAGES_NEW_CHAT_HINT": "Pronađite kome želite da pišete. Izaberite dvoje ili više ljudi da kreirate grupu.",
   "MESSAGES_RECENT": "Nedavno",

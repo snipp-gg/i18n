@@ -1867,6 +1867,7 @@
   "MESSAGES_PREVIEW_OWN": "Вы: {text}",
   "MESSAGES_PREVIEW_AUTHOR": "{name}: {text}",
   "MESSAGES_PREVIEW_POST": "Пост",
+  "MESSAGES_MENTIONED": "Кто-то упомянул вас или ответил вам",
   "MESSAGES_GROUP_FALLBACK": "Групповой чат",
   "MESSAGES_NEW_CHAT_HINT": "Найдите, кому написать. Чтобы создать группу, выберите двух или более человек.",
   "MESSAGES_RECENT": "Недавние",

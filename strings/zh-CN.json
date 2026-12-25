@@ -1867,6 +1867,7 @@
   "MESSAGES_PREVIEW_OWN": "您：{text}",
   "MESSAGES_PREVIEW_AUTHOR": "{name}：{text}",
   "MESSAGES_PREVIEW_POST": "分享了一条帖子",
+  "MESSAGES_MENTIONED": "有人提到了您或回复了您",
   "MESSAGES_GROUP_FALLBACK": "群聊",
   "MESSAGES_NEW_CHAT_HINT": "搜索要发消息的人。选择两人或以上即可创建群聊。",
   "MESSAGES_RECENT": "最近",

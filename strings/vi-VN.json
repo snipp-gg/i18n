@@ -1867,6 +1867,7 @@
   "MESSAGES_PREVIEW_OWN": "Bạn: {text}",
   "MESSAGES_PREVIEW_AUTHOR": "{name}: {text}",
   "MESSAGES_PREVIEW_POST": "Đã chia sẻ một bài đăng",
+  "MESSAGES_MENTIONED": "Có người đã nhắc đến bạn hoặc trả lời bạn",
   "MESSAGES_GROUP_FALLBACK": "Nhóm trò chuyện",
   "MESSAGES_NEW_CHAT_HINT": "Tìm người để nhắn tin. Chọn từ hai người trở lên để tạo nhóm.",
   "MESSAGES_RECENT": "Gần đây",

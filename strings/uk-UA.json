@@ -1867,6 +1867,7 @@
   "MESSAGES_PREVIEW_OWN": "Ви: {text}",
   "MESSAGES_PREVIEW_AUTHOR": "{name}: {text}",
   "MESSAGES_PREVIEW_POST": "Надіслано допис",
+  "MESSAGES_MENTIONED": "Хтось згадав вас або відповів вам",
   "MESSAGES_GROUP_FALLBACK": "Груповий чат",
   "MESSAGES_NEW_CHAT_HINT": "Знайдіть, кому написати. Виберіть двох або більше людей, щоб створити групу.",
   "MESSAGES_RECENT": "Нещодавні",

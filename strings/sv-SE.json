@@ -1867,6 +1867,7 @@
   "MESSAGES_PREVIEW_OWN": "Du: {text}",
   "MESSAGES_PREVIEW_AUTHOR": "{name}: {text}",
   "MESSAGES_PREVIEW_POST": "Delade ett inlägg",
+  "MESSAGES_MENTIONED": "Någon nämnde dig eller svarade dig",
   "MESSAGES_GROUP_FALLBACK": "Gruppchatt",
   "MESSAGES_NEW_CHAT_HINT": "Sök efter någon att skriva till. Välj två eller flera personer för att skapa en grupp.",
   "MESSAGES_RECENT": "Senaste",
